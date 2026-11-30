@@ -2221,9 +2221,10 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "citizen-potawatomi-own-site-2026-11-30"
       ],
       "review": {
         "identity": "pending",
@@ -2239,9 +2240,34 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://www.potawatomi.org/government/",
+          "final_url": "https://www.potawatomi.org/government/",
+          "retrieved_at": "2026-11-30T00:34:52.056670+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 43407,
+          "sha256": "2a9dc7aab840a6fd9e910ac33eddfa59959a01950decda4da8e7c118e2c8b592",
+          "redirects": [],
+          "user_agent": "ZOTHEOSResearch/1.0",
+          "capture_retention": "Full factual captures are local review files only, excluded from public publication. Exact receipts, short anchors and original summaries remain.",
+          "local_capture_at_review": {
+            "filename": "steward-local-citizen-potawatomi-1130/government.html",
+            "publicly_retained": false
+          },
+          "source_id": "citizen-potawatomi-own-site-2026-11-30",
+          "evidence_receipt": "receipts/2026-11-30-citizen-potawatomi-government.receipt.json",
+          "receipt_id": "r-6e1aa125db170f82"
+        }
+      ],
+      "updated_at": "2026-11-30T00:40:13.283629+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "profile_disposition": "exists_in_registry",
+      "identity_receipt": "receipts/2026-11-30-citizen-potawatomi-identity.json",
+      "identity_review_kind": "Explicit source-backed identity review",
+      "note": "Four distinct own-source facts and government identity packet assembled. Citizen original3facts/metadata/clocks preserved; Cloverdale new distinct government. Historical claims are attributed, program goals not measured outcomes, legal chronology/availability limits explicit. Independent source/respect and publication gates remain."
     },
     {
       "task_id": "profile-us-fed-2cf382413359",
@@ -2255,9 +2281,10 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "cloverdale-own-site-2026-11-30"
       ],
       "review": {
         "identity": "pending",
@@ -2273,9 +2300,33 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://cloverdalerancheria.com/",
+          "final_url": "https://cloverdalerancheria.com/",
+          "retrieved_at": "2026-11-30T00:35:14.733186+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 135389,
+          "sha256": "cf3527abdd67e46248a4cd8c8357cff921623523213ed0ce1710835f825dbb95",
+          "user_agent": "ZOTHEOSResearch/1.0",
+          "capture_retention": "Exact bytes are local source-review captures only; full response bodies are excluded from public publication.",
+          "local_capture_at_review": {
+            "filename": "steward-local-cloverdale-1130/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "cloverdale-own-site-2026-11-30",
+          "evidence_receipt": "receipts/2026-11-30-cloverdale-home.receipt.json",
+          "receipt_id": "r-2d8a649e8d073249"
+        }
+      ],
+      "updated_at": "2026-11-30T00:40:13.386101+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "profile_disposition": "exists_in_registry",
+      "identity_receipt": "receipts/2026-11-30-cloverdale-identity.json",
+      "identity_review_kind": "Explicit source-backed identity review",
+      "note": "Four distinct own-source facts and government identity packet assembled. Citizen original3facts/metadata/clocks preserved; Cloverdale new distinct government. Historical claims are attributed, program goals not measured outcomes, legal chronology/availability limits explicit. Independent source/respect and publication gates remain."
     },
     {
       "task_id": "profile-us-fed-56b6a2803baa",
@@ -64168,10 +64219,11 @@
       "region": "us-inclusion-special-scopes",
       "priority": 94,
       "priority_reason": "owner_priority_inclusive_us_coverage",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
         "alaska-afn-own-institutions-2026-11-23b",
-        "us-fr-2026"
+        "us-fr-2026",
+        "apia-own-institutions-2026-11-30"
       ],
       "review": {
         "identity": "pending",
@@ -64189,10 +64241,29 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": "2026-11-23T17:36:11.092468+00:00",
+      "receipts": [
+        {
+          "url": "https://www.apiai.org/tribes/",
+          "final_url": "https://www.apiai.org/tribes/",
+          "retrieved_at": "2026-11-30T00:35:40.685442+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 136810,
+          "sha256": "14f6858731ca0c842150fa43a7e2227b42bfdf288d260964ea0695c866a2d8c4",
+          "capture_retention": "Exact bytes are temporary local review captures only; public publication retains receipt metadata, short evidence and original summaries, not full bodies.",
+          "local_capture_at_review": {
+            "filename": "steward-local-apia-1130/tribes.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "apia-own-institutions-2026-11-30",
+          "evidence_receipt": "receipts/2026-11-30-apia-tribes.receipt.json",
+          "receipt_id": "r-2478e57693a2d311"
+        }
+      ],
+      "updated_at": "2026-11-30T00:37:52.605334+00:00",
       "next_attempt_after": null,
-      "note": "Use AFN as an Indigenous-led discovery source, then verify each entity through its own published account and appropriate typed directories. Membership is not all Alaska, and corporations are not automatically governments or peoples. No completeness denominator or identity crosswalk is approved."
+      "note": "Read APIA own organization, represented-Tribe short labels, separate place-card headings and dated language-project account. Handed off typed discovery and a private Paths planning example, not government crosswalks or complete Alaska coverage. Further own-community identity and milestone review remain in explicit pending followup; independent publication gates still apply.",
+      "lease_until": null
     },
     {
       "task_id": "followup-cedarville-constitutional-version",
@@ -64463,6 +64534,83 @@
       "next_attempt_after": null,
       "lease_until": null,
       "note": "Own Tribal History reports November7,1970GeneralCouncil adoption and January14,1971Interior approval; own Tribal Government gives September14,1970adoption. Primary Constitution, voting and approval records needed. Do not silently choose an exact adoption day; those conflicting days excluded from public facts."
+    },
+    {
+      "task_id": "followup-apia-identity-and-wider-alaska-inventories",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "APIA member identity/units and wider Alaska typed inventories",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "apia-own-institutions-2026-11-30",
+        "alaska-afn-own-institutions-2026-11-23b",
+        "us-fr-2026"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "topics": [
+          "land_rights",
+          "sovereignty",
+          "history",
+          "language",
+          "community_led_efforts"
+        ],
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-11-30T00:37:52.483468+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Source batch2026-11-30-apia-institutions preserves13short Tribal labels,13place cards and stated10communities as distinct unreviewed units. Verify each government/community through own sources and typed records before crosswalks. Review language-project milestones separately; wider Alaska regions/communities remain pending."
+    },
+    {
+      "task_id": "followup-cloverdale-termination-restoration-records",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Cloverdale termination/restoration and land-stage primary records",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "us-west-pacific",
+      "priority": 90,
+      "priority_reason": "primary_legal_chronology_and_land_units",
+      "status": "pending",
+      "allowed_source_ids": [
+        "cloverdale-own-site-2026-11-30",
+        "us-fr-2026"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "topics": [
+          "sovereignty",
+          "history",
+          "land_rights"
+        ],
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-11-30T00:40:13.154487+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Own homepage summarizes1958termination/1983restoration across Rancherias. Read Cloverdale-specific primary court/administrative and implementation records before exact restoration/status/title claims. Published1921/1994facts remain attributed historical accounts; present title, acreage and legal remedies unverified."
     }
   ]
 }

@@ -1,0 +1,141 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-30T00:39:45.689457+00:00",
+  "review_kind": "Independent AI-assisted own-source treaty-history, exact-anchor, publication/event chronology, institutional-identity and respect cross-review",
+  "reviewer_agent": "/root/cheyenne_recovery",
+  "reviewer_role": "Sibling agent, not author of the Citizen Potawatomi packet",
+  "result": "passed",
+  "registry_id": "citizen-potawatomi-nation-us-ok",
+  "directory_id": "us-fed-917d6f003299",
+  "candidate_fact_ids": [
+    "citizen-potawatomi-nation-us-ok-a8724f63",
+    "citizen-potawatomi-nation-us-ok-bd56e3f1",
+    "citizen-potawatomi-nation-us-ok-3018759a",
+    "citizen-potawatomi-nation-us-ok-ca498f44"
+  ],
+  "body_receipt_validation": {
+    "verified_total": 6,
+    "content_receipts": 5,
+    "robots_receipts": 1,
+    "body_hash_mismatches": 0,
+    "scope": "All five factual HTML bodies and the robots capture matched measured lengths and SHA256. Actual body text was read, including the relevant surrounding historical context. No new fetch was made."
+  },
+  "verified_body_pins": [
+    {
+      "receipt": "data/nations/research/receipts/2026-11-30-citizen-potawatomi-government.receipt.json",
+      "url": "https://www.potawatomi.org/government/",
+      "body_bytes": 43407,
+      "sha256": "2a9dc7aab840a6fd9e910ac33eddfa59959a01950decda4da8e7c118e2c8b592",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-30-citizen-potawatomi-heritage.receipt.json",
+      "url": "https://www.potawatomi.org/blog/2014/01/24/cpn-cultural-heritage-center-celebrates-eight-years/",
+      "body_bytes": 50710,
+      "sha256": "b487433320372eb19ea665ef36435cac899795049772581efe8898d047deec6e",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-30-citizen-potawatomi-language-2026.receipt.json",
+      "url": "https://www.potawatomi.org/blog/2026/03/02/language-update-february-2026/",
+      "body_bytes": 52264,
+      "sha256": "177b8fa39425d3008ff9c5d3c355cc2d892fea7536e1f5398bc16aab9a54f45e",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-30-citizen-potawatomi-own-robots.receipt.json",
+      "url": "https://www.potawatomi.org/robots.txt",
+      "body_bytes": 176,
+      "sha256": "6ff71d1c094c64dc52d9f7e3925584e72a16d711f381fe0147e9609c5e47f3be",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-30-citizen-potawatomi-treaty-1861.receipt.json",
+      "url": "https://www.potawatomi.org/blog/2021/11/15/160th-anniversary-of-becoming-the-citizen-potawatomi/",
+      "body_bytes": 57425,
+      "sha256": "912dcd7e70363bb32e79f923c6fdf1f2c2e6244d297a435867bae35531708bf8",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-30-citizen-potawatomi-treaty-1867.receipt.json",
+      "url": "https://www.potawatomi.org/blog/2022/02/04/155th-anniversary-of-treaty-of-1867/",
+      "body_bytes": 57532,
+      "sha256": "040237391929175da4a441dfca085cfe2ca1723a8e0c96bafc77c90e2db55214",
+      "http_status": 200
+    }
+  ],
+  "findings": [
+    {
+      "fact_index": 0,
+      "result": "supported",
+      "note": "The November15,2021 article visibly dates the signing to November15,1861 and describes the distinct Citizen/Prairie Band political paths. Public text attributes this history to the Nation. Surrounding coercion and unequal citizenship context were read; the fact does not imply that peoples began then or that citizenship was automatic, equal or a simple voluntary benefit."
+    },
+    {
+      "fact_index": 1,
+      "result": "supported",
+      "note": "The February4,2022 article describes the1867 treaty promise, then states that families funded their own journey and waited years before moving. Public text retains promise followed by later move; no relocation date is assigned to1867, no promised acreage is represented as delivered, and no exclusive title or treaty remedy is inferred. The separate Absentee Shawnee account remains outside this fact rather than merged into Citizen Potawatomi identity."
+    },
+    {
+      "fact_index": 2,
+      "result": "supported",
+      "note": "The January24,2014 article explicitly separates construction in early2005 from dedication in January2006. These are historical stages, not a current opening, visitation total, exhibit completion or present availability claim."
+    },
+    {
+      "fact_index": 3,
+      "result": "supported",
+      "note": "The actual article header shows Language update: February2026 followed by March2,2026. The resource paragraph describes self-learning courses and a printable online dictionary with audio. The fact correctly uses publication date, omits an unverified current availability claim and does not claim language fluency, permission to reuse material, universal access, eligibility or course credit. Linked learning services, dictionary audio and media were not opened."
+    }
+  ],
+  "identity_review": {
+    "result": "supported",
+    "note": "Current own Government page names Citizen Potawatomi Nation on the existing official host. Historical BIA503 independently identifies the Oklahoma government and same site, with its October12 retrieval clock preserved. This is an addition to the existing government profile. Prairie Band, other Tribal Nations/First Nations and broader Potawatomi peoples remain distinct; existing broad aliases are retained rather than newly assigned to other governments.",
+    "metadata_change_proposed": false,
+    "historical_bia_archive_sha256": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f"
+  },
+  "respect_and_access": {
+    "result": "passed",
+    "note": "All four exact evidence anchors occur in matching readable source text; each fact is under200characters and assembler IDs equal the batch. Robots200 permits both reader identities on all factual paths and was captured before factual reads; content starts are at least2.53seconds apart. No login, enrollment record, sign-up, social interaction, contact, donation or media request was performed. Seasonally limited story material and expired recording directions are not reproduced or used as an access invitation. Their public mention does not establish cultural permission."
+  },
+  "source_pins": {
+    "data/nations/sources/us-citizen-potawatomi-own-history-2026-11-30.raw.json": "e0b844608561b9a965a96f77c483fdfc42add3c04b21d8cbb0f0d253dfd49aee",
+    "data/nations/sources/us-citizen-potawatomi-own-history-2026-11-30.verify.json": "141d95b6ccb7547e175739c1820b9c6f1496520a43931408a66fb568f26ad324",
+    "data/nations/sources/us-citizen-potawatomi-own-history-2026-11-30.respect.json": "dcc5e15cedb8ded23a8ed96c01c7571c1e23ae7c17b6b42f7cb9f2a5ac5bca82",
+    "data/nations/research/batches/2026-11-30-citizen-potawatomi-own-history.json": "a90277e38c5ee34408c079136551568c2bfa0ac3c396e5b0721e776111120586",
+    "data/nations/research/receipts/2026-11-30-citizen-potawatomi-identity.json": "bc39d5f723087a28ea84a38f46b40cdb6f31bd512aaf0690cd13485bbe7dccdc",
+    "data/nations/research/receipts/2026-11-30-citizen-potawatomi-government.receipt.json": "eca230a840085ca7c288b6e5fcc095162d9deb2cc086af6f9599e9b155b572dc",
+    "data/nations/research/receipts/2026-11-30-citizen-potawatomi-heritage.receipt.json": "9db9eb3705e6a701a0cb9bcad50c219f01d55712a5661a216245c31f40095b32",
+    "data/nations/research/receipts/2026-11-30-citizen-potawatomi-language-2026.receipt.json": "207a083b26742bb883d0c57b943e47412f3e0c4d9be2d203cea413e87a9568f6",
+    "data/nations/research/receipts/2026-11-30-citizen-potawatomi-own-robots.receipt.json": "8389898e3e7b2dd3d28001b7703e92c5338e5ae23343fd9cee8807fbcb24150f",
+    "data/nations/research/receipts/2026-11-30-citizen-potawatomi-treaty-1861.receipt.json": "47f2a9bdd3f7ab05a4c683702f1226c6e36c73fef8119a294b0de981a66c4d8d",
+    "data/nations/research/receipts/2026-11-30-citizen-potawatomi-treaty-1867.receipt.json": "50699cfdced64380098d7225ca6291c2f5e3b27c4c600ded7065448c200df067",
+    "data/nations/nations.json": "1d4daa2ebf23afcbcdec3580db34bd43263d092ecc9197d70c774e16e133d878",
+    "data/nations/nations.min.json": "d49eaf0a19404287c7832c48f27b998240bd864352f67f55c4d22b9bd02ca2aa",
+    "data/nations/research/us_federal_directory.json": "e6d541a3d9adc906182cbd85a719899eb5c486679b64899a9ec904f3e9edd5a8",
+    "data/nations/research/coverage_queue.json": "020100486fa9dcaf75dcc68c16ba549b13aa9a9d2b1787eb2d90ff5be02ea1d5"
+  },
+  "integration_checks_pending": [],
+  "capture_retention": "Full factual captures were temporary local review files only and remain local for parent cleanup before publication. This ledger retains receipt metadata, short-anchor findings and original scope summaries; no complete source body or seasonal narrative is published.",
+  "human_review_claimed": false,
+  "person_review_claimed": false,
+  "nation_approval_claimed": false,
+  "nation_endorsement_claimed": false,
+  "integration_reviewed_at": "2026-11-30T00:41:15.562397+00:00",
+  "integration": {
+    "base_commit": "f5d96fd97f5e762f3b44c0aa18d4d72d61c48f5e",
+    "base_existing_facts": 3,
+    "current_facts": 7,
+    "all_original_metadata_preserved": true,
+    "all_three_original_facts_ids_evidence_sources_and_october8_clocks_preserved": true,
+    "appended_four_facts_match_packet": true,
+    "appended_ids_match_assembler_and_batch": true,
+    "actual_new_source_check_clocks": "2026-11-30",
+    "other_prior_profiles_preserved": 505,
+    "sole_new_profile": "cloverdale-rancheria-us-ca",
+    "stable_region_order_and_old_profile_relative_order_preserved": true,
+    "nations_json_and_min_parsed_equal": true,
+    "directory_identity_receipt_and_exact_own_url_correct": true,
+    "directory_source_name_and_january30_source_date_preserved": true,
+    "queue_is_needs_review_handoff_with_pending_reviews_and_unassessed_risk": true,
+    "final_build_browser_and_release_review": "Parent integrator checks separately; this review establishes no publication outcome."
+  }
+}

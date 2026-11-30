@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-30T00:41:12.419867+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/film_recovery",
+  "review_kind": "Independent own-source timeline, government identity, purpose-versus-outcome, factual evidence, source integrity and respect review",
+  "status": "approved-with-stated-source-limits",
+  "registry_id": "cloverdale-rancheria-us-ca",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "source_pins": {
+    "data/nations/sources/us-cloverdale-own-history-2026-11-30.raw.json": "c4064a511c8d03fb405e0d962fb202bccb40007b991c3ea895721c00894c063b",
+    "data/nations/sources/us-cloverdale-own-history-2026-11-30.verify.json": "2ed49fe9c56a21aba3d7186848cacea035b7c83229b34fd718e9c273a6cffcf7",
+    "data/nations/sources/us-cloverdale-own-history-2026-11-30.respect.json": "7c30c2694c578f873a9830ceb462c19ee7763ae544428e8cdba10550f8681c10",
+    "data/nations/research/batches/2026-11-30-cloverdale-own-history.json": "878a61975ee253a0928d5b212d4b9c5e629788a0a9405655c477669909990ed5",
+    "data/nations/research/receipts/2026-11-30-cloverdale-identity.json": "38e53edc8962a7c69d4088943bae64f1603deb51eddff984efcbb5e803c74078",
+    "data/nations/research/receipts/us-bia-directory.json": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "data/nations/research/receipts/us-bia-directory.receipt.json": "161009daaca3d9ecb4ef3afcd5fb902d528027cd94087ecb71a7582af6b96e7f",
+    "data/nations/research/receipts/2026-11-30-cloverdale-acorns.receipt.json": "00ca7c0babd6df12715b8d2d14bb8c4b813eb8de81b9008ce57957a38d6508cd",
+    "data/nations/research/receipts/2026-11-30-cloverdale-federal-robots.receipt.json": "cf4277c61143a79bf9666a69a6828cbf42e4311c8586363cc593e64cb00e571e",
+    "data/nations/research/receipts/2026-11-30-cloverdale-federal.receipt.json": "c1f025e58a18a86c2b6f720b293617056cd1a2829583c7a286b1dfcd609e8e8b",
+    "data/nations/research/receipts/2026-11-30-cloverdale-home.receipt.json": "dfa079458738f961d0f84dffbaf5d9ec1a5967de13d20936c0935f543c1d9a24",
+    "data/nations/research/receipts/2026-11-30-cloverdale-own-robots.receipt.json": "50ee87cd24915ed72475c100a5e835ffb7ed6df577344e911e1cf961b8a50f2e",
+    "data/nations/nations.json": "1d4daa2ebf23afcbcdec3580db34bd43263d092ecc9197d70c774e16e133d878",
+    "data/nations/research/us_federal_directory.json": "e6d541a3d9adc906182cbd85a719899eb5c486679b64899a9ec904f3e9edd5a8",
+    "data/nations/research/coverage_queue.json": "020100486fa9dcaf75dcc68c16ba549b13aa9a9d2b1787eb2d90ff5be02ea1d5"
+  },
+  "checks": [
+    {
+      "check": "response-integrity",
+      "result": "pass",
+      "detail": "All five individual current receipts and all nested batch receipts match actual retained response lengths and SHA256. Three factual responses and two robots responses are HTTP200. Own homepage and Acorns child page were read independently from the retained local captures. No new network requests were made in this review."
+    },
+    {
+      "check": "robots-and-pacing",
+      "result": "pass",
+      "detail": "Own robots permits the homepage and Acorns public paths for ZOTHEOSResearch/1.0 and ChatGPT-User, with no declared crawl delay. The two factual own requests began40.460322seconds apart. Own robots precedes factual reads; Govinfo robots separately permits the federal notice path. No portal,form,contact,image or media endpoint was used."
+    },
+    {
+      "check": "literal-evidence-and-timeline-dates",
+      "result": "pass",
+      "detail": "All four evidence anchors are literal in the own homepage and total22words from that source. The1921,1994and2006anchors occur inside their respective .twae-story elements, each with its own matching .twae-label-big year. Association comes from actual DOM containment,not nearby navigation. Event dates remain separate from actual Nov30check date; the Acorns goal remains as_of:null."
+    },
+    {
+      "check": "1921-account",
+      "result": "pass",
+      "detail": "The1921timeline element reports Rancheria creation and a federal land deed for members. The public fact explicitly attributes this account to the Tribe and does not assert an origin date for Pomo peoples,new recognition event,primary deed review,current acreage,title or legal boundary."
+    },
+    {
+      "check": "1994-account",
+      "result": "pass",
+      "detail": "The1994element describes forced land sales to make way for Highway101and the bypass dividing Rancheria lands. The public fact preserves the Tribe’s account without independently adjudicating title,legal liability,compensation,valuation or current jurisdiction."
+    },
+    {
+      "check": "2006-cultural-effort",
+      "result": "pass",
+      "detail": "The2006element explicitly says the Tribal dance group began again as an intergenerational effort. Public copy does not adopt the broader headline that culture was restored,claim complete recovery,promise current performances or reproduce dances,images or restricted knowledge."
+    },
+    {
+      "check": "Acorns-goal-and-medical-boundary",
+      "result": "pass",
+      "detail": "The homepage Health&Wellness paragraph states an Acorns prevention goal. The linked Acorns page contains generic diet,disability and exercise advice; none is adopted or validated by the public fact. No medical guidance,product endorsement,current service availability,individual eligibility,staffing,participation or measured health outcome is inferred."
+    },
+    {
+      "check": "distinct-government-identity",
+      "result": "pass",
+      "detail": "The own homepage supplies the full government name and proposed shorter aliases. The fresh January30,2026federal notice lists the exact full name. Hash-verified historical BIAOBJECTID409 links the same bare cloverdalerancheria.com host and shorter name; its actual retrieval clock remains October12,2026. This is one distinct government,not all Pomo peoples or neighboring Rancherias. Own address and narrative support Cloverdale,California as a place description,not a wider territorial boundary."
+    },
+    {
+      "check": "legal-chronology-deferment",
+      "result": "pass",
+      "detail": "The own timeline’s broad1958termination,1979litigation and1983restoration summaries are openly deferred to primary legal records,as is the1921recognition wording. They are excluded from the four public facts. No universal restoration result,current recognition change or present legal remedy is inferred."
+    },
+    {
+      "check": "canonical-and-identity-integration",
+      "result": "pass",
+      "detail": "Actual canonical profile has exactly four facts with every text,kind,as_of,source and evidence field equal to the approved packet. Computed IDs match the batch candidate IDs; checked and last_verified retain2026-11-30. All proposed metadata fields also match. Federal directory2cf382413359 confirms the same registryID,own name,URL and identity receipt. Queue profile task retains needs_review while linking exists_in_registry and that identity. followup-cloverdale-termination-restoration-records remains pending; excluded legal chronology is not silently resolved."
+    }
+  ],
+  "blocking_issues": [],
+  "remaining_limits": [
+    "Primary termination,Hardwick litigation,restoration instruments and implementation chronology remain unread.",
+    "Historical land accounts are attributed source reports,not an independent present title,valuation or boundary determination.",
+    "Program purpose is not current access or a measured health outcome; linked generic health claims are excluded.",
+    "No current population,performance schedule,cultural-use permission,human review or Nation endorsement is claimed."
+  ],
+  "integration_scope": "Canonical four-fact and metadata equality, directory crosswalk, queue identity links and pending legal-record followup were checked after parent integration. This reviewer made no shared canonical edits.",
+  "capture_policy": "Only public packet,batch,identity and receipt JSON files are pinned. Full local HTML and robots bodies remain excluded from public source pins and publication. Personal contacts and member-portal content are not republished."
+}
