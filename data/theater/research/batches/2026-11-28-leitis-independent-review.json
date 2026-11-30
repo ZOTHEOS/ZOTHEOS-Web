@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-28T02:54:23.896264+00:00",
+  "review_kind": "Independent AI-assisted authorized-channel edition, credits, source-integrity, caption and access-limit review by root",
+  "result": "source and canonical integration passed",
+  "record_id": "leitis-in-waiting",
+  "source_body_checks": [
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-image-robots.receipt.json",
+      "url": "https://i.ytimg.com/robots.txt",
+      "body_bytes": 107,
+      "sha256": "cb9a002d6f08c0ac6ab70e3f27ff800e2df604f7a8b539115d559acd26e327a1",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-own-home.receipt.json",
+      "url": "https://www.leitisinwaiting.com/",
+      "body_bytes": 184687,
+      "sha256": "cc9ce14e56fe81d20c0001a9f5f6ec353505714cf843d64177b9f0233a556f89",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-own-robots.receipt.json",
+      "url": "https://www.leitisinwaiting.com/robots.txt",
+      "body_bytes": 1514,
+      "sha256": "ffa148a99a79f356f79ec3a3315fada71577059c627fb7eac83982f79168e14f",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-pic-film.receipt.json",
+      "url": "https://www.piccom.org/programs/tonga-leiti-1",
+      "body_bytes": 28646,
+      "sha256": "d18008cd0305eac07ed5c5e1cc787b727d22ac557de1f5155e2cb8abc3cfaa52",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-pic-robots.receipt.json",
+      "url": "https://www.piccom.org/robots.txt",
+      "body_bytes": 287,
+      "sha256": "f56142fefd41c67a89514834b5c27ba93d1ffeab4a513cf0e9d90319b9eec53c",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-press-kit-robots.receipt.json",
+      "url": "https://static1.squarespace.com/robots.txt",
+      "body_bytes": 3282,
+      "sha256": "798c5d9138906e86684a853166a3b0bf5dd7d21975a062d519040e1cea8bfcef",
+      "http_status": 404,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-press-kit.receipt.json",
+      "url": "https://static1.squarespace.com/static/5ac3f0954cde7a12bf340596/t/5ac5f5a7562fa74874717066/1522922920110/Leitis+in+Waiting+Press+Kit.pdf",
+      "body_bytes": 61133,
+      "sha256": "f0b1a231e8b35cf31dad2e8139705181f618acaa55d712b33760d6ca2712254f",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-qwaves-film.receipt.json",
+      "url": "https://www.qwaves.com/leitis-in-waiting",
+      "body_bytes": 92028,
+      "sha256": "47f24303e61062db4c7d77bebeefd0f71500842dcc0ff01e4b00611dde9893e3",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-qwaves-home.receipt.json",
+      "url": "https://www.qwaves.com/",
+      "body_bytes": 117887,
+      "sha256": "8b697485ae10fe3cb1f1299d5767128f1dd4f19601c52ad69cb4283628aeafd3",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-qwaves-robots.receipt.json",
+      "url": "https://www.qwaves.com/robots.txt",
+      "body_bytes": 1505,
+      "sha256": "e42201b4bf54e06056db38e8296e381422aa8cb4227435cfe65464cb275d1923",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-youtube-robots.receipt.json",
+      "url": "https://www.youtube.com/robots.txt",
+      "body_bytes": 792,
+      "sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-28-leitis-youtube.receipt.json",
+      "url": "https://www.youtube.com/watch?v=AAAVm8DgcVM",
+      "body_bytes": 1513750,
+      "sha256": "5a6a63fcfa415f207a6182af170db08389a563e0c100be51405ef4a81038249b",
+      "http_status": 200,
+      "result": "matched measured local bytes; relevant text/metadata read"
+    }
+  ],
+  "checks": [
+    "Own film site links exact authorized channelIDUC1YpuYENw3HYcZilr8SiexA; Qwaves producer lists this film and that channel as a streaming destination. Selected full-documentaryAAAVm8DgcVM belongs to the same channel and links back to film site. Channel/edition chain is independently corroborated; no claim of a direct full-watch URL on producer pages.",
+    "Producer-page embedded cu8EP3K7v1s is a trailer, excluded as the full edition. Lady Eva is a separate short, not a second count of this film.",
+    "Selected4305/4306second metadata rounds to72minutes, matching current own homepage. Older own-kit71minutes and PIC60minutes are retained as separate specifications, not silently used for current player.",
+    "Own press-kit text on pages1,2,3,5 supports participants, inside-story account and all four public production credits. Native Hawaiian story creator and Tonga participants remain situated, with no universal community mandate or current-law claim.",
+    "PIC2017catalogue date is actual source evidence, while original release year is unresolved. Public year remains null and year_scope avoids presenting unfetched discovery leads, footer or CDN dates as release evidence. UploadOctober19,2024 is distinct.",
+    "Provider reports OK and playableInEmbed true; no metadata result is treated as successful audiovisual playback, worldwide access or public-screening permission.",
+    "No separate caption tracks appeared in the response. This does not establish absence of burned-in subtitles or all viewer options; caption accuracy/accessibility quality remains unreviewed.",
+    "Exact selected provider thumbnailURL matches videoDetails. HEAD200image/jpeg reads zero body bytes and supplies no invented image hash; no image rehosting.",
+    "All12local factual/robots response captures match actual receipt hashes/bytes. Known source paths are allowed for both readers;404robots responses are no policy rather than fake valid robots files.",
+    "Exactly one canonical film equals the independently checked record; all245prior records/order/source clocks and featuredYanuni unchanged."
+  ],
+  "source_pins": {
+    "data/theater/research/batches/2026-11-28-leitis-image-robots.receipt.json": "174e67507d54f1e469c193fdae1f7bf8cf9ca8aaf150adb8beb21297cd3187f9",
+    "data/theater/research/batches/2026-11-28-leitis-own-home.receipt.json": "62a73b8274c9b619d46f371072204d67f3f6040db7f03b0d6efa2d14d8c8e2c3",
+    "data/theater/research/batches/2026-11-28-leitis-own-robots.receipt.json": "9587e078064c137c677b0c3f0f5cd73fd0689edf70d7510a517dfdc5fe078401",
+    "data/theater/research/batches/2026-11-28-leitis-pic-film.receipt.json": "65e21f98df0ffc8e2796f60e7e4f60fdc2f965fb49d556003befa76af3f870a5",
+    "data/theater/research/batches/2026-11-28-leitis-pic-robots.receipt.json": "2447e0adccb086c0249a92807d3b82ff3bf853f77b3933a2381c28de045c5a71",
+    "data/theater/research/batches/2026-11-28-leitis-press-kit-head.receipt.json": "cb3fc14b76d196f3dcf5ba6bfa2ce7eb487a3011898839c19bb5f332f1c0e38a",
+    "data/theater/research/batches/2026-11-28-leitis-press-kit-robots.receipt.json": "a0108b9349640b665235e9f4d525eee994b546ff0fbae78101602362685e478d",
+    "data/theater/research/batches/2026-11-28-leitis-press-kit.receipt.json": "8408acf287bf9fb2aede209c7d14508cbc4b6f55badd64f7f35634797fbee03d",
+    "data/theater/research/batches/2026-11-28-leitis-qwaves-film.receipt.json": "814b5d61881b1a725f53be6ae1b93ceb436d416ba2fe95f47c2cfb0062f90860",
+    "data/theater/research/batches/2026-11-28-leitis-qwaves-home.receipt.json": "eacd7a170a9dead9dda53135bba4ef55c0cdd601ca4e0a88221fe5ed35dc9ee6",
+    "data/theater/research/batches/2026-11-28-leitis-qwaves-robots.receipt.json": "3375b6151fb13b8bb86adee9fceb4d74cd5e1438cc35d7dc9b70a2607bf83036",
+    "data/theater/research/batches/2026-11-28-leitis-thumbnail.receipt.json": "58439151903cdc02647217d7defad3e196a1e1b49e7b2bd793127ec8902911ac",
+    "data/theater/research/batches/2026-11-28-leitis-youtube-robots.receipt.json": "cb3b9ab8bff71b80af6f62788b1d4849cba995c6e3dcbed5514448adec837b43",
+    "data/theater/research/batches/2026-11-28-leitis-youtube.receipt.json": "d06c0fe4bbdd40eb76a5473726e586f106dd28b346fa86977a8588c29eeeff30",
+    "data/theater/research/batches/2026-11-28-leitis-in-waiting.json": "b2d25d657307d56c0cbc06a0283f0bd7a1d49c9d55e9e5b02e97e2cf2b25ae6f",
+    "data/theater/films.json": "64c9f5748e95cc65597beeb5a520c6850bfe96aa483e7407a77f8f53da328342"
+  },
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "pending": [
+    "Full-suite/browser and Vercel release gates.",
+    "Original release-year resolution, actual audiovisual viewing, subtitle text/quality and per-viewer region/account/physical-device access remain unverified."
+  ],
+  "capture_retention": "Full source response bodies remain temporary local review captures only, excluded from public publication; metadata receipts, short anchors and original summaries remain.",
+  "integration_reviewed_at": "2026-11-28T02:57:50.012133+00:00"
+}

@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-28T02:53:56.039976+00:00",
+  "review_kind": "Independent AI-assisted own-source chronology, exact-evidence, source-quality, institutional-scope, respect and narrow canonical integration review",
+  "reviewer_agent": "/root/cheyenne_recovery",
+  "reviewer_role": "Sibling agent, not author of the Chippewa Cree packet",
+  "result": "passed",
+  "registry_id": "chippewa-cree-tribe-us-mt",
+  "directory_id": "us-fed-4ef2a386ba3b",
+  "candidate_fact_ids": [
+    "chippewa-cree-tribe-us-mt-6867da14",
+    "chippewa-cree-tribe-us-mt-9481527e",
+    "chippewa-cree-tribe-us-mt-5388741b",
+    "chippewa-cree-tribe-us-mt-82a5ffb2"
+  ],
+  "body_receipt_validation": {
+    "verified_total": 18,
+    "content_receipts": 10,
+    "robots_receipts": 8,
+    "body_hash_mismatches": 0,
+    "scope": "All18 content/robots captures, including the unrelated unhyphenated-domain response, matched recorded lengths and hashes. No new fetch was made."
+  },
+  "verified_body_pins": [
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-about.receipt.json",
+      "url": "https://www.chippewa-cree.org/about-us",
+      "body_bytes": 912389,
+      "sha256": "3cbe01b84514bdbf5fa2272a14b62e138cfdf41d4eb500af4d60a0563dedba8a",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-bia-agency.receipt.json",
+      "url": "https://www.bia.gov/regional-offices/rocky-mountain/rocky-boys-agency",
+      "body_bytes": 43831,
+      "sha256": "825aba53f9b800920309bf2c60792518d656e2a5264a564fd07a316fb82c567b",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-bia-robots.receipt.json",
+      "url": "https://www.bia.gov/robots.txt",
+      "body_bytes": 2141,
+      "sha256": "8e8cb58d810473a52cce903be5ffb73d948eef981bbd101cffbf8dc2c02fcf4e",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-climate-plan.receipt.json",
+      "url": "https://www.epa.gov/system/files/documents/2024-04/chippewa-cree-pcap.pdf",
+      "body_bytes": 941793,
+      "sha256": "0b9bb64203fcbdc540032306048edfea091fc2e30d274aa71e0ed46d7bd93e5e",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-college-home.receipt.json",
+      "url": "https://www.stonechild.edu/",
+      "body_bytes": 1185926,
+      "sha256": "e486a38d859d9bc704a3752d16896d6d67c7c6cc73055bd964385bee49941fe3",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-college-robots.receipt.json",
+      "url": "https://www.stonechild.edu/robots.txt",
+      "body_bytes": 39,
+      "sha256": "43fe06c8a24bcc38d15e8b172684f2f1790d7c505a040b717f092155fd25fd08",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-departments.receipt.json",
+      "url": "https://www.chippewa-cree.org/tribal-departments",
+      "body_bytes": 952538,
+      "sha256": "a23e5fd5aa4cd8c313f8519301f6d51d7487acd9aa242a79721d626bab8beb82",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-epa-robots.receipt.json",
+      "url": "https://www.epa.gov/robots.txt",
+      "body_bytes": 2035,
+      "sha256": "48c441ffe97205c15534e9827d603504d44aeef04ab57e0f6772fdbd9bf49db5",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-federal-robots.receipt.json",
+      "url": "https://www.govinfo.gov/robots.txt",
+      "body_bytes": 5092,
+      "sha256": "44c5698f1245cef059b8722b6108a87a128c61dbf4c25fbe11402952b805309c",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-federal.receipt.json",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+      "body_bytes": 27547,
+      "sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-home.receipt.json",
+      "url": "https://www.chippewa-cree.org/",
+      "body_bytes": 894323,
+      "sha256": "05606e9180e47f4b9906d245ee35da08d78c2f6e8a1ffb2ef69022914157b4ba",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-old-own-home.receipt.json",
+      "url": "https://www.chippewacree.org/",
+      "body_bytes": 51415,
+      "sha256": "c2b9225229d64702b5776ff5240f4adb2e7af817b6bbe2f390137d18e193cd1c",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-old-own-robots.receipt.json",
+      "url": "https://www.chippewacree.org/robots.txt",
+      "body_bytes": 174,
+      "sha256": "17cb58899f5eeb493ec067eebcbe2c450548f19fa872adfb547cd54b951cf93f",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-own-robots.receipt.json",
+      "url": "https://www.chippewa-cree.org/robots.txt",
+      "body_bytes": 495,
+      "sha256": "8af78687fb9285d06313d38d6510cfa50f4f4cbf49f0ae8b47715efa8fc55b7f",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-rmtlc-robots.receipt.json",
+      "url": "https://www.rmtlc.org/robots.txt",
+      "body_bytes": 176,
+      "sha256": "1fab33faffec21aeb4249ffc52b8335b5db72ba3c26aac7c71261c4a5e94a4f1",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-rmtlc.receipt.json",
+      "url": "https://www.rmtlc.org/tribes-we-serve/chippewa-cree-of-rocky-boy/",
+      "body_bytes": 145540,
+      "sha256": "6497ffd59f3de36303d119bfa4c4cf9506bede0afb77f827ed1408c4a6315cf8",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-umt-directory.receipt.json",
+      "url": "https://www.umt.edu/payne-family-native-american-center/resources-and-support/native-leadership-mt.php",
+      "body_bytes": 133134,
+      "sha256": "979390826c3daa35b00d80ebdbc09099be5c58771c6f75381e4cc77b41edd7aa",
+      "http_status": 200
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-11-28-chippewa-cree-umt-robots.receipt.json",
+      "url": "https://www.umt.edu/robots.txt",
+      "body_bytes": 68,
+      "sha256": "07b5eff104be7c2da90394e42313bae2687883e6513be064f380165ad3f7d632",
+      "http_status": 200
+    }
+  ],
+  "findings": [
+    {
+      "fact_index": 0,
+      "result": "supported",
+      "note": "The own About timeline explicitly labels September7,1916 reservation establishment and separately identifies Little Bear and Rocky Boy advocacy in1902to1916. Public wording attributes this to the timeline. It does not date the origin of the peoples, claim a current boundary or independently interpret the establishing act."
+    },
+    {
+      "fact_index": 1,
+      "result": "supported",
+      "note": "PDF page10 explicitly dates the BIA Self-Governance Compact Agreement with Interior to October1993. The cover dates the source March28,2024. Public text distinguishes that source date from the historical compact event, and does not reproduce the plan’s broad claim that all agency functions transferred."
+    },
+    {
+      "fact_index": 2,
+      "result": "supported",
+      "note": "Stone Child College’s own About mission calls it tribally chartered and identifies preservation of language, culture and history. The college remains an educational institution, not another Tribal government. No founding year, current course offering, accreditation finding, eligibility, language proficiency or achieved preservation result is added."
+    },
+    {
+      "fact_index": 3,
+      "result": "supported",
+      "note": "PDF page11 identifies proposed solarPV, food-sovereignty infrastructure and Tribal recycling measures. Pages10to12 retain incomplete intake/inventory and premature quantification limits. Public fact says proposes; no implementation, grant award, current service or measured emissions reduction is claimed."
+    }
+  ],
+  "identity_review": {
+    "result": "supported",
+    "note": "University of Montana’s Rocky Boy / Chippewa-Cree entry has an actual href to https://www.chippewa-cree.org/team; the same hyphenated host’s informative About page identifies the government. The plan cover supplies its full RockyBoy name. Historical BIA491 and RMTLC corroborate the distinct government, and the fresh federal notice contains its exact listed name. The old BIA clock remains October12. Broader Cree, Chippewa/Ojibwe peoples and other governments are not merged.",
+    "old_domain_limit": "The unhyphenated response visibly contains unrelated PageBuilder template text and an unrelated title. It is quarantined from public profile and factual URLs. Domain control, malicious conduct and a migration date are not inferred. The new hyphenated homepage also has generic template text; the informative About URL is correctly selected."
+  },
+  "respect_and_access": {
+    "result": "passed",
+    "note": "All four exact anchors occur in the matching actual readable source/PDF text and all facts are under200characters. Saved robots permits both reader identities on every requested/final path, with robots fetched before content. RMTLC’s3second delay was satisfied. No disallowed endpoint, member tool, linked contact spreadsheet, social action, form or unrelated old-domain link was followed. Sensitive cultural details, speaker counts, population and acreage rankings are omitted."
+  },
+  "pdf_review": {
+    "source_pages": 27,
+    "extracted_surrounding_pages": [
+      1,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "rendered_and_visually_inspected_pages": [
+      1,
+      10,
+      11
+    ],
+    "renderer": "Installed Poppler pdftoppm; local source only",
+    "findings": "Rendered cover confirms authorship, Tribal Lead Agency, March28,2024 date and EPA-view disclaimer. Page10 confirms compact chronology. Page11 confirms proposed priorities and incomplete input context. Extracted surrounding pages confirm the implementation/quantification limits.",
+    "temporary_render_pins": [
+      {
+        "filename": "page-1.png",
+        "body_bytes": 204518,
+        "sha256": "e57457d7c1c93806913b8bcb057c0c40313f6c881c275f1c06dfa8517ac52202"
+      },
+      {
+        "filename": "page-10.png",
+        "body_bytes": 274874,
+        "sha256": "0ac33ae06d8bc3480b283fd73fd10750e41dffadf321e99d916d32c8562429d3"
+      },
+      {
+        "filename": "page-11.png",
+        "body_bytes": 208160,
+        "sha256": "a880bb2f73be33c88f33a74308b5b2e758119dfdd1a6045472a601947cc2a94f"
+      }
+    ],
+    "retention": "Only local review renders; inspected images were removed after review, with no PDF page images or full source text published."
+  },
+  "integration": {
+    "base_commit": "9c29ccaf",
+    "prior_profiles_preserved": 504,
+    "all_prior_profile_fields_facts_and_source_clocks_preserved": true,
+    "new_profile_metadata_matches_raw": true,
+    "four_assembled_facts_ids_and_actual_november28_clocks_match": true,
+    "directory_identity_and_own_url_receipt_linked": true,
+    "directory_source_name_and_january30_source_date_preserved": true,
+    "queue_is_handoff_not_approval": true,
+    "final_build_browser_and_release_review": "Parent integrator checks separately; this review does not establish publication.",
+    "ordering_recheck": "After the canonical build rejected appended cross-region order, parent applied a stable region-only sort. This narrow recheck confirms region order, identical Chippewa Cree metadata/facts/IDs/clocks, unchanged content and relative order of all prior504profiles, and parsed equality of nations.json/min. All previously pinned noncanonical source/research files remained byte-identical."
+  },
+  "source_pins": {
+    "data/nations/sources/us-chippewa-cree-own-history-2026-11-28.raw.json": "a282ddb773649e641ed973111c02fc3a7815700d46a9e5523c4ea90def776d31",
+    "data/nations/sources/us-chippewa-cree-own-history-2026-11-28.verify.json": "1b0056ae94cfe0b25da0bab29ee513879c361d537cc279d306f7b09ee10da0d1",
+    "data/nations/sources/us-chippewa-cree-own-history-2026-11-28.respect.json": "c2a507dd95cd34709bb7bceb199505a5bdd605d49160c09068b8d74b154bd101",
+    "data/nations/research/batches/2026-11-28-chippewa-cree-own-history.json": "2cb3fc4d24552c99268b03491a48aff5dd69bee6bb75f14b1f4d089de240ba5d",
+    "data/nations/research/batches/2026-11-28-chippewa-cree-source-quality.json": "c87b91ca5f62498b272956cf776635813dac44ff697b62d41bc36c45b6e733b0",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-identity.json": "8a9fd8e83893ad795d4ea51234a31a91c0c33b11aea4f819be59cd27cd8239aa",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-about.receipt.json": "8f4fd8b2289729a0e3ffaf63412f75e1e194671ca7c2824198a06e32860c4aa4",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-bia-agency.receipt.json": "06f4ff0f3d013977f920e5a725ada4d6cd8bea3e469d3987df0aede5c5ac9a32",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-bia-robots.receipt.json": "5b86daf9f8d80b6c893e3dc1a3e66a9fbb206cce3d3b6262f3516b0007b3717e",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-climate-plan.receipt.json": "ffe91b4124e72bf5e240d79187615344cbec85866bce90a51cd202e98fe48ee9",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-college-home.receipt.json": "da145195268d96449fcab4b497774e7aca1371dabab8a2a4e5b054aaf7a3aa09",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-college-robots.receipt.json": "2cfaecaa654337fc36856da01a8ad2a7c343205394cd8aa61726fdf0d670154a",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-departments.receipt.json": "eefe4223ae13d5b39418402a1e8c0908d24c62e4d367358f4326eb86e99f4383",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-epa-robots.receipt.json": "c1e9f9f33ffc4af795a350d674018f8266f5e3bd1b6666e0e78b1c5babcce7d5",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-federal-robots.receipt.json": "0168765dc0ea4324a8e598416044b8ce0ba9793b05c0011f5e87afa43a64e4d9",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-federal.receipt.json": "57493f512a671be640bd3d0fa31e26e45de5cbbddabe9f5f97ca8656a03aafea",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-home.receipt.json": "7b73f7965540e41fdcfad36061b040ca810785dc18551bb38cc9c31bef5ee200",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-old-own-home.receipt.json": "87962e6de4bbc032797e2cee8cb5c1c2bf2d58fa0753b488c6083e8209667ad9",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-old-own-robots.receipt.json": "3512710720c5ad1a7644fe3adee963991e4b8c13efe276da34bb1772c3531221",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-own-robots.receipt.json": "b8e48bd5c0b5e76aba38f664e526d36a36c769dd47a0ec233359d5cfecb258e9",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-rmtlc-robots.receipt.json": "3a39bd409dcfed7e926e911450cc43df25b38a6fd6432849721915f38a1326b1",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-rmtlc.receipt.json": "5f5e02e6dcc5ba80add61d36538ac1ec33df87add48dd703f595ed2d2b32cb5e",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-umt-directory.receipt.json": "7aa989055aeb474a406b8fd06ebc2b43c29de55f2e0cbaff7a3a086c43cbbb56",
+    "data/nations/research/receipts/2026-11-28-chippewa-cree-umt-robots.receipt.json": "79d1a682b77a8de0a189a2c6aab76f554a4ccd1b05f565163a955dbeceb73dd0",
+    "data/nations/nations.json": "ac02987004c4875455d90209837dd964d780be4afe3b298572b6f9fe7b62d89b",
+    "data/nations/research/us_federal_directory.json": "0d71f269fb240aa1d0b9bc482dc5233d50e2f1047b0e2bed3f6c644903911bf6",
+    "data/nations/research/coverage_queue.json": "0c189b09fea839df1c267122d50a874c53e85d6ac45fb6c4d0b75db0392ae292"
+  },
+  "capture_retention": "Full factual captures were read as temporary local review material only and remain local for parent removal before publication. Exact receipts, short-anchor findings, source hashes and original summaries remain.",
+  "human_review_claimed": false,
+  "person_review_claimed": false,
+  "nation_approval_claimed": false,
+  "nation_endorsement_claimed": false,
+  "integration_reviewed_at": "2026-11-28T02:55:41.953324+00:00"
+}

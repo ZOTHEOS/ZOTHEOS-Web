@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "checked": "2026-11-28",
+  "source_inventory_task": "discover-us-native-hawaiian",
+  "review_kind": "AI-assisted Native Hawaiian-led institutional source discovery and private accountability preparation",
+  "status": "candidate-for-independent-review",
+  "receipts": [
+    {
+      "url": "https://www.hawaiiancouncil.org/about-us/",
+      "final_url": "https://www.hawaiiancouncil.org/about-us/",
+      "retrieved_at": "2026-11-28T02:47:50.923984+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 336217,
+      "sha256": "f98adc80159773761ebf33b224484ddf25dc8ea697de4d8e030330b78472c3e8",
+      "capture_retention": "Exact bytes were measured during local review. Full source captures are temporary local files only, excluded from public publication.",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaiian-1128/council-about.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://aohcc.org/about/",
+      "final_url": "https://aohcc.org/about/",
+      "retrieved_at": "2026-11-28T02:47:50.925803+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 114150,
+      "sha256": "6165f05d1f6704a0298304b04fd34b884ba4584bd0940a7430731417192358ca",
+      "capture_retention": "Exact bytes were measured during local review. Full source captures are temporary local files only, excluded from public publication.",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaiian-1128/civic-about.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://aohcc.org/resources/adopted-resolutions/",
+      "final_url": "https://aohcc.org/resources/adopted-resolutions/",
+      "retrieved_at": "2026-11-28T02:48:27.952555+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 108470,
+      "sha256": "09e4eb15a6f033b4bde9f85983d0f62c8fdadf0c26516bcab335cde248006e21",
+      "capture_retention": "Full source captures are temporary local review files only, excluded from public publication. Exact receipts, hashes and short anchors remain.",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaiian-1128/civic-resolutions.body.html",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://www.hawaiiancouncil.org/robots.txt",
+      "final_url": "https://www.hawaiiancouncil.org/robots.txt",
+      "retrieved_at": "2026-11-28T02:46:50.341979+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 156,
+      "sha256": "b2385f54624d3efead9d859c0223b74e0b0fc18af0df87de4620724620adecac",
+      "capture_retention": "Exact bytes were measured during local review. Full source captures are temporary local files only, excluded from public publication.",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaiian-1128/council-robots.body.txt",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://aohcc.org/robots.txt",
+      "final_url": "https://aohcc.org/robots.txt",
+      "retrieved_at": "2026-11-28T02:46:50.342759+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 151,
+      "sha256": "524284cde6df0b7d38bad36d72a5bd108e55c8a7d4a226c21cc97953282c5f7f",
+      "capture_retention": "Exact bytes were measured during local review. Full source captures are temporary local files only, excluded from public publication.",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaiian-1128/civic-robots.body.txt",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "source_evidence": [
+    {
+      "receipt_index": 0,
+      "anchor": "formerly known as the Council for Native Hawaiian Advancement",
+      "locator": "About Us opening paragraph; member-based nonprofit identity",
+      "event_date": null
+    },
+    {
+      "receipt_index": 1,
+      "anchor": "Our organization is a federation of individual Hawaiian Civic Club",
+      "locator": "About Us opening description",
+      "event_date": null
+    },
+    {
+      "receipt_index": 2,
+      "anchor": "we establish position statements through the adoption of resolutions",
+      "locator": "Adopted Resolutions opening description of annual convention process",
+      "event_date": null
+    }
+  ],
+  "page_updated": {
+    "url": "https://aohcc.org/resources/adopted-resolutions/",
+    "date": "2026-01-19",
+    "scope": "Visible page-update label, not adoption date for every linked resolution or evidence of a2026convention."
+  },
+  "pathways_source": {
+    "id": "hawaiian-civic-resolutions",
+    "title": "Adopted Resolutions",
+    "publisher": "Association of Hawaiian Civic Clubs",
+    "url": "https://aohcc.org/resources/adopted-resolutions/",
+    "reviewed": "2026-11-28"
+  },
+  "pathways_chapter": {
+    "id": "repair-and-accountability",
+    "title": "Make Repair Specific And Accountable",
+    "intro": "A practical proposal for repair should say what changes, who decides, who pays and how the affected people judge the result. The planning method below is a ZOTHEOS proposal for organizing work. It is not an agreement by a Nation, a legal remedy or evidence that any promised benefit has happened.",
+    "steps": [
+      {
+        "title": "Use The Brief And Show The Gaps",
+        "text": "Download the plain-text action brief from this page. Choose one chapter and fill the blank fields in a place you control. The directory’s coverage report and corrections route can help you identify missing public information. This page does not collect your answers.",
+        "scope": "website-now",
+        "source_ids": [
+          "care",
+          "un-legal-note"
+        ]
+      },
+      {
+        "title": "Ask For A Concrete Commitment",
+        "text": "For a proposal you are authorized to advance, name the requested change, responsible institution, resources, consent process, milestone and correction route. Examples to evaluate include a community-directed language budget, a documented access commitment or an agreed land-restoration process. Keep compensation, ownership, representation and service delivery distinct; the affected rights holders decide what is acceptable. The Association of Hawaiian Civic Clubs explains that its annual convention adopts position statements through resolutions, then committees advocate changes. For a private follow-up sheet, separate the published position, requested action and decision-maker’s documented response. Record the issuer, title, document date, source URL, date checked, responsible body and next milestone to verify. Mark a missing response unknown; do not describe an advocacy position as an enacted law, committed budget or completed repair.",
+        "scope": "reader-controlled",
+        "source_ids": [
+          "care",
+          "un-legal-note",
+          "hawaiian-civic-resolutions"
+        ]
+      },
+      {
+        "title": "Track Promises Against Evidence",
+        "text": "A future workflow could compare a public commitment with dated records of what followed. People would choose the measures and decide whether publication is appropriate. A polished report, a meeting or a positive sentiment score must not be substituted for a demonstrated change in authority, access or conditions.",
+        "scope": "future-app",
+        "source_ids": [
+          "care",
+          "un-legal-note"
+        ]
+      }
+    ],
+    "verify": [
+      "Agree on what would count as progress and what would trigger revision or stopping. Record actual observations and uncertainty; do not invent participation, consent or outcomes.",
+      "For allies and institutions: ask what support is wanted, resource the work fairly and accept refusal. The guide is not a mandate to initiate a project in someone else’s name.",
+      "This Native Hawaiian civic example describes one organization’s published process, not authority to speak for every Native Hawaiian person or community. Check the specific resolution and the responsible institution’s own dated records before claiming a response or outcome."
+    ],
+    "deliverable": "A community-directed commitment record: requested change, authorized decision-maker, resources, evidence, review date and a way to correct or stop.",
+    "plate": {
+      "name": "A community-directed commitment record",
+      "parts": [
+        "requested change",
+        "authorized decision-maker",
+        "resources",
+        "evidence",
+        "review date",
+        "a way to correct or stop"
+      ]
+    },
+    "reflection": "If the people affected said this did not help, could the project change course and return control?",
+    "source_ids": [
+      "care",
+      "un-legal-note",
+      "hawaiian-civic-resolutions"
+    ],
+    "examples": [
+      {
+        "nation": "yurok-tribe-us-ca",
+        "fact_ids": [
+          "yurok-tribe-us-ca-e493b7c9",
+          "yurok-tribe-us-ca-ef92def1"
+        ],
+        "practice": {
+          "question": "Hypothetical reader question: How could I distinguish a completed land transaction from later plans and check what a public restoration announcement actually establishes?",
+          "steps": [
+            "Read the Yurok Tribe's July 28, 2026 land-transfer announcement. Start a private ledger with separate columns for the statement, the event date, the publication date, the evidence and what remains unknown. Record the June 30 conveyance separately from the August 1 opening date announced in the release.",
+            "Separate ownership, operation, restoration work, public access and future construction into different rows. Label each row as a reported completed action, an announced plan or a question needing evidence. A future cultural-center plan is not a completed building; a scheduled opening is not a record of later access.",
+            "For a public commitment you are studying, name one observable change and the public record that could demonstrate it. Preserve the original statement and date, then add any later source as a new entry. If no later record has been checked, write that limitation instead of marking success or failure.",
+            "Finish a one-page commitment ledger with the responsible institution, evidence gaps and your next review date. Use it to prepare a precise question for qualified human review; keep sensitive places and private community information out of the public note."
+          ],
+          "boundary": "This is a reading and evidence-organizing exercise, not a property-title search, a legal finding, an audit of the Tribe or permission to visit, collect material or act for the rights holders. The release is the Tribe's public account; it does not establish that every planned benefit later occurred or that another land claim would have the same route or outcome.",
+          "reflection": "What changed in ownership or authority, what was only promised, and what evidence would the people affected need to judge whether repair was useful?"
+        }
+      }
+    ]
+  },
+  "source_limits": [
+    "Hawaiian Council’s own About page identifies its former CNHA name and member-based nonprofit status. This is separate from the Association of Hawaiian Civic Clubs federation. Neither is treated as a single Native Hawaiian government or a complete community inventory.",
+    "No population, club/member count, current officeholder, all-community mandate, sovereignty/recognition finding or membership/citizenship equivalence is published.",
+    "AHCC describes position statements and advocacy. No particular resolution, bill, budget, public response or completed repair is claimed to have been reviewed or achieved.",
+    "The private follow-up sheet is a ZOTHEOS reading proposal, not an endorsed workflow, submission form, campaign, filing, service or current application route.",
+    "No linked HTTP PDF, external database, form, account, phone or email was accessed. No current eligibility, funding availability, financial outcome or universal representation inferred.",
+    "Native Hawaiian peoples, community groups, chosen governing bodies, state agencies, nonprofit institutions and diaspora communities still need separate typed inventories and their own source review."
+  ],
+  "crawl_policy": "Both robots200 checked for declared research reader and ChatGPT-User. Hawaiian Council Crawl-delay3 respected; AHCC requests more than3seconds apart. All factual paths permitted; no query/action, private/admin, account or form accessed.",
+  "capture_retention": "Full factual and robots captures are local temporary review files only, excluded from public publication. Exact receipts, hashes and short anchors remain.",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

@@ -1,0 +1,12 @@
+{
+  "exit": 0,
+  "wall_seconds": 39.87997059998452,
+  "finished_at": "2026-11-28T02:56:08.693337+00:00",
+  "prior_failure": {
+    "finished_at": "2026-11-28T02:54:39.479790+00:00",
+    "exit": 1,
+    "error": "nations not sorted by region; no outputs written",
+    "correction": "Stable sort by region preserves all profile contents and earlier within-region ordering."
+  },
+  "game_exit": 0
+}
