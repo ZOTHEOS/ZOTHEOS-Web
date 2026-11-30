@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "checked": "2026-11-28",
+  "reviewed_at": "2026-11-28T02:51:12.052239+00:00",
+  "review_kind": "AI-assisted source identity and domain-content distinction",
+  "status": "old-domain-quarantined-from-public-profile-and-facts",
+  "old_domain_receipt": {
+    "url": "https://www.chippewacree.org/",
+    "final_url": "https://chippewacree.org/",
+    "retrieved_at": "2026-11-28T02:48:27.393532+00:00",
+    "retrieval_method": "http",
+    "http_status": 200,
+    "body_bytes": 51415,
+    "sha256": "c2b9225229d64702b5776ff5240f4adb2e7af817b6bbe2f390137d18e193cd1c",
+    "redirects": [
+      {
+        "from": "https://www.chippewacree.org/",
+        "to": "https://chippewacree.org/"
+      }
+    ],
+    "user_agent": "ZOTHEOSResearch/1.0",
+    "capture_retention": "Exact bytes remain local only; full factual bodies are excluded from public publication.",
+    "local_capture_at_review": {
+      "filename": "steward-local-chippewa-cree-1128/old-own-home.html",
+      "publicly_retained": false
+    }
+  },
+  "old_robots_receipt": {
+    "url": "https://www.chippewacree.org/robots.txt",
+    "final_url": "https://chippewacree.org/robots.txt",
+    "retrieved_at": "2026-11-28T02:47:52.265107+00:00",
+    "retrieval_method": "http",
+    "http_status": 200,
+    "body_bytes": 174,
+    "sha256": "17cb58899f5eeb493ec067eebcbe2c450548f19fa872adfb547cd54b951cf93f",
+    "redirects": [
+      {
+        "from": "https://www.chippewacree.org/robots.txt",
+        "to": "https://chippewacree.org/robots.txt"
+      }
+    ],
+    "user_agent": "ZOTHEOSResearch/1.0",
+    "capture_retention": "Exact bytes remain local only; full factual bodies are excluded from public publication.",
+    "local_capture_at_review": {
+      "filename": "steward-local-chippewa-cree-1128/old-own-robots.txt",
+      "publicly_retained": false
+    }
+  },
+  "observed_title": "Welcome to the family! - pbn Bobo77 Bobo77 Bobo77 Bobo77 Bobo77",
+  "observation": "The response contains a WordPress page-builder template with unrelated title and no government identity in readable content. This is a current source-quality observation, not proof of who controls the domain or a claim of malicious conduct. No unrelated content links were followed.",
+  "restriction": "Do not use the unhyphenated former-looking domain as an official profile URL or factual source. Its recorded response is identity-check evidence only.",
+  "distinct_hyphenated_own_host": {
+    "about_url": "https://www.chippewa-cree.org/about-us",
+    "corroboration_receipt": "receipts/2026-11-28-chippewa-cree-umt-directory.receipt.json",
+    "institutional_link": "https://www.chippewa-cree.org/team",
+    "scope": "University of Montana links the hyphenated host for the Rocky Boy / Chippewa-Cree government; this is distinct from the unhyphenated response."
+  },
+  "deferred_issues": [
+    "The new own homepage contains generic welcome-template text; the About page has substantive own identity and timeline. No guessed site migration date is supplied.",
+    "Primary establishment instrument and compact text were not independently read; current legal scope is not inferred.",
+    "Historical acreage, population, language-speaker counts and current officeholders require separate scoped reviews."
+  ],
+  "capture_retention": "Full factual response captures are local temporary review files only and excluded from public publication. Exact response URL/status/time/bytes/SHA receipts, short anchors and original summaries remain.",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

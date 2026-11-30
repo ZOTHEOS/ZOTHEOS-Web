@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-28T02:52:45.579467+00:00",
+  "review_kind": "Independent AI-assisted source identity, date, scope and Paths To Action cross-review by a separate research agent",
+  "result": "passed",
+  "source_inventory_task": "discover-us-native-hawaiian",
+  "base_commit": "9c29ccaff07bccdad819eb488fca51e78d4d6c56",
+  "body_receipt_matches": 5,
+  "exact_evidence_anchors_checked": 3,
+  "checks": [
+    "Read all three actual institutional pages and both robots responses. All five local captures match recorded HTTP response bytes and SHA256 values. The cited public paths are permitted for ZOTHEOSResearch/1.0 and ChatGPT-User. Hawaiian Council declares a 3-second delay; its recorded content read occurs more than a minute after the robots check. AHCC factual requests to different pages are more than 3 seconds apart.",
+    "Hawaiian Council identifies itself as formerly CNHA and as a member-based nonprofit. The Association of Hawaiian Civic Clubs describes itself as a nonprofit federation of clubs across Hawaiʻi and the continental United States. They remain distinct institutions; neither is categorized as the sole Native Hawaiian government, citizenship registry or universal rights-holder representative.",
+    "All three short evidence anchors occur exactly in their cited response text. The AHCC process paragraph supports convention position statements through resolutions followed by committee advocacy for legislative, policy, program or other changes. It establishes no particular enacted measure, funded commitment, response or completed repair.",
+    "The visible resolutions-page update is January 19, 2026. That is a page-update label, not an adoption date for all linked resolutions, a verified 2026 convention date or proof of present implementation. The new undated framework source correctly omits as_of and records the actual November 28 review date.",
+    "The public private-sheet method is framed as reader-controlled preparation. It separates issuer, document date, source URL, check date, requested action, responsible decision-maker, documented response and next verification milestone. A missing response is unknown. No form submission, campaign instruction, representative appointment, service eligibility, endorsement or existing application capability is implied.",
+    "Compared current pathways.json with the exact base. Only one source row was appended; all old source rows remain unchanged. Only the repair-and-accountability chapter changes: its middle reader-controlled step text/source_ids, one appended verification sentence and chapter source_ids. The first and third steps, three-lane structure, intro, deliverable, plate, reflection and existing Yurok example are unchanged. All other chapters and top-level values remain equal.",
+    "The batch copy of the chapter exactly matches current canonical Paths data. The verification text expressly limits the example to one organization’s published process and requires the relevant resolution and institution’s own dated records before claiming a response or outcome.",
+    "No linked resolution PDF or database was opened. No club/member count, current leadership, funding availability, legal outcome, public response or blanket Native Hawaiian representation claim was added. No local factual body is included among public pins."
+  ],
+  "source_pins": {
+    "data/nations/research/batches/2026-11-28-hawaiian-institutions.json": "6504270ebbd57df4a3d8d3ab502797ba526520e613c2d140ef40424692dc44bd",
+    "data/nations/pathways.json": "bef5a3864a960db25f2deef7972c3a9efa76ac2c4cb5c577a66b2e39f5c6967d",
+    "data/nations/research/receipts/2026-11-28-hawaiian-civic-about.receipt.json": "60145692a8035266b5f8d7d5255d47931b28e517bcf119ef0a26c7c64c9e0ecd",
+    "data/nations/research/receipts/2026-11-28-hawaiian-civic-resolutions.receipt.json": "e9454b9963940b607090de2910dce983c0eb710a9f952a794c6976468b571bfd",
+    "data/nations/research/receipts/2026-11-28-hawaiian-civic-robots.receipt.json": "9d62d8801a4345fb3feac597bfc5ea56bb551ec829243925a1ae3e63225178b3",
+    "data/nations/research/receipts/2026-11-28-hawaiian-council-about.receipt.json": "6328142d83388550820ee898870e53bb1e68274bc74ae0db8ed5af4e434f3f87",
+    "data/nations/research/receipts/2026-11-28-hawaiian-council-robots.receipt.json": "1540854b9ada3df9c1e07439ed4370f337c760b87095a2890d64ba3c4b6b6d2b"
+  },
+  "publication_boundary": "Full factual and robots captures remain local review files and must be excluded from public publication. Public pins contain only the research ledger, canonical Paths data and metadata receipts.",
+  "person_review_claimed": false,
+  "human_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "nation_approval_claimed": false
+}

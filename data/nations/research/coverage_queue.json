@@ -2099,9 +2099,13 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "chippewa-cree-own-site-2026-11-28",
+        "chippewa-cree-climate-plan-2026-11-28",
+        "stone-child-college-2026-11-28",
+        "umt-chippewa-cree-directory-2026-11-28"
       ],
       "review": {
         "identity": "pending",
@@ -2117,9 +2121,34 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://www.chippewa-cree.org/about-us",
+          "final_url": "https://www.chippewa-cree.org/about-us",
+          "retrieved_at": "2026-11-28T02:47:24.393739+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 912389,
+          "sha256": "3cbe01b84514bdbf5fa2272a14b62e138cfdf41d4eb500af4d60a0563dedba8a",
+          "redirects": [],
+          "user_agent": "ZOTHEOSResearch/1.0",
+          "capture_retention": "Exact response bytes are local review captures only. Public publication keeps receipts, short anchors and original summaries; full factual bodies are excluded.",
+          "local_capture_at_review": {
+            "filename": "steward-local-chippewa-cree-1128/about.html",
+            "publicly_retained": false
+          },
+          "source_id": "chippewa-cree-own-site-2026-11-28",
+          "evidence_receipt": "receipts/2026-11-28-chippewa-cree-about.receipt.json",
+          "receipt_id": "r-90fafd07c64e096b"
+        }
+      ],
+      "updated_at": "2026-11-28T02:52:27.160527+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "profile_disposition": "exists_in_registry",
+      "identity_receipt": "receipts/2026-11-28-chippewa-cree-identity.json",
+      "identity_review_kind": "Explicit source-backed identity review",
+      "note": "Four own-source facts and exact government identity packet assembled; independent source/respect review and publication gates remain. Historical source dates preserved, proposals and institutional missions not claimed as achieved outcomes. Naming and source-quality/chronology limits explicitly recorded."
     },
     {
       "task_id": "profile-us-fed-3431a878eb72",
@@ -2133,9 +2162,10 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "chitimacha-own-site-2026-11-28"
       ],
       "review": {
         "identity": "pending",
@@ -2151,9 +2181,33 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://www.chitimacha.gov/",
+          "final_url": "https://www.chitimacha.gov/",
+          "retrieved_at": "2026-11-28T02:47:50.828872+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 35207,
+          "sha256": "4091a188752a16080fbb988a2a3c4b4a2bf17ad36ca9a40dc0fbcf18a29790c7",
+          "user_agent": "ZOTHEOSResearch/1.0",
+          "capture_retention": "Exact response bytes are temporary local review material only; full captures are excluded from public publication.",
+          "local_capture_at_review": {
+            "filename": "steward-local-chitimacha-1128/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "chitimacha-own-site-2026-11-28",
+          "evidence_receipt": "receipts/2026-11-28-chitimacha-home.receipt.json",
+          "receipt_id": "r-16303ff404792d5e"
+        }
+      ],
+      "updated_at": "2026-11-28T02:52:27.305162+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "profile_disposition": "exists_in_registry",
+      "identity_receipt": "receipts/2026-11-28-chitimacha-identity.json",
+      "identity_review_kind": "Explicit source-backed identity review",
+      "note": "Four own-source facts and exact government identity packet assembled; independent source/respect review and publication gates remain. Historical source dates preserved, proposals and institutional missions not claimed as achieved outcomes. Naming and source-quality/chronology limits explicitly recorded."
     },
     {
       "task_id": "profile-us-fed-917d6f003299",
@@ -62631,8 +62685,11 @@
       "region": "us-inclusion-special-scopes",
       "priority": 94,
       "priority_reason": "owner_priority_inclusive_us_coverage",
-      "status": "pending",
-      "allowed_source_ids": [],
+      "status": "needs_review",
+      "allowed_source_ids": [
+        "hawaiian-council-institutions-2026-11-28",
+        "hawaiian-civic-clubs-2026-11-28"
+      ],
       "review": {
         "identity": "pending",
         "sources": "pending",
@@ -62649,9 +62706,29 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": "2026-10-14T05:19:07.385656+00:00",
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://aohcc.org/resources/adopted-resolutions/",
+          "final_url": "https://aohcc.org/resources/adopted-resolutions/",
+          "retrieved_at": "2026-11-28T02:48:27.952555+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 108470,
+          "sha256": "09e4eb15a6f033b4bde9f85983d0f62c8fdadf0c26516bcab335cde248006e21",
+          "capture_retention": "Full source captures are temporary local review files only, excluded from public publication. Exact receipts, hashes and short anchors remain.",
+          "local_capture_at_review": {
+            "filename": "steward-local-hawaiian-1128/civic-resolutions.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "hawaiian-civic-clubs-2026-11-28",
+          "evidence_receipt": "receipts/2026-11-28-hawaiian-civic-resolutions.receipt.json",
+          "receipt_id": "r-fac23d1acc419268"
+        }
+      ],
+      "updated_at": "2026-11-28T02:49:36.012999+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Read two distinct Native Hawaiian-led institutional accounts and AHCC’s adopted-resolution process. Added bounded private accountability reading proposal; no community/government denominator or achieved legal/budget outcome. Further typed inventories pending; independent review and publication gates remain."
     },
     {
       "task_id": "discover-us-alaska-communities",
@@ -64312,6 +64389,80 @@
       "next_attempt_after": null,
       "lease_until": null,
       "note": "Own wetland plan recounts1908/1958 stages; own About1985 recognition wording and present acreage excluded. Review primary termination/restoration chronology separately; do not infer present legal status or use signed2021 filename as document year."
+    },
+    {
+      "task_id": "followup-native-hawaiian-typed-inventories",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "Native Hawaiian typed community, institution, chosen-government and diaspora inventories",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "hawaiian-council-institutions-2026-11-28",
+        "hawaiian-civic-clubs-2026-11-28"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "topics": [
+          "land_rights",
+          "sovereignty",
+          "history",
+          "language",
+          "community_led_efforts"
+        ],
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-11-28T02:49:35.885262+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Two own-published nonprofit/federation starting points, not a complete list or single governing body. Keep specific communities, chosen authorities, organizations, state agencies and diaspora categories distinct. No recognition, citizenship or universal mandate inferred."
+    },
+    {
+      "task_id": "followup-chitimacha-constitutional-chronology",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Chitimacha constitutional adoption and approval chronology",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "us-east-southeast",
+      "priority": 90,
+      "priority_reason": "conflicting_own_source_chronology",
+      "status": "pending",
+      "allowed_source_ids": [
+        "chitimacha-own-site-2026-11-28"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "topics": [
+          "sovereignty",
+          "history"
+        ],
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-11-28T02:52:26.823936+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Own Tribal History reports November7,1970GeneralCouncil adoption and January14,1971Interior approval; own Tribal Government gives September14,1970adoption. Primary Constitution, voting and approval records needed. Do not silently choose an exact adoption day; those conflicting days excluded from public facts."
     }
   ]
 }

@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-28T02:53:21.361312+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/film_recovery",
+  "review_kind": "Independent retained-source identity, historical chronology, undated-program scope, evidence, robots and publication-boundary review",
+  "status": "approved-with-stated-source-limits",
+  "registry_id": "chitimacha-tribe-of-louisiana-us-la",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "source_pins": {
+    "data/nations/sources/us-chitimacha-own-history-2026-11-28.raw.json": "a354a873129b6f85ec8a14b55eaa0c86de3df9e5898c35cc2a229cb14ee7b152",
+    "data/nations/sources/us-chitimacha-own-history-2026-11-28.verify.json": "0efea952913ddb2f292572d2ebbf799ff8691894c8b93bb557043ddedc71c1f6",
+    "data/nations/sources/us-chitimacha-own-history-2026-11-28.respect.json": "cb6cea559376c780471f54240896e3a2870791f830a68fae7556fead14d4e93f",
+    "data/nations/research/batches/2026-11-28-chitimacha-own-history.json": "ff031305a2bd009dd8e5b2d80479364db4619ee8cf938f7b6035cc8350a21956",
+    "data/nations/research/receipts/2026-11-28-chitimacha-identity.json": "44df0af5608a81a044656a5d608514ef34b2650d8611d30e76861ebf04f4cabc",
+    "data/nations/research/receipts/us-bia-directory.json": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "data/nations/research/receipts/us-bia-directory.receipt.json": "161009daaca3d9ecb4ef3afcd5fb902d528027cd94087ecb71a7582af6b96e7f",
+    "data/nations/research/receipts/2026-11-28-chitimacha-education.receipt.json": "b48b65620c22151f7fa2092b159414cf3a06fc852373ac198677b7e1e08be396",
+    "data/nations/research/receipts/2026-11-28-chitimacha-federal-robots.receipt.json": "d63b80c122da0f9b4efab2fd8839b874214d7d625f3821b03cf39dfc4fd85d28",
+    "data/nations/research/receipts/2026-11-28-chitimacha-federal.receipt.json": "a65107d1428ceb58caa7c5004472bd4745aa1c21d1da2a3a24acdb78731fe910",
+    "data/nations/research/receipts/2026-11-28-chitimacha-government.receipt.json": "cbf1195ba0e4a44d643706b31bf44fa270767bb698d5099a65f0ad0a2998a218",
+    "data/nations/research/receipts/2026-11-28-chitimacha-history.receipt.json": "ad2679a268105e4cfed63e020af6651b1776ff6cec197972cb846f1eb933fe93",
+    "data/nations/research/receipts/2026-11-28-chitimacha-home.receipt.json": "ee33630a4854a36bae522039b3f0fb5a9f32612fd63eb045f4f45b096a9daa76",
+    "data/nations/research/receipts/2026-11-28-chitimacha-language.receipt.json": "55e2eb5d3a50b6805d3e2b5f1ed52386373d8eb37d00871a7ec7ba0e6549248f",
+    "data/nations/research/receipts/2026-11-28-chitimacha-own-robots.receipt.json": "b981055c4e23cbbfa279c70b6e4ce959c3561140ce2e72dc10afd51884a47a55",
+    "data/nations/nations.json": "ac02987004c4875455d90209837dd964d780be4afe3b298572b6f9fe7b62d89b",
+    "data/nations/research/us_federal_directory.json": "0d71f269fb240aa1d0b9bc482dc5233d50e2f1047b0e2bed3f6c644903911bf6",
+    "data/nations/research/coverage_queue.json": "0c189b09fea839df1c267122d50a874c53e85d6ac45fb6c4d0b75db0392ae292"
+  },
+  "checks": [
+    {
+      "check": "receipt-integrity",
+      "result": "pass",
+      "detail": "All eight current individual receipts and all nested batch receipts match actual retained response lengths and SHA256. Six factual responses and two robots responses are HTTP200. Full factual bodies were read locally; no new source fetch was performed during this independent review."
+    },
+    {
+      "check": "robots-and-rate-limits",
+      "result": "pass",
+      "detail": "The own robots file permits the five cited public paths for ZOTHEOSResearch/1.0 and ChatGPT-User and declares Crawl-delay10. Actual successive factual-request start gaps are 37.314797, 10.517833, 10.500566, 10.508005 seconds, all at least10. Robots retrieval precedes factual reads. Govinfo robots separately permits the federal notice path."
+    },
+    {
+      "check": "literal-anchors-and-source-dates",
+      "result": "pass",
+      "detail": "Each of the four evidence anchors is literal in the corresponding parsed own-source body. Actual check dates are2026-11-28. History uses event1916 and education uses latest event1978, distinct from undated page publication. Governance and language as_of remain null; footer and check dates are not converted into program dates."
+    },
+    {
+      "check": "land-history-scope",
+      "result": "pass",
+      "detail": "The own Tribal History account explicitly describes land put into trust in1916 for beneficial use of the Tribe, creating the reservation. Public copy attributes this account and omits present acreage, title conclusions, exclusive broader homeland ownership, legal remedies or an independent recognition finding."
+    },
+    {
+      "check": "governance-scope",
+      "result": "pass",
+      "detail": "The government page describes five elected officials: chairman, vice-chairman, secretary/treasurer and two council members at large. The concise fact preserves institutional structure without treating it as a fresh election, officeholder, term or eligibility result."
+    },
+    {
+      "check": "education-history-scope",
+      "result": "pass",
+      "detail": "The own education page separately states a home-based school in1932 and a new facility in1978, primarily funded by BIA. The fact preserves those dated milestones and does not infer present enrollment, current accessibility, recent construction or independently audited outcomes."
+    },
+    {
+      "check": "language-program-scope",
+      "result": "pass",
+      "detail": "The undated language page describes teaching at the tribal school and early learning center and software requested by interested Tribal members. The proposed fact preserves that audience and source attribution. It does not promise current downloads, unrestricted eligibility, language proficiency outcomes, licensing permission or reproduce language software."
+    },
+    {
+      "check": "identity-and-place",
+      "result": "pass",
+      "detail": "Own homepage and history/government pages identify Chitimacha Tribe of Louisiana. The fresh January30,2026 federal notice uses the exact name, and the hash-verified historical BIAOBJECTID233 links the same https://www.chitimacha.gov/ URL. BIA acquisition remains October12,2026. The Charenton/St.MaryParish description is a bounded place account, not a boundary or title finding; no broader people or language name is silently assigned as a government alias."
+    },
+    {
+      "check": "constitutional-chronology-hold",
+      "result": "pass",
+      "detail": "The own government page states September14,1970 adoption, while the own history states November7,1970 General Council vote and January14,1971 Interior approval. These may describe separate stages or contain a discrepancy. The packet openly defers the primary constitutional chronology and publishes no exact adoption-day fact."
+    },
+    {
+      "check": "canonical-and-directory-integration",
+      "result": "pass",
+      "detail": "Actual canonical profile has exactly four facts matching every proposed text, kind, as_of, source and evidence field, with computed IDs and checked/last_verified2026-11-28. All source identity and place fields match the packet. Federal directory3431a878eb72 confirms the same registryID, own name, URL and identity receipt. Queue profile task links that identity and exists_in_registry while retaining needs_review; separate followup-chitimacha-constitutional-chronology remains pending. No exact adoption-day fact was introduced."
+    }
+  ],
+  "blocking_issues": [],
+  "remaining_limits": [
+    "Primary constitutional documents, vote records, approval and amendment chronology remain unreviewed. No date is silently selected.",
+    "No current title, acreage, officeholder, service eligibility, download availability, educational outcome or emergency finding is made.",
+    "Institutional histories are attributed own-source accounts, not independent legal or financial determinations.",
+    "This is an AI-assisted source review, not human review, Nation permission or endorsement."
+  ],
+  "integration_scope": "Canonical facts, identity metadata, federal-directory crosswalk, profile queue identity links and pending constitutional followup were independently checked against the approved packet after parent integration. This reviewer made no shared canonical edits.",
+  "capture_policy": "Source pins contain public packets, batch, identity and receipt JSON only. Local full-body HTML and robots captures are excluded from public pins and publication. No personal contact details, forms or source-page copies are reproduced.",
+  "integration_recheck": {
+    "checked_at": "2026-11-28T02:55:42.697344+00:00",
+    "scope": "Narrow recheck after stable region-only ordering correction. No source research or packet changes.",
+    "base_commit": "9c29ccaf",
+    "result": "pass",
+    "old_profiles_preserved": 504,
+    "old_profile_content_changes": 0,
+    "old_relative_within_region_order_preserved": true,
+    "chitimacha_raw_fact_and_metadata_equality": true,
+    "json_and_min_parsed_equality": true,
+    "refreshed_existing_pins": [
+      "data/nations/nations.json"
+    ],
+    "note": "All504baseline profiles retain exact parsed content. Chitimacha retains all four approved fact fields and actual Nov28 check clocks. The registry is ordered by region; baseline profile relative order within each region is preserved. Only existing nations.json/min pins were refreshed."
+  }
+}

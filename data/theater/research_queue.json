@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-26",
+  "updated": "2026-11-28",
   "scope": "Worldwide growing collection with Indigenous voices first. Inclusive geography, current availability and deeper source context remain ongoing; no complete-coverage claim.",
   "items": [
     {
@@ -475,7 +475,7 @@
     },
     {
       "id": "kumu-hina",
-      "status": "reviewed-candidate",
+      "status": "published-verified",
       "title": "Kumu Hina",
       "reason": "Current official film site links exact authorized complete YouTube edition; producer channel cross-check and provider embed flag reviewed separately.",
       "next": "Publish only after canonical checks and browser review; actual audiovisual, captions and per-viewer access remain unverified.",
@@ -491,7 +491,32 @@
       "source_batch": "research/batches/2026-11-26-kumu-hina.json",
       "independent_review": "research/batches/2026-11-26-kumu-hina-independent-review.json",
       "viewing": "full-film",
-      "edition": "7Zeond28-UA;77min selected YouTube edition, distinct from PIC60min listing"
+      "edition": "7Zeond28-UA;77min selected YouTube edition, distinct from PIC60min listing",
+      "publication": {
+        "pull_request": "https://github.com/ZOTHEOS/ZOTHEOS-Web/pull/60",
+        "verified_at": "2026-11-26T03:05:36.825961+00:00",
+        "scope": "Exact live reviewed file bytes, Vercel identifiers and headers verified; no actual playback/caption-quality claim."
+      }
+    },
+    {
+      "id": "leitis-in-waiting",
+      "status": "reviewed-candidate",
+      "title": "Leitis in Waiting",
+      "viewing": "full-film",
+      "checked": "2026-11-28",
+      "reason": "Authorized producer-channel full edition, distinct from embedded trailer and Lady Eva short; exact channel chain independently reviewed.",
+      "next": "Publish after canonical, browser and release checks; original release year remains unresolved, actual playback/subtitle quality/viewer access unverified.",
+      "source_urls": [
+        "https://www.leitisinwaiting.com/",
+        "https://www.qwaves.com/",
+        "https://www.qwaves.com/leitis-in-waiting",
+        "https://static1.squarespace.com/static/5ac3f0954cde7a12bf340596/t/5ac5f5a7562fa74874717066/1522922920110/Leitis+in+Waiting+Press+Kit.pdf",
+        "https://www.piccom.org/programs/tonga-leiti-1",
+        "https://www.youtube.com/watch?v=AAAVm8DgcVM"
+      ],
+      "source_batch": "research/batches/2026-11-28-leitis-in-waiting.json",
+      "independent_review": "research/batches/2026-11-28-leitis-independent-review.json",
+      "edition": "AAAVm8DgcVM; selected72minute official channel edition; film year unknown."
     }
   ]
 }

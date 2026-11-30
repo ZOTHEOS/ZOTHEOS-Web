@@ -1,0 +1,508 @@
+{
+  "schema_version": 1,
+  "review_kind": "Independent AI-assisted offline Chrome functional, layout and visual review",
+  "result": "passed",
+  "reviewed_at_start": "2026-11-30T00:24:13.489421+00:00",
+  "reviewed_at_end": "2026-11-30T00:24:24.464772+00:00",
+  "chrome_version": "158.0.8127.38",
+  "method": "Chrome through Playwright, exact local files with current Vercel headers, all external traffic aborted. Reduced motion enabled and device_scale_factor 1; viewport emulation only.",
+  "viewport_pixels": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      844
+    ]
+  ],
+  "page_viewport_checks": 15,
+  "observations": [
+    {
+      "page": "directory",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": [
+        {
+          "query": "Chippewa Cree Indians of the Rocky Boy's Reservation, Montana",
+          "focused_name": "Chippewa Cree Indians of the Rocky Boy's Reservation, Montana",
+          "destination": "/nations/chippewa-cree-tribe-us-mt"
+        },
+        {
+          "query": "Chitimacha Tribe of Louisiana",
+          "focused_name": "Chitimacha Tribe of Louisiana",
+          "destination": "/nations/chitimacha-tribe-of-louisiana-us-la"
+        }
+      ],
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "chippewa-cree-tribe-us-mt",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "Four exact canonical facts, checked dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.chippewa-cree.org/about-us",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "chitimacha-tribe-of-louisiana-us-la",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "Four exact canonical facts, checked dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.chitimacha.gov/",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Paths",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "Keyboard chapter navigation, three scope lanes, exact private follow-up text, reviewed AHCC source and response/mandate limits verified.",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "Selected Full Film, exact 72 min runtime, unresolved release year and caption-track metadata limits, official source, one search + Full Film + Watch Here result, provider thumbnail URL/alt and Play-first inline frame verified.",
+      "iframe_src": "https://www.youtube-nocookie.com/embed/AAAVm8DgcVM?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+      "filter_mode": "desktop filter panel already visible",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "external_requests_aborted": [
+        {
+          "url": "https://i.ytimg.com/vi/RhDdAONYZeQ/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BitgVgGlsXk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBlKFswDw==&rs=AOn4CLDHuTf8pJRK_iBOrkOCW4XKefqSlg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/cqa74JV8xVk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBSKC8wDw==&rs=AOn4CLAO6Vco5MLfpZk6frCPe1VuB6ViVg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/lIjstCO22VE/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBEKCwwDw==&rs=AOn4CLBQ_HtREGdz62uThBh0wyS747qyqA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://www.youtube-nocookie.com/embed/AAAVm8DgcVM?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+          "resource_type": "document"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/RhDdAONYZeQ/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BitgVgGlsXk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBlKFswDw==&rs=AOn4CLDHuTf8pJRK_iBOrkOCW4XKefqSlg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/cqa74JV8xVk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBSKC8wDw==&rs=AOn4CLAO6Vco5MLfpZk6frCPe1VuB6ViVg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/lIjstCO22VE/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBEKCwwDw==&rs=AOn4CLBQ_HtREGdz62uThBh0wyS747qyqA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/SWqC2WRN2S4/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBkKGUwDw==&rs=AOn4CLCcTOja_pFMMiPHUolENfqZ7_Rq5A",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://assets.nfbcdn.ca/medias/norman/thumbs_xlarge/2016/angry_inuk_XL_pGHqiKY.jpg?w=704&h=396",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://assets.nfbcdn.ca/medias/norman/thumbs_xlarge/2022/bill-reid-remembers-XL.jpg?w=704&h=396",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.vimeocdn.com/video/764947225-faebf8a940b2e0f060963ea3568e7980cf4900e602ee8a34d2a917cc79edf090-d_2400?region=us",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Wr-jackHWCw/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/ftFbCwJfs1I/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7Zeond28-UA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgTyg1MA8=&rs=AOn4CLDIOia9xKnXIg5rVZR0oLenVUlfjA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/AAAVm8DgcVM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgVihyMA8=&rs=AOn4CLDXaUmmdU7PziTCtBKyFV5BZlphEw",
+          "resource_type": "image"
+        }
+      ]
+    },
+    {
+      "page": "directory",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": [
+        {
+          "query": "Chippewa Cree Indians of the Rocky Boy's Reservation, Montana",
+          "focused_name": "Chippewa Cree Indians of the Rocky Boy's Reservation, Montana",
+          "destination": "/nations/chippewa-cree-tribe-us-mt"
+        },
+        {
+          "query": "Chitimacha Tribe of Louisiana",
+          "focused_name": "Chitimacha Tribe of Louisiana",
+          "destination": "/nations/chitimacha-tribe-of-louisiana-us-la"
+        }
+      ],
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "chippewa-cree-tribe-us-mt",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "Four exact canonical facts, checked dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.chippewa-cree.org/about-us",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "chitimacha-tribe-of-louisiana-us-la",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "Four exact canonical facts, checked dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.chitimacha.gov/",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Paths",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "Keyboard chapter navigation, three scope lanes, exact private follow-up text, reviewed AHCC source and response/mandate limits verified.",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "Selected Full Film, exact 72 min runtime, unresolved release year and caption-track metadata limits, official source, one search + Full Film + Watch Here result, provider thumbnail URL/alt and Play-first inline frame verified.",
+      "iframe_src": "https://www.youtube-nocookie.com/embed/AAAVm8DgcVM?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+      "filter_mode": "responsive Filters button opened panel",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "external_requests_aborted": [
+        {
+          "url": "https://www.youtube-nocookie.com/embed/AAAVm8DgcVM?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+          "resource_type": "document"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Wr-jackHWCw/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/ftFbCwJfs1I/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7Zeond28-UA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgTyg1MA8=&rs=AOn4CLDIOia9xKnXIg5rVZR0oLenVUlfjA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/AAAVm8DgcVM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgVihyMA8=&rs=AOn4CLDXaUmmdU7PziTCtBKyFV5BZlphEw",
+          "resource_type": "image"
+        }
+      ]
+    },
+    {
+      "page": "directory",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": [
+        {
+          "query": "Chippewa Cree Indians of the Rocky Boy's Reservation, Montana",
+          "focused_name": "Chippewa Cree Indians of the Rocky Boy's Reservation, Montana",
+          "destination": "/nations/chippewa-cree-tribe-us-mt"
+        },
+        {
+          "query": "Chitimacha Tribe of Louisiana",
+          "focused_name": "Chitimacha Tribe of Louisiana",
+          "destination": "/nations/chitimacha-tribe-of-louisiana-us-la"
+        }
+      ],
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "chippewa-cree-tribe-us-mt",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "Four exact canonical facts, checked dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.chippewa-cree.org/about-us",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "chitimacha-tribe-of-louisiana-us-la",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "Four exact canonical facts, checked dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.chitimacha.gov/",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "Paths",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "Keyboard chapter navigation, three scope lanes, exact private follow-up text, reviewed AHCC source and response/mandate limits verified.",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "Selected Full Film, exact 72 min runtime, unresolved release year and caption-track metadata limits, official source, one search + Full Film + Watch Here result, provider thumbnail URL/alt and Play-first inline frame verified.",
+      "iframe_src": "https://www.youtube-nocookie.com/embed/AAAVm8DgcVM?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+      "filter_mode": "responsive Filters button opened panel",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "external_requests_aborted": [
+        {
+          "url": "https://www.youtube-nocookie.com/embed/AAAVm8DgcVM?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+          "resource_type": "document"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/RhDdAONYZeQ/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BitgVgGlsXk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBlKFswDw==&rs=AOn4CLDHuTf8pJRK_iBOrkOCW4XKefqSlg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/cqa74JV8xVk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBSKC8wDw==&rs=AOn4CLAO6Vco5MLfpZk6frCPe1VuB6ViVg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/lIjstCO22VE/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBEKCwwDw==&rs=AOn4CLBQ_HtREGdz62uThBh0wyS747qyqA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/SWqC2WRN2S4/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBkKGUwDw==&rs=AOn4CLCcTOja_pFMMiPHUolENfqZ7_Rq5A",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://assets.nfbcdn.ca/medias/norman/thumbs_xlarge/2016/angry_inuk_XL_pGHqiKY.jpg?w=704&h=396",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Wr-jackHWCw/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/ftFbCwJfs1I/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7Zeond28-UA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgTyg1MA8=&rs=AOn4CLDIOia9xKnXIg5rVZR0oLenVUlfjA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/AAAVm8DgcVM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgVihyMA8=&rs=AOn4CLDXaUmmdU7PziTCtBKyFV5BZlphEw",
+          "resource_type": "image"
+        }
+      ]
+    }
+  ],
+  "page_errors": [],
+  "csp_violations": [],
+  "local_missing_assets": [],
+  "external_requests_aborted_total": 33,
+  "external_requests_aborted_by_type": {
+    "image": 30,
+    "document": 3
+  },
+  "source_pins": {
+    "vercel.json": "0e9c8bb720bbaf0c70f2cf425fe592592b12a1f323da288293e8e0191ce200bf",
+    "data/nations/nations.json": "ac02987004c4875455d90209837dd964d780be4afe3b298572b6f9fe7b62d89b",
+    "data/nations/pathways.json": "bef5a3864a960db25f2deef7972c3a9efa76ac2c4cb5c577a66b2e39f5c6967d",
+    "data/nations/research/us_federal_directory.json": "0d71f269fb240aa1d0b9bc482dc5233d50e2f1047b0e2bed3f6c644903911bf6",
+    "data/theater/films.json": "64c9f5748e95cc65597beeb5a520c6850bfe96aa483e7407a77f8f53da328342",
+    "data/theater/preview_policy.json": "d1f098a8f69e125c4176c71ee18610b11d648c7d559f0625459a38d0eb2f3592",
+    "data/theater/caption_tracks.json": "6f51c6ef33fc50fc9a8565fa04b6c3b896ffc33ebd3b769492888a0c934743a8",
+    "nations/directory.html": "5e14e3cf8e84af724f91d59a46e5ff95a383281edde2ca8921f08d0db5386a93",
+    "nations/paths-to-action.html": "fa1826712a86f726285a143e8c871a3a0ef8ecd0baa8e02f1362081f0cb91e21",
+    "theater.html": "5c58d1b08e5685163ea1cf4516f8b3911d06dbdb9296d6f502e0c2b5229c9d5a",
+    "static/appearance/controls.js": "bc1cd8bc4615a0e8b5841aa9b7136a023b6a7b8adf3f1f5a801caa0f2023aeb0",
+    "nations/chippewa-cree-tribe-us-mt.html": "08ddc7175f9e951d19afefc0af02d516d523c9277a4a896d098e7355fd0d594e",
+    "nations/chitimacha-tribe-of-louisiana-us-la.html": "db3203076d10c6c92a755986f61761aa256697d171e619728c273ee4770d1010"
+  },
+  "source_pins_before_after_equal": true,
+  "person_review_claimed": false,
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "limits": [
+    "No actual AV playback, subtitle quality, physical-device use or successful provider image rendering was tested. External provider documents and images were deliberately aborted.",
+    "Browser viewport emulation is not a physical mobile-device check. Exact source URLs, runtime, labels and metadata limits were checked against canonical data."
+  ],
+  "visual_reviewed_at": "2026-11-30T00:25:06.989628+00:00",
+  "source_dates_preserved": "Source and profile check dates remain November 28, 2026. Browser review occurred on the actual UTC timestamps recorded here after the resumed session; source dates were not refreshed.",
+  "visual_review": {
+    "screenshots_inspected": 6,
+    "normal_viewport_only": true,
+    "profile_pages": 2,
+    "paths_pages": 1,
+    "widths": [
+      1440,
+      390
+    ],
+    "result": "passed",
+    "observations": [
+      "Both profile Facts views have legible factual text, clear type hierarchy, visible keyboard focus, wrapped source links and dates within the viewport. The own-site links remain the exact canonical destinations.",
+      "Desktop Paths retains the chapter rail and three distinct scope lanes. The mobile private-follow-up step wraps to the narrow viewport, with the guidance continuing through normal vertical scrolling. No horizontal clipping or overlap was observed in the six settled captures.",
+      "The initial immediate screenshots included incomplete browser paint after keyboard scrolling. A brief compositor settling interval and two animation frames produced stable captures with unchanged production files. This was a capture-timing issue, not a confirmed site defect."
+    ],
+    "captures": [
+      {
+        "filename": "chippewa-cree-tribe-us-mt-1440.png",
+        "body_bytes": 86989,
+        "sha256": "08cc9fe9d68ca970985bb5a970d624ad8385c6cb5843bd3604f0d3a7fb72629f",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "chitimacha-tribe-of-louisiana-us-la-1440.png",
+        "body_bytes": 89672,
+        "sha256": "288f879c7679d9b41f284a853313328c8c1528eb0bcc2b7b7d47a9445b55e4a1",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "paths-repair-1440.png",
+        "body_bytes": 182986,
+        "sha256": "3ed78a7fb0d10dbc42b1fe873bf55dfab358a498a0d61a9b708cff08c85b763e",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "chippewa-cree-tribe-us-mt-390.png",
+        "body_bytes": 59339,
+        "sha256": "2571042e3137664e41c0fa8ba107e84a7087531030614333e1a98b778fcf60c5",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "chitimacha-tribe-of-louisiana-us-la-390.png",
+        "body_bytes": 55524,
+        "sha256": "bd65dff4aa0aac571fcd27e76efdaf620c5c232410eb94def680ebb104650b10",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "paths-repair-390.png",
+        "body_bytes": 90246,
+        "sha256": "a66f091bfbea22ad7264ca206ce9e0f10b843e2375c1da39ebb45677e8c012c9",
+        "reviewed": true,
+        "publicly_retained": false
+      }
+    ]
+  },
+  "harness_adjustments": [
+    "Restricted the Paths reader-controlled selector to article.pw-step.pw-reader-controlled because the same scope class also labels the existing Yurok example. No site change was required.",
+    "Repeated the bounded browser checks with a 650 ms settling interval and two animation frames before screenshots to resolve incomplete immediate capture paint. Final counts and timestamps are from that completed run."
+  ],
+  "local_cleanup": {
+    "completed_at": "2026-11-30T00:25:06.991804+00:00",
+    "exact_owned_directory": "steward-browser-review-1128-kkauhlpw",
+    "files_removed": 8,
+    "directory_removed": true,
+    "scope": "Only the six reviewed screenshots, this review’s temporary runner and its temporary result file were removed after resolving and checking the exact owned directory. No source files were removed by this QA task."
+  }
+}
