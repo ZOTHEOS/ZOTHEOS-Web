@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "base_commit": "f5d96fd97f5e762f3b44c0aa18d4d72d61c48f5e",
+  "reviewed_at": "2026-11-30T00:46:07.121827+00:00",
+  "review_kind": "AI-assisted exact integration and preservation audit",
+  "result": "passed",
+  "checks": [
+    "Exactly one new Cloverdale government profile and four appended Citizen Potawatomi facts; all prior metadata/facts/clocks and prior506-profile relative order preserved. Stable region ordering and minJSON equality pass.",
+    "All246prior Theater records/order/clocks, featuredYanuni and other catalog fields preserved; one broadcaster-authorized complete documentary appended.",
+    "Exactly three research handoffs and two explicit pending followups; all unrelated tasks preserved, nested reviews pending/risk unassessed unchanged.",
+    "Only two explicit identity crosswalk rows changed;577source-name records,575stated count and unresolved discrepancy retained. APIA discovery leads do not become canonical identity crosswalks.",
+    "Exactly three scoped source rows appended; all earlier allowlist rows/units preserved.",
+    "Paths changes limited to one APIA source, private goal/proposal/results/speaker-review language-planning paragraph and source/verification references. All ten chapters/three-step structures, prior examples and capability boundaries preserved.",
+    "All holds/held facts/overrides, appearance sources, player/caption policies and game mechanics preserved byte for byte.",
+    "All506prior game quick cards match base exactly. One new Cloverdale card and two new source-derived history/context records added;507cards1008quickfacts133history. No game mechanics changed.",
+    "All131earlier game history/context entries are deeply unchanged; Citizen original facts also remain in its newly available full history/context.",
+    "Vercel changes are generated content hashes only; all security policy directives/headers preserved."
+  ],
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false
+}

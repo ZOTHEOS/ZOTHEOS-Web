@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-11-30T00:42:22.966542+00:00",
+  "review_kind": "Independent AI-assisted broadcaster channel/edition, credits, source integrity, perspective, captions and access-limit review by root",
+  "result": "source and canonical integration passed",
+  "record_id": "unspoken-native-american-boarding-schools",
+  "source_body_checks": [
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-image-robots.receipt.json",
+      "url": "https://i.ytimg.com/robots.txt",
+      "http_status": 200,
+      "body_bytes": 107,
+      "sha256": "cb9a002d6f08c0ac6ab70e3f27ff800e2df604f7a8b539115d559acd26e327a1",
+      "result": "matched measured bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-own-film.receipt.json",
+      "url": "https://www.pbsutah.org/pbs-utah-productions/shows/unspoken/",
+      "http_status": 200,
+      "body_bytes": 319553,
+      "sha256": "4137d70162178bed69ca0558b2346a52e7123142b87afb5dae23f463077b52ff",
+      "result": "matched measured bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-own-part-two.receipt.json",
+      "url": "https://www.pbsutah.org/pbs-utah-productions/shows/unspoken/part-two/",
+      "http_status": 200,
+      "body_bytes": 202262,
+      "sha256": "7f9e12f327642cd08368e7b78ccb1f1ecfdf3fbeb018a8d11dc7e0ee96d4082e",
+      "result": "matched measured bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-own-release.receipt.json",
+      "url": "https://www.pbsutah.org/blogs/pressroom/unspoken-a-kued-original-documentary-explores-the-story-of-american-indian-boarding-schools/",
+      "http_status": 200,
+      "body_bytes": 193172,
+      "sha256": "7053daec81bb5ce8e4dcafadea91ac9156bc5f5d6597878f84b47342fad0bc56",
+      "result": "matched measured bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-own-robots.receipt.json",
+      "url": "https://www.pbsutah.org/robots.txt",
+      "http_status": 404,
+      "body_bytes": 138455,
+      "sha256": "c54ce7f35ba6d76d7a70fd1db0dea09f7bfb6f5e229ca62a223d4e8b1d189230",
+      "result": "matched measured bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-youtube-channel.receipt.json",
+      "url": "https://www.youtube.com/c/PBSUtah",
+      "http_status": 200,
+      "body_bytes": 2071070,
+      "sha256": "a8a94a7cfd0bb003c7e93de19a44ea5be598080f198e9181829558e238e0500c",
+      "result": "matched measured bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-youtube-robots.receipt.json",
+      "url": "https://www.youtube.com/robots.txt",
+      "http_status": 200,
+      "body_bytes": 792,
+      "sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f",
+      "result": "matched measured bytes; relevant text/metadata read"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-11-30-unspoken-youtube.receipt.json",
+      "url": "https://www.youtube.com/watch?v=-OtfBPE4u1U",
+      "http_status": 200,
+      "body_bytes": 1587514,
+      "sha256": "878e86f5b9de750b71bbfe71f3fe29a0d8fcc298253b8a8ae9e103bd231245a6",
+      "result": "matched measured bytes; relevant text/metadata read"
+    }
+  ],
+  "checks": [
+    "Own PBS Utah program and pressroom pages link /c/PBSUtah; actual channel metadata titlePBSUtah/externalIdUCfxmAPP9r2I_FjFONgX6mug equals selected upload-OtfBPE4u1U’s broadcaster owner. The upload explicitly says FULLDOCUMENTARY. Channel/edition chain is corroborated without claiming a direct own-page full-watch URL.",
+    "Station pressroom explicitly publishedFebruary16,2016 and announces new JohnHowe film airingTuesdayFebruary16. August2025modification and March2023YouTube upload are separate, not substituted as original broadcast.",
+    "Selected provider3400/3401seconds rounds to57minutes; no second-precise or identical alternate-PBS-edit claim.",
+    "Own broadcaster descriptions support former-student accounts, Native American scholars and Pueblo communities’ educational self-governance. This is a KUED film by JohnHowe; no inferred Indigenous ownership/director identity, universal representation, consent or Nation endorsement.",
+    "Original digestible synopsis excludes school/death/dropout statistics and current legal/institutional claims. First own program article explicitly discusses children who died; punishment/removal/cultural suppression content note is source supported. Companion PartOne/PartTwo essays are not counted as separate films.",
+    "ProviderOK/playableInEmbed true is player-configuration evidence, not audiovisual playback, worldwide access or public-screening permission.",
+    "English track appears without an ASR label; this does not establish human authorship, editorial review, timing, translation or caption quality. No captions/audio/video downloaded.",
+    "Exact thumbnail matches selected videoDetails. HEAD200image/jpeg reads zero body bytes with no invented image hash or rehosting.",
+    "Eight local bodies match receipts. Own robots404 is correctly no policy; permittedYouTube/watch/channel/image paths checked. Legacy watch.pbsutah.org DNS failure has no response/status/hash and was not bypassed.",
+    "Exactly one appended canonical film equals the independently checked record; all246prior records/order/source clocks and featuredYanuni preserved."
+  ],
+  "source_pins": {
+    "data/theater/research/batches/2026-11-30-unspoken-image-robots.receipt.json": "1f21a257c02dece38a1726fe9c4afdc1ed3f1f71dcc87a5dca6d5f1315682e39",
+    "data/theater/research/batches/2026-11-30-unspoken-own-film.receipt.json": "b1114155edd11a0ad7b5f4a610fddd0a395566bb0b435f71b4934b6985b4a049",
+    "data/theater/research/batches/2026-11-30-unspoken-own-part-two.receipt.json": "ecdc6175a6715364dead299bc0dfc9fe5f3229edd0355fc59ea24e60b1f3a08f",
+    "data/theater/research/batches/2026-11-30-unspoken-own-release.receipt.json": "4ead566e2d8995c990fbe738b58d1ef5911c2ec6d2cf93fc02adab6ddc5f8f6f",
+    "data/theater/research/batches/2026-11-30-unspoken-own-robots.receipt.json": "2c1c22a0b89c3171b0b4815e2076cb45787ca913e4a093fae3dbf919ae2995df",
+    "data/theater/research/batches/2026-11-30-unspoken-thumbnail.receipt.json": "77e99247c84a3657b5551583417a26123822bf8e0d64b2d812ad13be7e409fcb",
+    "data/theater/research/batches/2026-11-30-unspoken-watch-robots.receipt.json": "d4f5f693f2a7685c3e4eea7fb4ccf534cd304d6c5a8638065ffffd6f9163ef2e",
+    "data/theater/research/batches/2026-11-30-unspoken-youtube-channel.receipt.json": "7f4078c21e4e9cee8f5179b4224e4ca2af2acb3a303421498e27d6ee5557c009",
+    "data/theater/research/batches/2026-11-30-unspoken-youtube-robots.receipt.json": "e64955f8648c41d7545e1eca92024637be3e3a61ba11ab0cefa3e8f8b76f3cc7",
+    "data/theater/research/batches/2026-11-30-unspoken-youtube.receipt.json": "c2fa8434410dbdfd7557c2e2d9210ce753736774a96870ed805fcff4390f3dd6",
+    "data/theater/research/batches/2026-11-30-unspoken.json": "ae376b23ac1787d12e537c82f3c4341bc15b01706219531e19315d2a802f5543",
+    "data/theater/films.json": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652"
+  },
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "pending": [
+    "Full-suite/browser and exact Vercel publication gates.",
+    "Actual audiovisual playback, whole-film viewing, subtitle quality/authorship and per-viewer region/account/device access remain unverified."
+  ],
+  "capture_retention": "Full source/provider response bodies remain local temporary review files only; public publication retains metadata receipts, short anchors and original summaries.",
+  "integration_reviewed_at": "2026-11-30T00:46:07.156951+00:00"
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-30",
   "scope": "Worldwide growing collection with Indigenous voices first. Inclusive geography, current availability and deeper source context remain ongoing; no complete-coverage claim.",
   "items": [
     {
@@ -500,7 +500,7 @@
     },
     {
       "id": "leitis-in-waiting",
-      "status": "reviewed-candidate",
+      "status": "published-verified",
       "title": "Leitis in Waiting",
       "viewing": "full-film",
       "checked": "2026-11-28",
@@ -516,7 +516,30 @@
       ],
       "source_batch": "research/batches/2026-11-28-leitis-in-waiting.json",
       "independent_review": "research/batches/2026-11-28-leitis-independent-review.json",
-      "edition": "AAAVm8DgcVM; selected72minute official channel edition; film year unknown."
+      "edition": "AAAVm8DgcVM; selected72minute official channel edition; film year unknown.",
+      "publication": {
+        "pull_request": "https://github.com/ZOTHEOS/ZOTHEOS-Web/pull/61",
+        "verified_at": "2026-11-30T00:29:21.024846+00:00",
+        "scope": "Exact live reviewed file bytes, Vercel identifiers and headers verified; playback/subtitle quality and original film year remain unverified."
+      }
+    },
+    {
+      "id": "unspoken-native-american-boarding-schools",
+      "status": "reviewed-candidate",
+      "title": "Unspoken: America’s Native American Boarding Schools",
+      "viewing": "full-film",
+      "checked": "2026-11-30",
+      "reason": "Broadcaster-linked official channel owns exact complete documentary upload; rights-chain and embed metadata reviewed separately.",
+      "next": "Publish after canonical/browser/release gates; actual audiovisual playback, caption authorship/quality and viewer access remain unverified.",
+      "source_urls": [
+        "https://www.pbsutah.org/blogs/pressroom/unspoken-a-kued-original-documentary-explores-the-story-of-american-indian-boarding-schools/",
+        "https://www.pbsutah.org/pbs-utah-productions/shows/unspoken/",
+        "https://www.pbsutah.org/pbs-utah-productions/shows/unspoken/part-two/",
+        "https://www.youtube.com/watch?v=-OtfBPE4u1U"
+      ],
+      "source_batch": "research/batches/2026-11-30-unspoken.json",
+      "independent_review": "research/batches/2026-11-30-unspoken-independent-review.json",
+      "edition": "-OtfBPE4u1U;57minute selected edition,2016originalKUEDbroadcast distinct from2023upload."
     }
   ]
 }

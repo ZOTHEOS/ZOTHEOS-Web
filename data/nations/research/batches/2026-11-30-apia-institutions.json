@@ -1,0 +1,348 @@
+{
+  "schema_version": 1,
+  "checked": "2026-11-30",
+  "source_inventory_task": "followup-alaska-typed-inventory",
+  "review_kind": "AI-assisted Indigenous-led Alaska typed-source discovery and private language-plan preparation",
+  "status": "candidate-for-independent-review",
+  "receipts": [
+    {
+      "url": "https://www.apiai.org/about/",
+      "final_url": "https://www.apiai.org/about/",
+      "retrieved_at": "2026-11-30T00:35:37.215301+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 95787,
+      "sha256": "a18b3fa73760f0e004f5b1c1c5a1147e4188bc243b6a2dfc44557398b070890a",
+      "capture_retention": "Exact bytes are temporary local review captures only; public publication retains receipt metadata, short evidence and original summaries, not full bodies.",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1130/about.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://www.apiai.org/tribes/",
+      "final_url": "https://www.apiai.org/tribes/",
+      "retrieved_at": "2026-11-30T00:35:40.685442+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 136810,
+      "sha256": "14f6858731ca0c842150fa43a7e2227b42bfdf288d260964ea0695c866a2d8c4",
+      "capture_retention": "Exact bytes are temporary local review captures only; public publication retains receipt metadata, short evidence and original summaries, not full bodies.",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1130/tribes.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://www.apiai.org/cultural-heritage-programs/unangam-tunuu-program/",
+      "final_url": "https://www.apiai.org/cultural-heritage-programs/unangam-tunuu-program/",
+      "retrieved_at": "2026-11-30T00:35:44.121378+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 157437,
+      "sha256": "0738bfa1e4d5240068c3cc00214d9198294025058898ed70a401be59037b9f47",
+      "capture_retention": "Exact bytes are temporary local review captures only; public publication retains receipt metadata, short evidence and original summaries, not full bodies.",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1130/language.body.html",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://www.apiai.org/robots.txt",
+      "final_url": "https://www.apiai.org/robots.txt",
+      "retrieved_at": "2026-11-30T00:35:08.662842+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 441,
+      "sha256": "46c6a8f710187bd2c9bc4e38e1c9288496f89f5b4bac367fb061272dffba2f2b",
+      "capture_retention": "Exact bytes are temporary local review captures only; public publication retains receipt metadata and short evidence, not full bodies.",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1130/robots.body.txt",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "source_evidence": [
+    {
+      "receipt_index": 0,
+      "anchor": "APIA was chartered in 1976 as a nonprofit corporation",
+      "locator": "Corporation Profile;1976corporate stage, not origin of a people",
+      "event_date": "1976"
+    },
+    {
+      "receipt_index": 1,
+      "anchor": "APIA represents 13 tribes in 10 communities.",
+      "locator": "Aleutian/Pribilof Region opening; keep two stated units separate",
+      "event_date": null
+    },
+    {
+      "receipt_index": 2,
+      "anchor": "In 2019, APIA was awarded a three year language grant",
+      "locator": "Unangam Tunuu Achigaasalix opening grant account",
+      "event_date": "2019"
+    },
+    {
+      "receipt_index": 2,
+      "anchor": "selected by their respective tribal councils",
+      "locator": "Unangam Tunuu Advisory Committee process description",
+      "event_date": null
+    }
+  ],
+  "typed_discovery": {
+    "organization_unit": "regional_nonprofit_tribal_organization",
+    "organization_count_not_tribal_count": true,
+    "publisher_stated_tribal_count": 13,
+    "publisher_stated_community_count": 10,
+    "listed_short_tribal_labels": [
+      {
+        "label": "Akutan",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Atka",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Belkofski",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "False Pass",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Agdaagux",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Nelson Lagoon",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Nikolski",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Pauloff Harbor",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Qagan Tayagungin",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "St. George",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "St. Paul",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Qawalangin",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      },
+      {
+        "label": "Unga",
+        "unit": "publisher_short_tribal_label",
+        "identity_review": "pending",
+        "canonical_profile_id": null
+      }
+    ],
+    "place_card_headings": [
+      {
+        "label": "Akutan",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Atka",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Belkofski",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "False Pass",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "King Cove",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Nelson Lagoon",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Nikolski",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Pauloff Harbor",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Sand Point",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "St George",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "St. Paul",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Unalaska",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      },
+      {
+        "label": "Unga",
+        "unit": "publisher_place_card_heading",
+        "identity_review": "pending"
+      }
+    ],
+    "place_headings_are_not_current_community_denominator": true,
+    "explicitly_outside_membership_place_labels": [
+      "Adak",
+      "Amchitka",
+      "Attu"
+    ],
+    "advisory_table_as_of": "2019",
+    "scope": "One regional organization’s published source labels. Short Tribal labels, place cards, nonprofit membership, contemporary communities and historical advisory affiliations are not silently equated. No government directory crosswalk, current recognition status or all-Alaska/all-Unangax denominator approved."
+  },
+  "pathways_source": {
+    "id": "apia-language-planning",
+    "title": "Unangam Tunuu Program",
+    "publisher": "Aleutian Pribilof Islands Association",
+    "url": "https://www.apiai.org/cultural-heritage-programs/unangam-tunuu-program/",
+    "reviewed": "2026-11-30"
+  },
+  "pathways_chapter": {
+    "id": "language-and-culture",
+    "title": "Language And Culture Under Community Direction",
+    "intro": "A language project can begin with everyday learning and a community’s own goals. FPCC publishes planning, language-nest, family-learning and mentor-apprentice resources. Its FirstVoices tools support community-managed language sites. Availability of a tool or a public recording does not establish permission to copy, translate or train a model on it.",
+    "steps": [
+      {
+        "title": "Find Community-Led Learning",
+        "text": "Use Nations’ own links and the FPCC resource guide to locate a suitable starting point. Read who the material is for and what reuse is allowed. This website’s translation guidance concerns public reading text; automated translation is not an authority on an Indigenous language.",
+        "scope": "website-now",
+        "source_ids": [
+          "language-planning",
+          "care"
+        ]
+      },
+      {
+        "title": "Plan A Small Learning Project",
+        "text": "With the relevant speakers and community authority, choose an audience, a modest learning goal and an approved set of materials. Agree on attribution, payment, access, reuse and the ability to withdraw material before recording. Choose an existing community-led resource when it already meets the need. For an Unangam Tunuu example, the Aleutian Pribilof Islands Association describes a pilot teacher-certification project under a 2019 three-year grant and an advisory committee chosen through Tribal councils. In a private plan, separate the learning goal, what was proposed, documented results and questions for speaker review. Bookmark the original materials and record the dialect and audience stated by the publisher. A grant target is not a verified result; mark current access, reuse permission and outcomes unknown when the source does not establish them.",
+        "scope": "reader-controlled",
+        "source_ids": [
+          "language-planning",
+          "care",
+          "apia-language-planning"
+        ]
+      },
+      {
+        "title": "Support A Teacher-Checked Workflow",
+        "text": "A future ZOTHEOS workflow might organize approved lesson notes or draft practice activities in a language it has been evaluated for. Fluent speakers would check every output. It must not invent translations. Any use of a person’s voice or reuse of recordings would need separate permission, applicable rights checks and speaker review.",
+        "scope": "future-app",
+        "source_ids": [
+          "language-planning",
+          "care"
+        ]
+      }
+    ],
+    "verify": [
+      "Ask which materials may be public, shared within a community or kept restricted. Do not infer a common rule across Nations.",
+      "Keep speaker expertise central and compensate work appropriately. A fluent-sounding model output may still be wrong.",
+      "APIA’s page combines a 2019 grant account, later photos and a committee list explicitly marked as of 2019. These do not establish current officeholders, an open certification route, class schedules or achievement of its target. Check current information without copying voices or lessons."
+    ],
+    "deliverable": "A community-approved learning plan describing the audience, permitted materials, speaker review and access rules.",
+    "plate": {
+      "name": "A community-approved learning plan",
+      "parts": [
+        "the audience",
+        "permitted materials",
+        "speaker review",
+        "access rules"
+      ]
+    },
+    "reflection": "Will this project strengthen speakers and learners while leaving the community in control of its knowledge?",
+    "source_ids": [
+      "language-planning",
+      "care",
+      "apia-language-planning"
+    ],
+    "examples": [
+      {
+        "nation": "cherokee-tribe-of-northeast-alabama-us-al",
+        "fact_ids": [
+          "cherokee-tribe-of-northeast-alabama-us-al-08c03086"
+        ],
+        "practice": {
+          "question": "In this hypothetical exercise, how could I prepare a reading plan that follows a community's own learning resources without claiming to teach or translate its language?",
+          "steps": [
+            "Open the Tribe's own Learning Tools page. Record the publisher, source URL, the date you read it and any stated audience or access conditions.",
+            "Make a short bookmark list of public resources you want to understand. Keep the original links and labels; do not copy lessons, recordings or word lists into a new public collection.",
+            "Write the questions that a qualified speaker or teacher would need to resolve before a learning activity could be shared. Mark pronunciation, local usage and reuse permissions as unverified until appropriately checked."
+          ],
+          "boundary": "This is a private reading-plan exercise, not a language lesson, translation, teaching qualification, invitation or permission to reuse cultural material. Public availability does not authorize voice imitation or model training. No outreach, submission or recording is part of this exercise.",
+          "reflection": "What can I learn by following the original resource, and what still requires a speaker's knowledge and the community's permission?"
+        }
+      }
+    ]
+  },
+  "source_limits": [
+    "APIA’s own description of regional organization/nonprofit and its1976corporate charter is kept distinct from member governments, communities, broader Unangax people and the separate Aleut Corporation. No legal recognition category assigned from that description.",
+    "The source says13Tribes in10communities and renders13place cards. These are different publisher units, not automatically contradictory or interchangeable counts; contemporary settlement status/geography needs own-community sources.",
+    "The13short Tribal labels are discovery leads only, with every identity review pending and no canonical crosswalk or new government fact inferred. No speaker or advisory-member personal names copied into the inventory.",
+    "The2019three-year grant objective, certification requirements and activities are descriptions of proposed work. No current access, achieved certification count, demonstrated fluency, teaching eligibility or result inferred.",
+    "Later photograph caption2025does not refresh the grant account or2019advisory-member table. No class time, contact route, current official, audio, recording, wordlist, cultural content or voice/model reuse published.",
+    "The private language-plan example is a ZOTHEOS proposal, not community approval, a language lesson, teacher certification, invitation, application or endorsed workflow.",
+    "Further member-government identity review and wider Alaska regional/community inventories remain pending; this is not complete Indigenous coverage."
+  ],
+  "crawl_policy": "Robots200 before three permitted public content pages; both research reader and ChatGPT-User allowed. More than3seconds between content requests; no accounts/forms, contacts, images, audio, curriculum or external linked destinations read.",
+  "capture_retention": "Full factual/robots response bodies are temporary local review files only, excluded from public publication. Exact receipts, measured hashes, short anchors and original summaries remain.",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

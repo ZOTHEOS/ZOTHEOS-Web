@@ -1,0 +1,509 @@
+{
+  "schema_version": 1,
+  "review_kind": "Independent AI-assisted offline Chrome functional, layout and visual review",
+  "result": "passed",
+  "reviewed_at_start": "2026-11-30T00:45:21.822003+00:00",
+  "reviewed_at_end": "2026-11-30T00:45:31.501823+00:00",
+  "chrome_version": "158.0.8127.38",
+  "method": "Chrome through Playwright, exact local files with current Vercel headers, all external traffic aborted. Reduced motion enabled and device_scale_factor 1; viewport emulation only.",
+  "viewport_pixels": [
+    [
+      1440,
+      900
+    ],
+    [
+      390,
+      844
+    ],
+    [
+      320,
+      844
+    ]
+  ],
+  "page_viewport_checks": 15,
+  "observations": [
+    {
+      "page": "directory",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": [
+        {
+          "query": "Cloverdale Rancheria of Pomo Indians of California",
+          "focused_name": "Cloverdale Rancheria of Pomo Indians of California",
+          "destination": "/nations/cloverdale-rancheria-us-ca"
+        },
+        {
+          "query": "Citizen Potawatomi Nation, Oklahoma",
+          "focused_name": "Citizen Potawatomi Nation, Oklahoma",
+          "destination": "/nations/citizen-potawatomi-nation-us-ok"
+        }
+      ],
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "cloverdale-rancheria-us-ca",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "4 exact canonical facts, actual mixed source-check dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://cloverdalerancheria.com/",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "citizen-potawatomi-nation-us-ok",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "7 exact canonical facts, actual mixed source-check dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.potawatomi.org",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Paths",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "Keyboard chapter navigation, three scope lanes, exact private learning plan, reviewed APIA source, 2019 grant/committee clocks and current-access/outcome limits verified.",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": [
+        1440,
+        900
+      ],
+      "checks": "Selected Full Film, exact 57 min runtime, rendered 2016 year and canonical 2023 upload distinction, boarding-school content warning, English-caption metadata and quality limits, official source, one search + Full Film + Watch Here result, provider thumbnail URL/alt and held Play-first inline frame verified.",
+      "iframe_src": "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+      "filter_mode": "desktop filter panel already visible",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "external_requests_aborted": [
+        {
+          "url": "https://i.ytimg.com/vi/RhDdAONYZeQ/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BitgVgGlsXk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBlKFswDw==&rs=AOn4CLDHuTf8pJRK_iBOrkOCW4XKefqSlg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/cqa74JV8xVk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBSKC8wDw==&rs=AOn4CLAO6Vco5MLfpZk6frCPe1VuB6ViVg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/lIjstCO22VE/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBEKCwwDw==&rs=AOn4CLBQ_HtREGdz62uThBh0wyS747qyqA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/-OtfBPE4u1U/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+          "resource_type": "document"
+        },
+        {
+          "url": "https://i.vimeocdn.com/video/764947225-faebf8a940b2e0f060963ea3568e7980cf4900e602ee8a34d2a917cc79edf090-d_2400?region=us",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Wr-jackHWCw/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/ftFbCwJfs1I/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7Zeond28-UA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgTyg1MA8=&rs=AOn4CLDIOia9xKnXIg5rVZR0oLenVUlfjA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/AAAVm8DgcVM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgVihyMA8=&rs=AOn4CLDXaUmmdU7PziTCtBKyFV5BZlphEw",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/-OtfBPE4u1U/maxresdefault.jpg",
+          "resource_type": "image"
+        }
+      ]
+    },
+    {
+      "page": "directory",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": [
+        {
+          "query": "Cloverdale Rancheria of Pomo Indians of California",
+          "focused_name": "Cloverdale Rancheria of Pomo Indians of California",
+          "destination": "/nations/cloverdale-rancheria-us-ca"
+        },
+        {
+          "query": "Citizen Potawatomi Nation, Oklahoma",
+          "focused_name": "Citizen Potawatomi Nation, Oklahoma",
+          "destination": "/nations/citizen-potawatomi-nation-us-ok"
+        }
+      ],
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "cloverdale-rancheria-us-ca",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "4 exact canonical facts, actual mixed source-check dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://cloverdalerancheria.com/",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "citizen-potawatomi-nation-us-ok",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "7 exact canonical facts, actual mixed source-check dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.potawatomi.org",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Paths",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "Keyboard chapter navigation, three scope lanes, exact private learning plan, reviewed APIA source, 2019 grant/committee clocks and current-access/outcome limits verified.",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": [
+        390,
+        844
+      ],
+      "checks": "Selected Full Film, exact 57 min runtime, rendered 2016 year and canonical 2023 upload distinction, boarding-school content warning, English-caption metadata and quality limits, official source, one search + Full Film + Watch Here result, provider thumbnail URL/alt and held Play-first inline frame verified.",
+      "iframe_src": "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+      "filter_mode": "responsive Filters button opened panel",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "external_requests_aborted": [
+        {
+          "url": "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+          "resource_type": "document"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/-OtfBPE4u1U/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Wr-jackHWCw/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/ftFbCwJfs1I/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7Zeond28-UA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgTyg1MA8=&rs=AOn4CLDIOia9xKnXIg5rVZR0oLenVUlfjA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/AAAVm8DgcVM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgVihyMA8=&rs=AOn4CLDXaUmmdU7PziTCtBKyFV5BZlphEw",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/-OtfBPE4u1U/maxresdefault.jpg",
+          "resource_type": "image"
+        }
+      ]
+    },
+    {
+      "page": "directory",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": [
+        {
+          "query": "Cloverdale Rancheria of Pomo Indians of California",
+          "focused_name": "Cloverdale Rancheria of Pomo Indians of California",
+          "destination": "/nations/cloverdale-rancheria-us-ca"
+        },
+        {
+          "query": "Citizen Potawatomi Nation, Oklahoma",
+          "focused_name": "Citizen Potawatomi Nation, Oklahoma",
+          "destination": "/nations/citizen-potawatomi-nation-us-ok"
+        }
+      ],
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "cloverdale-rancheria-us-ca",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "4 exact canonical facts, actual mixed source-check dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://cloverdalerancheria.com/",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "citizen-potawatomi-nation-us-ok",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "7 exact canonical facts, actual mixed source-check dates, citation destinations, own-site destination and keyboard Facts navigation verified.",
+      "official_url": "https://www.potawatomi.org",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "Paths",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "Keyboard chapter navigation, three scope lanes, exact private learning plan, reviewed APIA source, 2019 grant/committee clocks and current-access/outcome limits verified.",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": [
+        320,
+        844
+      ],
+      "checks": "Selected Full Film, exact 57 min runtime, rendered 2016 year and canonical 2023 upload distinction, boarding-school content warning, English-caption metadata and quality limits, official source, one search + Full Film + Watch Here result, provider thumbnail URL/alt and held Play-first inline frame verified.",
+      "iframe_src": "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+      "filter_mode": "responsive Filters button opened panel",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "external_requests_aborted": [
+        {
+          "url": "https://i.ytimg.com/vi/-OtfBPE4u1U/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1",
+          "resource_type": "document"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/RhDdAONYZeQ/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/BitgVgGlsXk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBlKFswDw==&rs=AOn4CLDHuTf8pJRK_iBOrkOCW4XKefqSlg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/cqa74JV8xVk/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBSKC8wDw==&rs=AOn4CLAO6Vco5MLfpZk6frCPe1VuB6ViVg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/lIjstCO22VE/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYciBEKCwwDw==&rs=AOn4CLBQ_HtREGdz62uThBh0wyS747qyqA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/SWqC2WRN2S4/maxresdefault.jpg?sqp=-oaymwEoCIAKENAF8quKqQMcGADwAQH4AbYIgAK4CIoCDAgAEAEYDyBkKGUwDw==&rs=AOn4CLCcTOja_pFMMiPHUolENfqZ7_Rq5A",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://assets.nfbcdn.ca/medias/norman/thumbs_xlarge/2016/angry_inuk_XL_pGHqiKY.jpg?w=704&h=396",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/Wr-jackHWCw/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/ftFbCwJfs1I/maxresdefault.jpg",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/7Zeond28-UA/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGHIgTyg1MA8=&rs=AOn4CLDIOia9xKnXIg5rVZR0oLenVUlfjA",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/AAAVm8DgcVM/maxresdefault.jpg?sqp=-oaymwEmCIAKENAF8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGEAgVihyMA8=&rs=AOn4CLDXaUmmdU7PziTCtBKyFV5BZlphEw",
+          "resource_type": "image"
+        },
+        {
+          "url": "https://i.ytimg.com/vi/-OtfBPE4u1U/maxresdefault.jpg",
+          "resource_type": "image"
+        }
+      ]
+    }
+  ],
+  "page_errors": [],
+  "csp_violations": [],
+  "local_missing_assets": [],
+  "external_requests_aborted_total": 32,
+  "external_requests_aborted_by_type": {
+    "image": 29,
+    "document": 3
+  },
+  "source_pins": {
+    "vercel.json": "b4a3fb85f444df91367a3c78564ec722f13ffc67ab133f2f7e3cb198570b95d6",
+    "data/nations/nations.json": "1d4daa2ebf23afcbcdec3580db34bd43263d092ecc9197d70c774e16e133d878",
+    "data/nations/pathways.json": "347841ec423d0b6ebb4a0bd15c754618c5c045d0c22d53415e8e2fae0aa4a0b7",
+    "data/nations/research/us_federal_directory.json": "e6d541a3d9adc906182cbd85a719899eb5c486679b64899a9ec904f3e9edd5a8",
+    "data/theater/films.json": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652",
+    "data/theater/preview_policy.json": "d1f098a8f69e125c4176c71ee18610b11d648c7d559f0625459a38d0eb2f3592",
+    "data/theater/caption_tracks.json": "6f51c6ef33fc50fc9a8565fa04b6c3b896ffc33ebd3b769492888a0c934743a8",
+    "nations/directory.html": "37478ed1d974bb1e316b0f4810d2b21914a951509fb5ebcbf0d70ff0bb7e4572",
+    "nations/paths-to-action.html": "3d82f1fb81879d949191d794e0c817280c9c69ec49befda1a05c591e2de609a0",
+    "theater.html": "9920c32f72a4dc3193d770bb8175aa4b32e6b0997152a8f5428ada35488a416a",
+    "static/appearance/controls.js": "bc1cd8bc4615a0e8b5841aa9b7136a023b6a7b8adf3f1f5a801caa0f2023aeb0",
+    "nations/cloverdale-rancheria-us-ca.html": "b3d5ebdc6c20c3ce93298fd21ace404fb01cc18a7d878c687bef2e75157cbf69",
+    "nations/citizen-potawatomi-nation-us-ok.html": "7c96d715e296b6e5bd385215f80d6a45aba823708dd4c4bc5a54343a8c9fd7f2"
+  },
+  "source_pins_before_after_equal": true,
+  "person_review_claimed": false,
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "limits": [
+    "No actual AV playback, subtitle quality, physical-device use or successful provider image rendering was tested. External provider documents and images were deliberately aborted.",
+    "Browser viewport emulation is not a physical mobile-device check. Exact source URLs, runtime, labels and metadata limits were checked against canonical data."
+  ],
+  "visual_reviewed_at": "2026-11-30T00:47:05.454133+00:00",
+  "visual_review": {
+    "screenshots_inspected": 6,
+    "normal_viewport_only": true,
+    "profile_pages": 2,
+    "paths_pages": 1,
+    "widths": [
+      1440,
+      390
+    ],
+    "result": "passed",
+    "observations": [
+      "Cloverdale and Citizen Potawatomi Facts views have clear headings, visible keyboard focus, legible factual text and source/check dates. Long source titles wrap within the viewport. Existing Citizen Potawatomi October 8 dates remain visible, with the four new facts checked November 30.",
+      "Desktop language chapter retains the navigation rail and clear scope markers. Mobile private-plan guidance wraps within the viewport and continues through normal vertical scrolling. No overlap or horizontal clipping was observed in the six settled captures.",
+      "The initial reused-page Citizen Potawatomi screenshots contained incomplete font/image paint despite correct DOM text, computed visibility and completed functional checks. Targeted fresh-context recaptures with a longer settling interval rendered the same unchanged files correctly; those final two captures were inspected. No confirmed production defect was found."
+    ],
+    "captures": [
+      {
+        "filename": "cloverdale-rancheria-us-ca-1440.png",
+        "body_bytes": 83722,
+        "sha256": "6f17ea18e4052c687f1ddf4b4139a245559e17f8c24c2323945de4bf7066de8c",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "citizen-potawatomi-nation-us-ok-1440.png",
+        "body_bytes": 83466,
+        "sha256": "719a623f141eb66bb608e86fa0090b672df1b39ea4bab317666efc7e7b6a7575",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "paths-language-1440.png",
+        "body_bytes": 182609,
+        "sha256": "a762c01dfa89c1af5aeb9b5b18fd45f184c02075204c25467d23ea42402e0a2d",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "cloverdale-rancheria-us-ca-390.png",
+        "body_bytes": 54462,
+        "sha256": "6f291afeda243786982e5bf2339df0705c834911882748706aa2daf42651e878",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "citizen-potawatomi-nation-us-ok-390.png",
+        "body_bytes": 55009,
+        "sha256": "187b32b47600996afe351a6da61143492b6c35de682b260e59cb972ef279990b",
+        "reviewed": true,
+        "publicly_retained": false
+      },
+      {
+        "filename": "paths-language-390.png",
+        "body_bytes": 91226,
+        "sha256": "8a96fce8c4627fc56711524ab0d217997482c1c969287d7b878f0401f5beb86a",
+        "reviewed": true,
+        "publicly_retained": false
+      }
+    ]
+  },
+  "presentation_limits": [
+    "The Theater visibly labels the film year 2016. The exact February 16, 2016 KUED broadcast and March 12, 2023 selected-edition upload distinction is preserved in canonical year_scope/source metadata; the builder does not display the upload date on-screen. This review does not claim both dates are visible.",
+    "The visible Before Watching warning and hold-note card state preserve Play-first behavior for boarding-school content. The actual configured YouTube-nocookie frame has autoplay=0 and playsinline=1. Provider playback was deliberately blocked.",
+    "English-caption listing is source metadata. Current caption quality, actual availability, region/account restrictions and successful playback were not established by this offline browser check."
+  ],
+  "harness_adjustments": [
+    "Used the step-specific article.pw-step.pw-reader-controlled selector to avoid the same scope class in the preexisting example.",
+    "Directory overflow was measured on the actual directory page before profile navigation.",
+    "Used settled screenshots; recaptured only the two Citizen Potawatomi visual views in fresh contexts to resolve incomplete reused-page paint. No production styles or content were altered."
+  ],
+  "local_cleanup": {
+    "completed_at": "2026-11-30T00:47:05.455314+00:00",
+    "exact_owned_directory": "steward-browser-review-1130-citizen-cloverdale",
+    "files_removed": 7,
+    "directory_removed": true,
+    "scope": "Only six reviewed normal-viewport screenshots and the temporary browser result JSON were removed after checking the exact resolved owned directory. Source captures and production files were not altered by QA."
+  }
+}
