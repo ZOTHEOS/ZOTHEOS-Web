@@ -1,0 +1,22 @@
+{
+  "exit": 0,
+  "wall_seconds": 59.27914659999078,
+  "started_at": "2026-12-06T06:06:31.120459+00:00",
+  "finished_at": "2026-12-06T06:07:30.410756+00:00",
+  "prior_attempts": [
+    {
+      "exit": 1,
+      "wall_seconds": 0.2211603999894578,
+      "observed_at": "2026-12-06T06:01:15+00:00",
+      "result": "Nothing written: Coeur language evidence anchor had three words; replaced with exact six-word anchor from same cited page. Validator unchanged."
+    },
+    {
+      "exit": 1,
+      "wall_seconds": 3.8388119000010192,
+      "started_at": "2026-12-06T06:06:04.492846+00:00",
+      "finished_at": "2026-12-06T06:06:08.332404+00:00",
+      "result": "Nothing written: root used unsupported source_placeholder directory status. Corrected to source_retrieved with explicit logo-only limitation; validators unchanged."
+    }
+  ],
+  "game_exit": 0
+}

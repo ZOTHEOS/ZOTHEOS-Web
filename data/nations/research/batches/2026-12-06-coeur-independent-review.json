@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-06T06:10:49.251665+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/cold_springs_1206",
+  "review_kind": "Independent own-source context, timeline mismatch, institutional milestone, mission-versus-outcome, government identity, robots, source integrity and respect review",
+  "status": "approved-with-stated-source-limits",
+  "registry_id": "coeur-dalene-tribe-us-id",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "source_pins": {
+    "data/nations/sources/us-coeur-dalene-own-history-2026-12-06.raw.json": "7d30bd967ecf5e507272e08893b25665b2e59d8066cb72d19e289376b35a4e65",
+    "data/nations/sources/us-coeur-dalene-own-history-2026-12-06.verify.json": "df93e0ee35405c3380a6ead813b9cc0508af41f01fde48048689f0b55a7b16ae",
+    "data/nations/sources/us-coeur-dalene-own-history-2026-12-06.respect.json": "1dcd42fbaac2b46379580bfb7be73d2d4512a92ba3a6b983b8fdfee98bb952d7",
+    "data/nations/research/batches/2026-12-06-coeur-own-history.json": "2907ea4e965574d88b4ddb6d9c40cc8c2306a1ed5a9e196d74c7c703f1865753",
+    "data/nations/research/receipts/2026-12-06-coeur-identity.json": "e42e3cd9e99d4bfcf7c7935aedaa657633f7817cc8fe5c6f0373dcf3ecd791f1",
+    "data/nations/research/receipts/us-bia-directory.json": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "data/nations/research/receipts/2026-12-06-coeur-federal-robots.receipt.json": "e6b7bd52dc51c6c1f856c9fd2b47956687fa6848def5c8b63b9c4241d485f795",
+    "data/nations/research/receipts/2026-12-06-coeur-federal.receipt.json": "773919ce878fa9e48969450a01872b8b774dc3914432bfd89af5999f9be8f357",
+    "data/nations/research/receipts/2026-12-06-coeur-government.receipt.json": "b0ae3c05552f144f1f6e015545c0c9ec45c853660ae4da6e8867d3ee3a988f24",
+    "data/nations/research/receipts/2026-12-06-coeur-history.receipt.json": "cbadf8a56421546aeb57598c2abb34bf843e175e8156c42b54c9ba706db6fd77",
+    "data/nations/research/receipts/2026-12-06-coeur-home.receipt.json": "2000981c3de2cb981fb4b97707c3e0127acdf2da43f0197c79f74cf09f02c7ec",
+    "data/nations/research/receipts/2026-12-06-coeur-language-program.receipt.json": "dcab2e0b10ef347f1d87b920d3b4eee93a635c6513b984c9ebdd74a96c54ab74",
+    "data/nations/research/receipts/2026-12-06-coeur-language.receipt.json": "6ac6f1d82eca36c2911227de2db4d3ea1e727e717c29e7431f4d00048d27cfae",
+    "data/nations/research/receipts/2026-12-06-coeur-natural-resources.receipt.json": "a1c0e05f94d048658df0168a09131d68048e46539e43ae0f1c502b84902a40e1",
+    "data/nations/research/receipts/2026-12-06-coeur-robots.receipt.json": "d9b5591ea6402e14c6f4486e313fa7dc0b6bc14d7a3ddbee230af3e6049c8dc5",
+    "data/nations/nations.json": "ae0ad370d4a338debca01cd57e8b09ddc2a697a40c585fa6ecbe9fafda8120ec",
+    "data/nations/research/us_federal_directory.json": "1daa3498eeca3e452627a6e86f6fbfbd3808464c6c030bd2e39bb6ae4151c0e4",
+    "data/nations/research/coverage_queue.json": "209e96ffc19e6e87b0f5be937d6254d7f2b8359055794c202da0a8f3c2e37091"
+  },
+  "checks": [
+    {
+      "check": "response-integrity",
+      "result": "pass",
+      "detail": "All nine current individual receipts exactly match the nested batch receipts and the retained local bytes, lengths and SHA256 values. Seven factual responses and two robots responses are HTTP 200. Six public own HTML pages and the federal notice were independently read from retained captures; this review made no network requests."
+    },
+    {
+      "check": "robots-and-pacing",
+      "result": "pass",
+      "detail": "The government and Govinfo robots bodies precede their factual reads and permit every requested path for ZOTHEOSResearch/1.0 and ChatGPT-User. Neither policy declares an applicable crawl delay. Sorted same-origin factual gaps are 28.644637, 3.453612, 3.505360, 3.437231 and 34.710938 seconds, all greater than three. No private internal language website, login, form, audio, social or contact endpoint was used."
+    },
+    {
+      "check": "literal-evidence-and-date-scopes",
+      "result": "pass",
+      "detail": "All four corrected evidence anchors are literal in their exact cited own pages and now meet the unchanged 4–12-word contract, with word counts 4, 6, 6 and 6. The final language anchor is in /culture/language/ Mission Statement, not the separate /our-tribe/language/ gateway. Event years 1873 and 1992 remain separate from the December 6 check date; Council and mission descriptions remain undated. The corrected language fact ID is e8f1ef05; all four IDs equal the canonical helper and batch."
+    },
+    {
+      "check": "1873-visible-timeline-context",
+      "result": "pass",
+      "detail": "The homepage li headed Establishing Reservations contains the visible November 8th, 1873 label and a paragraph explicitly naming the 1873 Executive Order. Its data-date attribute says 01/01/1860; that widget attribute is correctly excluded. The fact attributes only the visible year and original-boundaries account to the Tribe. No original executive order, current title, acreage, legal boundary or origin-of-people date is claimed."
+    },
+    {
+      "check": "Council-structure-scope",
+      "result": "pass",
+      "detail": "The own History page states the seven-member Council, election by Tribal vote and chairman selected by the Council. Public wording preserves that description without asserting officeholders, vacancies, eligibility, terms, constitutional dates or a universal structure for Tribal governments. The page’s unrelated generalizations about all Tribes are excluded."
+    },
+    {
+      "check": "1992-resource-administration",
+      "result": "pass",
+      "detail": "The Natural Resources page explicitly dates NR Administration creation to 1992 and describes consolidation into a single department. The fact reports this administrative milestone without interpreting Public Law 93-638, claiming measured environmental improvements or asserting current staffing, program numbers, grants or budget."
+    },
+    {
+      "check": "language-mission-and-old-projects",
+      "result": "pass",
+      "detail": "The public Mission Statement supports family-based revitalization and guidance from past and present Elders. The same page labels 2004–05, 2005–06 and 2006–07 project stages under Current Projects. Those historical targets are correctly excluded from current funding, access, schedules, fluency, certification or achieved-outcome claims. No lessons, recordings, voices or internal resources were fetched or repurposed."
+    },
+    {
+      "check": "distinct-government-identity",
+      "result": "pass",
+      "detail": "Own homepage uses Coeur d’Alene Tribe and own titles use ASCII apostrophe/capitalization variants; fresh federal notice lists Coeur D'Alene Tribe. Hash-checked historical BIA OBJECTID 340 points to the same HTTPS government host and retains its actual October 12 retrieval date. Schitsu’umsh remains contextual people/self-name evidence, not an added government alias or a synonym for all Salishan peoples and neighboring governments. Location is a browsing description, not present title or exclusive jurisdiction."
+    },
+    {
+      "check": "excluded-legal-and-metric-claims",
+      "result": "pass",
+      "detail": "The candidate openly defers primary executive-order and 2001 lake/Supreme Court/EPA scope review. Undated population, acreage, employment, service-volume and financial figures are excluded. No new recognition finding, emergency, human review, Nation endorsement or cultural permission is inferred."
+    },
+    {
+      "check": "review-and-respect-packet",
+      "result": "pass",
+      "detail": "Verification and respect indexes 0 through 3 and the name review bind the same raw candidate with its source limits. Batch, identity and receipts explicitly label AI assistance rather than human or Nation approval. The final canonical and crosswalk equality checks below are complete."
+    },
+    {
+      "check": "canonical-directory-queue-integration",
+      "result": "pass",
+      "detail": "After root reintegration of the corrected language evidence/ID, the canonical Coeur profile exactly matches all four final raw facts in text, kind, as_of, source and evidence, computed IDs, verified status and December 6 checked/last_verified clocks. The first three fact IDs remain unchanged; language ID is e8f1ef05. All reviewed metadata and folded-alias deduplication match. Directory/task identity links and the pending primary-dates/language-stages followup remain correct. All 507 preexisting profiles are deeply equal to base d01c0143."
+    },
+    {
+      "check": "final-directory-name-correction",
+      "result": "pass",
+      "detail": "The parent’s final Cold Springs own_published_name correction to Cold Springs Rancheria is present. Coeur’s own name, exact directory ID, canonical registry link and identity receipt remain unchanged. Final corrected directory bytes are pinned; no Coeur source fact changed."
+    },
+    {
+      "check": "corrected-evidence-contract",
+      "result": "pass",
+      "detail": "Build-caught three-word evidence defect is documented rather than erased. All final anchors meet the unchanged contract; corrected six-word language evidence is supported by the exact retained cited mission body. Canonical ID e8f1ef05 and final public pins match the correction."
+    }
+  ],
+  "blocking_issues": [],
+  "remaining_limits": [
+    "Original executive order and lake-rights case/order scope remain unread; current title and legal interpretation are not established.",
+    "The homepage timeline’s 1860 widget attribute differs from its visible 1873 content and remains recorded as a presentation mismatch.",
+    "Language-project dates are historical targets under an old Current Projects heading; current access, funding and achieved language outcomes remain unverified.",
+    "Undated institutional descriptions establish neither current officeholders nor contemporary staffing, metrics, availability or individual eligibility."
+  ],
+  "integration_scope": "Final canonical/source equality and identity-link checks refreshed after root reintegration of the evidence-length correction. All 18 existing public-only pins refreshed; full local bodies remain excluded. All 507 prior profiles remain deeply unchanged. This reviewer edited only this independent-review ledger.",
+  "capture_policy": "Pins include only public source packets, batch, identity, sanitized receipts and the existing public historical BIA archive. Full local source bodies are excluded from pins and publication.",
+  "review_corrections": [
+    {
+      "corrected_reviewed_at": "2026-12-06T06:10:49.251665+00:00",
+      "detected_by": "Unchanged canonical build validation, followed by parent and source author correction",
+      "defect": "The original three-word language anchor, promote family-based activities, was literal and contextual but violated the required 4–12-word evidence length. This independent review initially missed that length defect; the earlier approval is superseded by this corrected review.",
+      "correction": "Source author replaced it with the exact six-word mission anchor will promote family-based activities for individuals from the retained /culture/language/ body, updated verification/respect/batch and changed the evidence-derived language ID from 194350c8 to e8f1ef05. Root reintegrated canonical evidence/ID. Public fact wording and substantive source claims are unchanged.",
+      "independently_rechecked": "Exact retained source body, all four literal anchors and 4–12-word lengths, all computed/batch/canonical IDs, four-fact canonical equality, unchanged source check clocks and metadata, directory/task links, pending followup and all 18 public-only file pins. No validator was relaxed and no new source fetch or shared edit was made."
+    }
+  ]
+}

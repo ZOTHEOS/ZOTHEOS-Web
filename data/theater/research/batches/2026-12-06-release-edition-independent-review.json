@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-06T05:54:49.000723+00:00",
+  "review_kind": "Independent AI-assisted code, metadata preservation, accessibility and injection-safety review by root integrator",
+  "result": "passed: code, canonical build, complete automated suite and independent actual-catalog browser/visual gates",
+  "checks": [
+    "Renderer validates optional release notes as plain text; None/empty/whitespace omits card label and hides the selected row. All247current records pass validation,228have notes.",
+    "Both initial selected-story and card-detail text use existing HTML escaping. The client reads the rendered plain span and updates through existing setText/showRow textContent/hidden helpers, without adding innerHTML injection or new networking.",
+    "Selecting an absent-note film clears prior text and hides the whole label; year-null films may retain useful contextual notes independently of numeric year.",
+    "New content uses existing note styles/native details and screen-reader punctuation. No new controls, focus traps, player/motion/appearance/CSP/caption protocol changes.",
+    "Meaningful fixtures exercise chronological distinction, missing/null/blank field transitions, unresolved years, literal injected markup, invalid structured values, desktop/mobile rendering and no external provider requests.",
+    "Actual catalog data and all source dates remain untouched; exposing existing source context does not imply current provider availability, successful playback or caption quality.",
+    "Implementation lane read all228 existing nonblank edition notes for public wording: no internal-only material, placeholders, new unqualified year inference or rendering contradiction found. Existing metadata/source clocks remain unchanged; no fresh source or playback verification implied."
+  ],
+  "source_pins": {
+    "tools/theater_build.py": "17b4765a10f7dee88489278b2ddadbe077851b9e2f6934d164479df64a252d7d",
+    "static/theater/theater.js": "1bb31dc4dff6b61dcd401d2494d2b1085baf8eba6b5e44833cefdf0879198d92",
+    "tools/tests/test_theater_release_edition.py": "f6a853d5b79256f271f719c3661296fae1ebd3ec2893a8afec7f85b8899da79b",
+    "data/theater/research/batches/2026-12-06-release-edition-ui.json": "3ebec0f07bb168888f442a103cea3541a1907c3725d957ff681a3f7494d145f8"
+  },
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "pending": [
+    "Reviewed PR publication and exact deployed Vercel bytes/security-header verification. Actual audiovisual playback, caption quality, viewer-region/account and physical-device access remain unverified."
+  ],
+  "reviewed_at_completion": "2026-12-06T06:16:48.246114+00:00",
+  "validation_records": [
+    {
+      "record": "data/nations/research/batches/2026-12-06-build-checks.json",
+      "sha256": "4911f66d1c9b3c74cf52c572dca9045cbaa98d1c5439b22544c7facc20d79444"
+    },
+    {
+      "record": "data/nations/research/batches/2026-12-06-automated-checks.json",
+      "sha256": "1380296588d52c5ef5551e703cb0f337379a4bc3124aaba7132f72bfa8fb1431"
+    },
+    {
+      "record": "data/nations/research/batches/2026-12-06-coeur-cold-springs-theater-browser-review.json",
+      "sha256": "e14ebe0bdb0be6209e8a04e27493802721fa5b463abcd650f76732b53d63d376"
+    },
+    {
+      "record": "data/nations/research/batches/2026-12-06-integration-audit.json",
+      "sha256": "e730b131a92fb83440b3c196612cafa6fbeb2b9533e9c432d2cd6e843aba1d77"
+    }
+  ]
+}
