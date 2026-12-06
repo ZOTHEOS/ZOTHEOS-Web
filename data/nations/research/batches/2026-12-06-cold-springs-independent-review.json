@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-06T05:59:21.682361+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/coeur_1206",
+  "review_kind": "Independent historical constitutional text, distinct government identity, agency-process scope, source integrity and respect review",
+  "status": "approved-with-stated-source-limits",
+  "registry_id": "cold-springs-rancheria-us-ca",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "source_pins": {
+    "data/nations/sources/us-cold-springs-own-history-2026-12-06.raw.json": "4cbd566c41df9ff4958261b0e5aafc8ed6e522753fa767176b59c2e1a3d7fa30",
+    "data/nations/sources/us-cold-springs-own-history-2026-12-06.verify.json": "0a31dea28297816e702f5e1618748345fe2cc2ebce2d12603e39c1890ce3f523",
+    "data/nations/sources/us-cold-springs-own-history-2026-12-06.respect.json": "3ec2dbb70afba116e79d198a7ede44bd44f69115d33ec425317ba262fd562543",
+    "data/nations/research/batches/2026-12-06-cold-springs-own-history.json": "3f647f2cf59ba469518792a200cbc75f91207d9bfe62fb37782df3b302e71c0b",
+    "data/nations/research/receipts/us-bia-directory.json": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "data/nations/research/receipts/us-bia-directory.receipt.json": "161009daaca3d9ecb4ef3afcd5fb902d528027cd94087ecb71a7582af6b96e7f",
+    "data/nations/research/receipts/2026-12-06-cold-springs-directory-robots.receipt.json": "a0ab2499993a0ab39e3082cc553f6e40c1dc25c7c74ce01fb535b23e08f52470",
+    "data/nations/research/receipts/2026-12-06-cold-springs-directory.receipt.json": "4bb6f1c64a6c1d1fb268f01dc2bee113621a54111a3d4927e790387c15785e6c",
+    "data/nations/research/receipts/2026-12-06-cold-springs-epa-designations.receipt.json": "2de66a368aaddb44f4c6416e9b9f0dcdf464261fa7fc30df9fb4bb97a3d836d2",
+    "data/nations/research/receipts/2026-12-06-cold-springs-epa-letter.receipt.json": "cd02017c46c25c892895f37e7474f24f7e105d8ee9e893addae6ec17ba12c595",
+    "data/nations/research/receipts/2026-12-06-cold-springs-epa-robots.receipt.json": "21859e404350aca6297441993c9612f2b0fa13d81f941991034dd7df0aeba0fd",
+    "data/nations/research/receipts/2026-12-06-cold-springs-home.receipt.json": "debfd89424bf0b02c606be21fc856b2a47c156ea42a6539c83aded20917301b9",
+    "data/nations/research/receipts/2026-12-06-cold-springs-identity.json": "ee0234ec031fc0787e614157c92bac3efd8f77a2b4597273e33ee1bded2cb2ab",
+    "data/nations/research/receipts/2026-12-06-cold-springs-narf-constitution.receipt.json": "9c95ac737c983567d971bb26e6ca5602f8871587798bf6e8dada0f58473babf1",
+    "data/nations/research/receipts/2026-12-06-cold-springs-narf-gateway.receipt.json": "ae70783a055f2dcd10b9eeb9050c020ab10b669189e5df885455d63435189d44",
+    "data/nations/research/receipts/2026-12-06-cold-springs-narf-robots.receipt.json": "629a90759ed2f08747361620046881165343a0f616597b8b8ceba2233b9c1e9b",
+    "data/nations/research/receipts/2026-12-06-cold-springs-own-robots.receipt.json": "1eedc06513e6b4e10209196d32cc593386be1dc10711a6c4b2fa5cefc1f131da",
+    "data/nations/research/receipts/2026-12-06-cold-springs-story.receipt.json": "218c82e1a9872c5282ef28fdabb29afc6f3e52446b80a36f6c35311564adb80a",
+    "data/nations/research/receipts/2026-12-06-coeur-federal.receipt.json": "773919ce878fa9e48969450a01872b8b774dc3914432bfd89af5999f9be8f357",
+    "data/nations/research/receipts/2026-12-06-coeur-federal-robots.receipt.json": "e6b7bd52dc51c6c1f856c9fd2b47956687fa6848def5c8b63b9c4241d485f795",
+    "data/nations/nations.json": "ae0ad370d4a338debca01cd57e8b09ddc2a697a40c585fa6ecbe9fafda8120ec",
+    "data/nations/research/us_federal_directory.json": "1daa3498eeca3e452627a6e86f6fbfbd3808464c6c030bd2e39bb6ae4151c0e4",
+    "data/nations/research/coverage_queue.json": "209e96ffc19e6e87b0f5be937d6254d7f2b8359055794c202da0a8f3c2e37091"
+  },
+  "checks": [
+    {
+      "check": "response-integrity",
+      "result": "pass",
+      "detail": "All 13 factual/robots batch references (11 Cold Springs captures and 2 reused federal captures) match retained local bytes, lengths and SHA256; every recorded response is HTTP 200. The archival BIA body separately matches its 181580 bytes and historical hash. No new network requests or relabeled retrieval times were used in this review."
+    },
+    {
+      "check": "robots-and-pacing",
+      "result": "pass",
+      "detail": "CTFC, NARF, EPA and reused Govinfo rules permit the cited public paths for ZOTHEOSResearch/1.0 and ChatGPT-User. The own robots response is HTML containing only a logo placeholder, not a robots policy or challenge; this is recorded honestly. Own factual reads are 3.3088 seconds apart, NARF reads 3.266136 seconds apart, and EPA reads 75.122403 seconds apart. Robots precede factual reads. No bypass, account, form, image or restricted endpoint was used."
+    },
+    {
+      "check": "Tribe-authored-historical-text",
+      "result": "pass",
+      "detail": "The retained NILL transcript names Cold Springs Rancheria in Article I and reproduces its constitutional text, rather than an external history substituted for an own account. It explicitly labels the edition amended 2001 and warns that an official version must come from the Tribe. The historical, host-mediated authorship and current-version limitation are visible in the packet."
+    },
+    {
+      "check": "adoption-and-approval-stages",
+      "result": "pass",
+      "detail": "The election certificate records voter adoption on November 29, 1979 and the following approval records January 2, 1980. Article III separately refers to the January 2, 1980 effective date. The first fact preserves both stages within the 2001-amended edition, with as_of 1980, and makes no people-origin, recognition-origin or operative-current-law claim."
+    },
+    {
+      "check": "dated-governance",
+      "result": "pass",
+      "detail": "Article IV Section 1 describes a six-member Cold Springs Tribal Council. The second fact explicitly attributes that structure to the 2001-amended edition with as_of 2001; no current chair, present membership, citizenship rule or latest constitutional version is inferred. The digitizer ambiguity between April 23 and April 29, 2001 remains excluded."
+    },
+    {
+      "check": "EPA-process-and-plain-language",
+      "result": "pass",
+      "detail": "All four retained EPA letter pages were read and independently rendered for visual review. The letter date is September 29, 2026; page 1 identifies fine particulate matter (PM2.5), pages 2 and 3 discuss possible outcomes, and page 3 invites additional information. The final 183-character fact expands the term into fine-particle air pollution (PM2.5) while preserving its dated process scope. The October URL folder does not replace the actual letter date. No final designation, currently open deadline, Tribal position, consultation outcome, health result or exposure finding is asserted."
+    },
+    {
+      "check": "literal-evidence-and-source-clocks",
+      "result": "pass",
+      "detail": "All three packet evidence anchors are literal after whitespace normalization in the respective retained NILL text and EPA PDF text. Event dates, edition date and actual December 6 access/review dates remain separate. Sources, evidence and candidate IDs were unchanged by the final EPA readability edit."
+    },
+    {
+      "check": "distinct-government-and-name",
+      "result": "pass",
+      "detail": "The Tribe-authored constitutional Article I supplies Cold Springs Rancheria. NILL gateway and the January 30, 2026 federal notice publish the full preferred name Cold Springs Rancheria of Mono Indians of California. Actual historical BIA OBJECTID 410 links CTFC with that same full name and California; its October 12 retrieval clock is retained. This government is not equated with all Mono people or neighboring Tribal governments. No new recognition determination follows from the directory."
+    },
+    {
+      "check": "declared-domain-and-place",
+      "result": "pass",
+      "detail": "CTFC links publicly declare the coldspringsrancheria.gov domain; observed home and story each return 1935-byte logo-only HTML with different hashes. The candidate leaves official_url null for usability and records the declared domain separately, rather than treating a placeholder as a complete official source or adopting cached snippets. Tollhouse/Fresno County remains a browsing place, not a property or jurisdiction boundary."
+    },
+    {
+      "check": "respect-and-publication-boundaries",
+      "result": "pass",
+      "detail": "Three concise original facts retain missing history, current law, language, cultural and program gaps explicitly. No sacred detail, enrollment criteria, cultural-use permission, human review, Nation endorsement or complete-coverage claim is added. Only public packet/batch/identity/receipt JSON files are pinned; local full bodies and temporary render PNGs are excluded."
+    },
+    {
+      "check": "canonical-and-identity-integration",
+      "result": "pass",
+      "detail": "Actual canonical profile has exactly three facts with every text, kind, as_of, source and evidence field equal to the final approved packet; candidate IDs, verified statuses and December 6 source clocks match. Metadata matches, including official_url null and full preferred name sourced to the NILL gateway. Directory us-fed-3341dfdaad50 confirms this registry ID and identity receipt; its own_published_name now correctly preserves the shorter constitutional Cold Springs Rancheria name separately from the preferred full name. Profile task retains needs_review with exists_in_registry and the same identity receipt; current-constitution/community-source followup remains pending. This reviewer made no canonical edits."
+    }
+  ],
+  "blocking_issues": [],
+  "remaining_limits": [
+    "NILL is an informational historical transcript; the official current Constitution and later amendments remain unverified.",
+    "Own government history and community, language and cultural sources remain unavailable in the observed placeholder.",
+    "The EPA letter establishes only the dated process notice; final decisions, later responses, present deadlines and local air-quality or health outcomes remain unverified.",
+    "No independent original constitutional instrument, modern land title, jurisdiction boundary, human approval or Nation endorsement is claimed."
+  ],
+  "integration_scope": "Exact canonical three-fact and metadata equality, directory crosswalk and own-published name, queue identity links and retained pending current-constitution/community-source followup checked after parent integration. Browser presentation remains a separate check. This reviewer made no shared canonical edits.",
+  "capture_policy": "Public-only pins; full local bodies and four independent temporary PDF renders are not pinned or published. Four temporary PNGs were visually inspected and removed after this review.",
+  "integration_reviewed_at": "2026-12-06T06:01:33.883948+00:00",
+  "integration_rechecked_at": "2026-12-06T06:07:01.457058+00:00",
+  "integration_recheck_note": "After parent corrected an unrelated Coeur language evidence anchor and ID, Cold Springs exact three-fact and metadata equality was repeated successfully. Only the shared canonical snapshot hash changed; all other reviewed public pins remain equal. Directory source status vocabulary is not among this review’s pins."
+}

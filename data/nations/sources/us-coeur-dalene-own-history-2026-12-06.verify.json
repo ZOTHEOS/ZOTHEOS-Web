@@ -1,0 +1,46 @@
+{
+  "region": "us-west-pacific",
+  "checked": "2026-12-06",
+  "index_base": 0,
+  "reviewer": "ZOTHEOS",
+  "review_reference": {
+    "reviewer": "ZOTHEOS",
+    "reviewed_at": "2026-12-06T06:05:25.121948+00:00",
+    "evidence_receipt": "batches/2026-12-06-coeur-own-history.json",
+    "review_kind": "AI-assisted own-source historical-institution, governance, resource-administration, language-mission, identity and respect research"
+  },
+  "results": [
+    {
+      "id": "coeur-dalene-tribe-us-id",
+      "fact": 0,
+      "verdict": "supported",
+      "note": "The own homepage paragraph explicitly dates the executive order to1873; the visible date label also saysNovember8,1873. The fact attributes the account and publishes only the year. The slider data-date01/01/1860 is not treated as event evidence. No original executive order, present title, acreage, boundary polygon or origin-of-people date is inferred."
+    },
+    {
+      "id": "coeur-dalene-tribe-us-id",
+      "fact": 1,
+      "verdict": "supported",
+      "note": "The own History page describes the Council’s seven-member structure and selection by Tribal vote, with the chairman elected by the Council. The source is undated; no current officeholder, vacancy count, term, citizenship/election eligibility, constitutional date or authority of other Tribes inferred."
+    },
+    {
+      "id": "coeur-dalene-tribe-us-id",
+      "fact": 2,
+      "verdict": "supported",
+      "note": "The own Natural Resources page explicitly dates administration creation to1992 and describes consolidation of resource programs. No current program count, grant award, staffing, implementation result, legal effect of PublicLaw93-638 or contemporary resource outcome is inferred."
+    },
+    {
+      "id": "coeur-dalene-tribe-us-id",
+      "fact": 3,
+      "verdict": "supported",
+      "note": "The own Language Program page states a family-based revitalization mission and guidance from Elders. It also labels old2004–07grant activities as Current Projects; those are excluded as evidence of current grant/access/schedules, certification, fluency outcomes or permission to use internal lessons, recordings or voices. The revised six-word anchor is exact in the cited /culture/language/ mission paragraph; the separate /our-tribe/language/ gateway is not its evidence source."
+    }
+  ],
+  "names": [
+    {
+      "id": "coeur-dalene-tribe-us-id",
+      "ok": true,
+      "verdict": "keep",
+      "note": "The own homepage publishes Coeur d’Alene Tribe; own page titles and the January30,2026 federal notice use the ASCII apostrophe form with varied capitalization. Historical BIA340 links the same own HTTPS host for the exact named government. This is that distinct Tribal government, not all Salishan peoples, all people called Schitsu’umsh or neighboring Spokane, Kalispel, Kootenai or other governments. Schitsu’umsh is not silently added as a government alias."
+    }
+  ]
+}

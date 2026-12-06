@@ -120,6 +120,11 @@ def validate(data):
             raise ValueError('Invalid film year')
         if film.get('runtime') is not None:
             text(film['runtime'], 'runtime', 100)
+        if film.get('year_scope') is not None:
+            if not isinstance(film['year_scope'], str):
+                raise ValueError('Invalid release and edition notes')
+            if film['year_scope'].strip():
+                text(film['year_scope'], 'release and edition notes', 650)
         providers = [('youtube_id', r'[A-Za-z0-9_-]{11}'), ('pbs_id', r'[0-9]{10}'),
                      ('vimeo_id', r'[0-9]{6,12}'), ('nfb_slug', r'[A-Za-z0-9]+(?:[-_][A-Za-z0-9]+)*')]
         present = []
@@ -305,10 +310,13 @@ def render(data):
     preview_holds = preview_policy(data)
     hidden = lambda cond: '' if cond else ' hidden'
 
+    def year_scope(film):
+        return (film.get('year_scope') or '').strip()
+
     def year_text(film):
         if not film.get('year'):
             return ''
-        return str(film['year']) + (' premiere' if 'premiere' in film.get('year_scope', '').lower() else '')
+        return str(film['year']) + (' premiere' if 'premiere' in year_scope(film).lower() else '')
 
     def shown_title(film):
         return langs[film['id']]['original'] if film['id'] in langs else film['title']
@@ -427,6 +435,7 @@ def render(data):
         meta = '&nbsp;· '.join('<span class="th-nw">' + e(part) + '</span>' for fact in facts for part in fact.split(' · '))
         where = '' if provider else '<span class="th-poster-where" aria-hidden="true">Official Site ↗</span>'
         mark = access_mark(film, provider)
+        edition = ('<p class="th-film-year-scope"><strong>Release And Edition Notes<span class="th-sr">:</span></strong> <span>' + e(year_scope(film)) + '</span></p>') if year_scope(film) else ''
         persp = ('<p class="th-film-perspective"><strong>Whose Story<span class="th-sr">:</span></strong> <span>' + e(film['perspective']) + '</span></p>') if film.get('perspective') else ''
         return (f'<article class="th-film" id="film-{e(film["id"])}" {at}>\n'
                 f'<a class="th-poster-button" href="{e(film["watch_url"])}" target="_blank" rel="noopener noreferrer" data-theater-select="{e(film["id"])}" aria-label="Explore {e(shown)}"{crop_attrs(film)}>{visual}<span class="th-poster-kind" aria-hidden="true">{e(KINDS[film["viewing"]])}</span>{where}</a>\n'
@@ -434,7 +443,7 @@ def render(data):
                 f'<p class="th-card-meta">{meta}</p><p class="th-film-credits">{e(film["credits"])}</p><p class="th-card-byline"><span class="th-card-publisher">{e(film["publisher"])}</span><span class="th-card-place">{e(film.get("location", ""))}</span></p>'
                 + (f'<p class="th-card-access">{e(mark)}</p>' if mark else '') + '\n'
                 f'<details class="th-card-details th-sources"><summary>Details And Official Source</summary><div class="th-cinema-details-body">\n'
-                f'<p class="th-description">{e(film["synopsis"])}</p>{persp}\n'
+                f'<p class="th-description">{e(film["synopsis"])}</p>{persp}{edition}\n'
                 f'<p class="th-film-access">{e(film["availability"])}</p><p class="th-content-note"><strong>Before Watching<span class="th-sr">:</span></strong> <span>{e(film["content_note"])}</span></p>\n'
                 f'<p class="th-card-links"><a class="th-watch" href="{e(film["watch_url"])}" target="_blank" rel="noopener noreferrer">Open Official Source{NEW_TAB}</a> <a class="th-watch th-story-link" href="/theater#film-{e(film["id"])}">Link To This Story</a></p>\n'
                 f'<ul class="th-source-list">{sources(film)}</ul>{thumb_note(film)}</div></details></article>')
@@ -480,6 +489,7 @@ def render(data):
     amb_attrs = ''
     composed = ''
     fyear = year_text(feature)
+    fyear_scope = year_scope(feature)
     fp = feature.get('location', '')
     fform = FORMS.get(feature.get('form'), '')
     fpersp = feature.get('perspective', '')
@@ -530,7 +540,7 @@ document.documentElement.setAttribute('data-js', '');</script><style id="zth-fon
 <dl class="th-facts"><div><dt>Publisher</dt><dd id="theaterPublisher">{e(feature['publisher'])}</dd></div><div id="theaterYearRow"{hidden(fyear)}><dt>Year</dt><dd id="theaterYear">{e(fyear)}</dd></div><div id="theaterRuntimeRow"{hidden(feature.get('runtime'))}><dt>Runtime</dt><dd id="theaterRuntime">{e(feature.get('runtime') or '')}</dd></div><div id="theaterPlaceRow"{hidden(fp)}><dt>Place</dt><dd id="theaterLocation">{e(fp)}</dd></div></dl>
 <div class="th-now-actions"><a class="th-btn th-btn-source" id="theaterWatch" href="{e(feature['watch_url'])}" target="_blank" rel="noopener noreferrer">Open Official Source{NEW_TAB}</a><a class="th-btn th-btn-quiet" id="theaterPermalink" href="/theater#film-{e(feature['id'])}">{ICONS['link']}<span>Link To This Story</span></a><a class="th-btn th-btn-quiet" id="theaterBack" href="#collection">{ICONS['back']}<span>Back To Collection</span></a></div>
 <p id="theaterDescription" class="th-description">{e(feature['synopsis'])}</p>
-<div class="th-notes"><p class="th-note"><span class="th-note-k">Viewing<span class="th-sr">:</span></span> <span id="theaterAvailability">{e(feature['availability'])}</span></p></div>
+<div class="th-notes"><p class="th-note" id="theaterYearScopeRow"{hidden(fyear_scope)}><span class="th-note-k">Release And Edition Notes<span class="th-sr">:</span></span> <span id="theaterYearScope">{e(fyear_scope)}</span></p><p class="th-note"><span class="th-note-k">Viewing<span class="th-sr">:</span></span> <span id="theaterAvailability">{e(feature['availability'])}</span></p></div>
 <details class="th-cinema-details th-now-sources"><summary>Sources And Checks</summary><div class="th-cinema-details-body"><ul id="theaterSources" class="th-source-list">{sources(feature)}</ul><div id="theaterThumbCredit">{thumb_note(feature)}</div></div></details></div></section>
 <div class="th-dock" id="theaterDock" role="region" aria-label="Now playing" hidden data-needs-js><div class="th-dock-in"><span class="th-dock-thumb" id="theaterDockThumb"><img id="theaterDockImg" alt="" width="64" height="36" decoding="async" referrerpolicy="no-referrer"></span><p class="th-dock-title" id="theaterDockTitle"></p>{tbtn('theaterDockPlay', 'Pause', ['pause', 'play'], ' data-next="pause"')}{tbtn('theaterDockSound', 'Sound', ['muted', 'sound'], ' aria-pressed="false"', state='')}{tbtn('theaterDockBack', 'Back To Screen', ['screen'], '')}</div></div>
 <section id="collection" class="th-catalogue" aria-labelledby="collection-heading"><div class="th-section-heading"><h2 id="collection-heading" class="th-section-title" tabindex="-1">Explore The Collection</h2><p class="th-kicker">Distinct Stories · Cited Sources</p></div>

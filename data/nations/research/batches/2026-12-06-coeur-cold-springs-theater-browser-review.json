@@ -1,0 +1,189 @@
+{
+  "schema_version": 1,
+  "review_started_at": "2026-12-06T06:09:19.591888+00:00",
+  "reviewed_at": "2026-12-06T06:11:16.597399+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted browser reviewer /root/coeur_1206",
+  "review_kind": "Real generated page browser behavior, exact source-clock presentation and settled desktop/mobile visual critique",
+  "status": "approved-with-stated-test-limits",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "browser": "158.0.8127.108",
+  "execution_environment": {
+    "files": "Current final generated website files, served by Playwright route fixture in isolated Chrome using https://zotheos.org URLs. No local server or workstation service started.",
+    "headers": "Committed vercel.json header rules applied to each matched route, including CSP.",
+    "viewports": [
+      "1440x900",
+      "390x844",
+      "320x844"
+    ],
+    "reduced_motion": "reduce",
+    "offsite_requests": "All aborted; no offsite playback, media/image downloads or network state established.",
+    "offsite_origins_aborted": [
+      "https://assets.nfbcdn.ca",
+      "https://i.vimeocdn.com",
+      "https://i.ytimg.com",
+      "https://www.youtube-nocookie.com"
+    ],
+    "javascript_page_exceptions": [],
+    "local_404s": []
+  },
+  "source_pins": {
+    "data/nations/nations.json": "ae0ad370d4a338debca01cd57e8b09ddc2a697a40c585fa6ecbe9fafda8120ec",
+    "data/nations/research/us_federal_directory.json": "1daa3498eeca3e452627a6e86f6fbfbd3808464c6c030bd2e39bb6ae4151c0e4",
+    "data/nations/research/coverage_queue.json": "209e96ffc19e6e87b0f5be937d6254d7f2b8359055794c202da0a8f3c2e37091",
+    "data/nations/research/batches/2026-12-06-cold-springs-independent-review.json": "72d5272a857b0ae29171b76fac5b3af5e6905db19a0200149c97125aac8defd5",
+    "nations/directory.html": "3865482bf572c6dd3a624018f636ef430dfaa50494a92560d77d4d76bc5385a8",
+    "nations/coeur-dalene-tribe-us-id.html": "1fe3bebbcdcaa811a0ccf0ea1f7add129027fff9225f1d87d963bd4899bdf559",
+    "nations/cold-springs-rancheria-us-ca.html": "fca6f2683bc45e015ee5fd13443b0012c1922c8a08c3f91ff5d389c63cddbf79",
+    "theater.html": "89158511f7f35442fb6b9bab4384a46659082fb25919236b793b3ed2b834dfc9",
+    "static/theater/theater.js": "1bb31dc4dff6b61dcd401d2494d2b1085baf8eba6b5e44833cefdf0879198d92",
+    "static/theater/theater.css": "2bf03972ef921f699d2537d268be6a6ac7b9f29fddf8682fdf0b5cb802cd47d9",
+    "static/nations/nations.f5592ab5.css": "f5592ab56d23bb5a64557e1b6c1854b93eba0ffc64f375eeb1eaf89179f9e65f",
+    "static/appearance/calavera.css": "aa497196e4888264260ac2f5fcb5a9b5e0d73694f5295c2e3e816c96301510c1",
+    "data/theater/films.json": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652",
+    "vercel.json": "fe892ab649c92d7eae68756ac1406adc3802c6a38c4807ed370a83844d9ea66c"
+  },
+  "checks": [
+    {
+      "viewport": "1440x900",
+      "check": "directory navigation",
+      "result": "pass",
+      "detail": "Both actual Coeur and Cold Springs searches returned one visible researched-profile link; each link navigated to its exact generated page. No horizontal document overflow."
+    },
+    {
+      "viewport": "1440x900",
+      "check": "Coeur profile facts and sources",
+      "result": "pass",
+      "detail": "All four canonical fact texts and exact source URLs are present. Four time elements carry datetime=2026-12-06 and display 6 Dec 2026. Exact preferred name heading and document width checked."
+    },
+    {
+      "viewport": "1440x900",
+      "check": "Cold Springs profile facts and sources",
+      "result": "pass",
+      "detail": "All three canonical fact texts and exact source URLs are present. Three time elements carry datetime=2026-12-06 and display 6 Dec 2026. Exact preferred name heading and document width checked."
+    },
+    {
+      "viewport": "1440x900",
+      "check": "Theater note visibility and year scope",
+      "result": "pass",
+      "detail": "Actual 247-film catalog used. Card details for both Unspoken and Leitis opened by keyboard Enter. Card and selected-story notes equal each actual year_scope string and are visible. Unspoken shows 2016 with the 2023 upload note; Leitis preserves the unresolved note while numeric Year row stays hidden. No horizontal document overflow."
+    },
+    {
+      "viewport": "1440x900",
+      "check": "Theater missing-note transition",
+      "result": "pass",
+      "detail": "After selecting the actual First Light catalog film, which has no year_scope, selected-note text is empty and its row is hidden. No stale note from Leitis remains."
+    },
+    {
+      "viewport": "390x844",
+      "check": "directory navigation",
+      "result": "pass",
+      "detail": "Both actual Coeur and Cold Springs searches returned one visible researched-profile link; each link navigated to its exact generated page. No horizontal document overflow."
+    },
+    {
+      "viewport": "390x844",
+      "check": "Coeur profile facts and sources",
+      "result": "pass",
+      "detail": "All four canonical fact texts and exact source URLs are present. Four time elements carry datetime=2026-12-06 and display 6 Dec 2026. Exact preferred name heading and document width checked."
+    },
+    {
+      "viewport": "390x844",
+      "check": "Cold Springs profile facts and sources",
+      "result": "pass",
+      "detail": "All three canonical fact texts and exact source URLs are present. Three time elements carry datetime=2026-12-06 and display 6 Dec 2026. Exact preferred name heading and document width checked."
+    },
+    {
+      "viewport": "390x844",
+      "check": "Theater note visibility and year scope",
+      "result": "pass",
+      "detail": "Actual 247-film catalog used. Card details for both Unspoken and Leitis opened by keyboard Enter. Card and selected-story notes equal each actual year_scope string and are visible. Unspoken shows 2016 with the 2023 upload note; Leitis preserves the unresolved note while numeric Year row stays hidden. No horizontal document overflow."
+    },
+    {
+      "viewport": "390x844",
+      "check": "Theater missing-note transition",
+      "result": "pass",
+      "detail": "After selecting the actual First Light catalog film, which has no year_scope, selected-note text is empty and its row is hidden. No stale note from Leitis remains."
+    },
+    {
+      "viewport": "320x844",
+      "check": "directory navigation",
+      "result": "pass",
+      "detail": "Both actual Coeur and Cold Springs searches returned one visible researched-profile link; each link navigated to its exact generated page. No horizontal document overflow."
+    },
+    {
+      "viewport": "320x844",
+      "check": "Coeur profile facts and sources",
+      "result": "pass",
+      "detail": "All four canonical fact texts and exact source URLs are present. Four time elements carry datetime=2026-12-06 and display 6 Dec 2026. Exact preferred name heading and document width checked."
+    },
+    {
+      "viewport": "320x844",
+      "check": "Cold Springs profile facts and sources",
+      "result": "pass",
+      "detail": "All three canonical fact texts and exact source URLs are present. Three time elements carry datetime=2026-12-06 and display 6 Dec 2026. Exact preferred name heading and document width checked."
+    },
+    {
+      "viewport": "320x844",
+      "check": "Theater note visibility and year scope",
+      "result": "pass",
+      "detail": "Actual 247-film catalog used. Card details for both Unspoken and Leitis opened by keyboard Enter. Card and selected-story notes equal each actual year_scope string and are visible. Unspoken shows 2016 with the 2023 upload note; Leitis preserves the unresolved note while numeric Year row stays hidden. No horizontal document overflow."
+    },
+    {
+      "viewport": "320x844",
+      "check": "Theater missing-note transition",
+      "result": "pass",
+      "detail": "After selecting the actual First Light catalog film, which has no year_scope, selected-note text is empty and its row is hidden. No stale note from Leitis remains."
+    }
+  ],
+  "visual_critique": {
+    "method": "Ten actual settled PNGs opened and visually inspected with view_image after fonts resolved and a 300 ms settling interval. No screenshot bytes or hashes are public pins.",
+    "images_reviewed": {
+      "new_profiles": {
+        "pages": [
+          "coeur-dalene-tribe-us-id",
+          "cold-springs-rancheria-us-ca"
+        ],
+        "viewports": [
+          "1440x900",
+          "390x844"
+        ],
+        "count": 4,
+        "capture": "Full page"
+      },
+      "selected_Theater_notes": {
+        "stories": [
+          "unspoken-native-american-boarding-schools",
+          "leitis-in-waiting"
+        ],
+        "viewports": [
+          "1440x900",
+          "390x844",
+          "320x844"
+        ],
+        "count": 6,
+        "capture": "Viewport centered on the Release And Edition Notes row; not a claim of whole-page or provider visual review."
+      }
+    },
+    "findings": [
+      "Both new profiles preserve a clear name, land/place summary, separate facts, linked source attribution and readable check dates at 1440 and 390. The long Cold Springs name and source credits wrap within the column.",
+      "Unspoken release notes visibly separate the 2016 broadcast from the 2023 selected upload at all three widths.",
+      "Leitis release notes visibly preserve unresolved original release year and the selected 2024 upload date; the absent numeric Year row does not leave misleading content.",
+      "The note paragraphs wrap inside the selected-story column on desktop and phone without horizontal clipping or overlap. Existing buttons stack at 320.",
+      "No blocking visual issue observed in the reviewed views."
+    ],
+    "nonblocking_followup": "Existing phone citation metadata can wrap densely, and one Coeur checked date wraps its year to a following line. Separate citation rows could improve reading rhythm in a future patch; text remains present and legible. No production change was made for this observation."
+  },
+  "harness_correction": "The first attempted run stopped on a harness assumption that check dates would be visible ISO text. Actual pages correctly use time datetime=2026-12-06 with friendly text 6 Dec 2026. The final run checks both semantic and displayed dates and passed. No site change was required.",
+  "blocking_issues": [],
+  "test_limits": [
+    "Local generated pages and committed headers do not prove actual deployed Vercel output; publication verification remains the parent’s lane.",
+    "All third-party requests were aborted, so this review proves no provider playback, remote thumbnail rendering, caption quality, georegional availability, or successful film viewing.",
+    "Reduced-motion preference was used; autoplay/motion behavior and other appearance themes were not newly certified here.",
+    "No new game or application runtime/hardware claim follows from these page checks."
+  ],
+  "temporary_cleanup": {
+    "owned_directory": "steward-local-coeur-ui-1206",
+    "files_removed": 12,
+    "includes": "One QA script, one local result JSON and ten inspected PNGs. Removed after this review; only this sanitized public ledger remains."
+  }
+}

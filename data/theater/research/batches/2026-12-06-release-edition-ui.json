@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-06",
+  "prepared_at": "2026-12-06T05:54:05.500269+00:00",
+  "status": "implemented-focused-checks-passed-pending-integrator-review",
+  "review_kind": "AI implementation and focused regression checks; no human or Nation approval",
+  "catalogue_action": "none",
+  "scope": "Expose existing canonical year_scope as Release And Edition Notes in each relevant card detail and synchronized selected-story viewing notes. No new historical claims, sources, film editions, access rights or catalogue records.",
+  "baseline": {
+    "branch": "codex/nations-theater-2026-12-06",
+    "base_commit": "d01c0143bf93ff50971b18a3dc25df9338c3dc16",
+    "catalogue_records_observed": 247,
+    "records_with_nonblank_year_scope": 228
+  },
+  "changed_files": [
+    {
+      "path": "tools/theater_build.py",
+      "sha256": "17b4765a10f7dee88489278b2ddadbe077851b9e2f6934d164479df64a252d7d"
+    },
+    {
+      "path": "static/theater/theater.js",
+      "sha256": "1bb31dc4dff6b61dcd401d2494d2b1085baf8eba6b5e44833cefdf0879198d92"
+    },
+    {
+      "path": "tools/tests/test_theater_release_edition.py",
+      "sha256": "f6a853d5b79256f271f719c3661296fae1ebd3ec2893a8afec7f85b8899da79b"
+    }
+  ],
+  "implementation": [
+    "The canonical builder escapes literal date context with the existing HTML escaper. Optional omitted, null and blank notes render no card label; the initial selected row is hidden and empty.",
+    "The enhancement reads card textContent and sets selected-story textContent before setting the row hidden state. Switching to an absent note clears the previous record context.",
+    "Meaningful context remains visible when original release year is unresolved. Non-string notes are rejected before publication. Existing card-detail, note and hidden styles are reused."
+  ],
+  "focused_checks": {
+    "command": "python -B -m pytest tools/tests/test_theater_release_edition.py -q -p no:cacheprovider --basetemp <owned-temporary-directory>/pytest",
+    "result": "7 passed in 8.15s",
+    "sample_scope": "Five fictional official-source-only records, not actual film playback. Cases include notes present, unknown year with notes, omitted notes, null notes, blank notes and return to the original story.",
+    "browser": "Playwright Chromium channel chrome; viewport widths 1440, 390 and 320 CSS pixels, height 900; reduced motion enabled.",
+    "observed": [
+      "Static card and initial selected-story escaping assertions passed.",
+      "Initial missing-note row was hidden and empty.",
+      "Two non-string year_scope fixtures were rejected before output.",
+      "Selected-story switching and stale-text clearing passed at all three widths.",
+      "No page runtime errors, CSP violations, horizontal overflow or provider requests occurred in these isolated source-only fixtures.",
+      "git diff --check on the three implementation/test files exited 0."
+    ],
+    "network_scope": "All page and asset responses were fulfilled from generated fictional HTML and local repository assets. Any off-site request would have been aborted and failed the test. No network sources were fetched.",
+    "retention": "Owned temporary build and test directories were cleaned by TemporaryDirectory; no fictional HTML, browser state or source bodies are published."
+  },
+  "preserved_contracts": "No changes to film metadata, catalogue counts, source checks, holds, official-source-only destinations, player mounting, autoplay, motion, appearance, caption claims, media downloads or dependencies. Inline-script changes require the normal canonical build and CSP synchronization by the integrator.",
+  "limits_and_pending": [
+    "Focused fixture tests are AI-run, not a human visual review or Nation approval.",
+    "No canonical/global build, full test suite, actual-catalogue browser screenshot review, deployment, Vercel verification, or real audiovisual/caption playback was performed by this implementation lane.",
+    "The integrator must independently review the patch, regenerate canonical outputs and security hashes, run required checks, examine desktop/mobile rendering and handle the reviewed pull request/publication."
+  ]
+}

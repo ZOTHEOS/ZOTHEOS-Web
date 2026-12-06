@@ -1,0 +1,354 @@
+{
+  "schema_version": 1,
+  "base_commit": "d01c0143bf93ff50971b18a3dc25df9338c3dc16",
+  "reviewed_at": "2026-12-06T06:11:06.932202+00:00",
+  "review_kind": "Independent AI-assisted integration preservation audit; historical PR metadata read separately through GitHub",
+  "result": "passed",
+  "checks": [
+    {
+      "assertion": "Canonical profile addition scope",
+      "result": "passed",
+      "observed": {
+        "before": 507,
+        "after": 509,
+        "added": [
+          "coeur-dalene-tribe-us-id",
+          "cold-springs-rancheria-us-ca"
+        ],
+        "removed": []
+      }
+    },
+    {
+      "assertion": "All prior profiles and fact clocks deeply preserved",
+      "result": "passed",
+      "observed": {
+        "compared_profiles": 507,
+        "compared_raw_facts": 1516,
+        "changed_prior_ids": []
+      }
+    },
+    {
+      "assertion": "Prior canonical profile relative order preserved",
+      "result": "passed",
+      "observed": {
+        "prior_order_length": 507
+      }
+    },
+    {
+      "assertion": "Canonical summary and seven-fact addition",
+      "result": "passed",
+      "observed": {
+        "before_raw_facts": 1516,
+        "after_raw_facts": 1523,
+        "new_facts": 7,
+        "new_profile_fact_counts": {
+          "coeur-dalene-tribe-us-id": 4,
+          "cold-springs-rancheria-us-ca": 3
+        }
+      }
+    },
+    {
+      "assertion": "New fact identifiers globally unique",
+      "result": "passed",
+      "observed": {
+        "raw_fact_count": 1523
+      }
+    },
+    {
+      "assertion": "Compact canonical data equals full canonical data",
+      "result": "passed",
+      "observed": {
+        "compact_records": 509
+      }
+    },
+    {
+      "assertion": "Queue contains exactly two handoffs and two new followups",
+      "result": "passed",
+      "observed": {
+        "before": 1827,
+        "after": 1829,
+        "changed": [
+          "profile-us-fed-3341dfdaad50",
+          "profile-us-fed-ac523af02c9c"
+        ],
+        "added": [
+          "followup-coeur-primary-dates-and-language-stages",
+          "followup-cold-springs-current-constitution-and-community-sources"
+        ]
+      }
+    },
+    {
+      "assertion": "Prior queue relative order preserved",
+      "result": "passed",
+      "observed": {
+        "prior_tasks": 1827
+      }
+    },
+    {
+      "assertion": "Handoffs do not invent human review or assessed risk",
+      "result": "passed",
+      "observed": {
+        "profile-us-fed-3341dfdaad50": {
+          "status": "needs_review",
+          "review": {
+            "identity": "pending",
+            "sources": "pending",
+            "respect": "pending"
+          },
+          "risk_status": "unassessed"
+        },
+        "profile-us-fed-ac523af02c9c": {
+          "status": "needs_review",
+          "review": {
+            "identity": "pending",
+            "sources": "pending",
+            "respect": "pending"
+          },
+          "risk_status": "unassessed"
+        }
+      }
+    },
+    {
+      "assertion": "New followups remain pending with unassessed risk",
+      "result": "passed",
+      "observed": {
+        "followups": [
+          "followup-coeur-primary-dates-and-language-stages",
+          "followup-cold-springs-current-constitution-and-community-sources"
+        ]
+      }
+    },
+    {
+      "assertion": "Exactly five source allowlist additions; earlier rows/order unchanged",
+      "result": "passed",
+      "observed": {
+        "before": 114,
+        "after": 119,
+        "added": [
+          "coeur-dalene-own-site-2026-12-06",
+          "cold-springs-constitution-2001-checked-2026-12-06",
+          "cold-springs-epa-process-2026-12-06",
+          "cold-springs-own-site-2026-12-06",
+          "ctfc-cold-springs-directory-2026-12-06"
+        ]
+      }
+    },
+    {
+      "assertion": "Directory changes limited to two explicit identity rows",
+      "result": "passed",
+      "observed": {
+        "entity_count": 577,
+        "changed": [
+          "us-fed-3341dfdaad50",
+          "us-fed-ac523af02c9c"
+        ],
+        "stated_count": 575,
+        "enumerated_count": 577
+      }
+    },
+    {
+      "assertion": "Directory crosswalk targets are distinct and supported by receipt references",
+      "result": "passed",
+      "observed": {
+        "us-fed-3341dfdaad50": "cold-springs-rancheria-us-ca",
+        "us-fed-ac523af02c9c": "coeur-dalene-tribe-us-id"
+      }
+    },
+    {
+      "assertion": "Cold Springs unavailable website remains null",
+      "result": "passed",
+      "observed": {
+        "canonical_official_url": null
+      }
+    },
+    {
+      "assertion": "Film catalogue byte-identical including metadata/order/clocks",
+      "result": "passed",
+      "observed": {
+        "records": 247,
+        "full_films": 34,
+        "sha256": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652"
+      }
+    },
+    {
+      "assertion": "Theater queue changes only prior Unspoken publication handoff",
+      "result": "passed",
+      "observed": {
+        "items": 35,
+        "changed": [
+          "unspoken-native-american-boarding-schools"
+        ],
+        "publication": {
+          "pull_request": "https://github.com/ZOTHEOS/ZOTHEOS-Web/pull/62",
+          "verified_at": "2026-11-30T00:52:43.706833+00:00",
+          "scope": "Exact live reviewed file bytes, Vercel identifiers and headers verified; no audiovisual/caption-quality claim."
+        }
+      }
+    },
+    {
+      "assertion": "Historical PR62 delivery pin agrees with baseline exact Theater bytes",
+      "result": "passed",
+      "observed": {
+        "historical_pr": "https://github.com/ZOTHEOS/ZOTHEOS-Web/pull/62",
+        "body_read_via": "GitHub get_pr_info during this audit",
+        "historical_scope": "Merged PR body records 21 live-route byte/header checks; no new playback assertion.",
+        "baseline_theater_bytes": 1315258,
+        "baseline_theater_sha256": "9920c32f72a4dc3193d770bb8175aa4b32e6b0997152a8f5428ada35488a416a"
+      }
+    },
+    {
+      "assertion": "Holds, overrides, preview and caption policies byte-preserved",
+      "result": "passed",
+      "observed": {
+        "files_compared": 6,
+        "changed": []
+      }
+    },
+    {
+      "assertion": "Appearance source files byte-preserved",
+      "result": "passed",
+      "observed": {
+        "files_compared": 13,
+        "changed": []
+      }
+    },
+    {
+      "assertion": "Paths To Action data, source and printable text byte-preserved",
+      "result": "passed",
+      "observed": {
+        "files_compared": 13,
+        "changed": []
+      }
+    },
+    {
+      "assertion": "Game code and non-generated supporting files byte-preserved",
+      "result": "passed",
+      "observed": {
+        "files_compared": 7,
+        "changed": []
+      }
+    },
+    {
+      "assertion": "All 507 prior game quick cards deeply unchanged",
+      "result": "passed",
+      "observed": {
+        "before_cards": 507,
+        "after_cards": 509,
+        "changed_prior": [],
+        "added": [
+          "coeur-dalene-tribe-us-id",
+          "cold-springs-rancheria-us-ca"
+        ]
+      }
+    },
+    {
+      "assertion": "Game quick facts increase by four source-derived facts only",
+      "result": "passed",
+      "observed": {
+        "before_quick_facts": 1008,
+        "after_quick_facts": 1012
+      }
+    },
+    {
+      "assertion": "All 133 prior game history/context entries deeply unchanged",
+      "result": "passed",
+      "observed": {
+        "before_history_records": 133,
+        "after_history_records": 135,
+        "changed_prior": [],
+        "added": [
+          "coeur-dalene-tribe-us-id",
+          "cold-springs-rancheria-us-ca"
+        ]
+      }
+    },
+    {
+      "assertion": "New game history/context contains exactly seven new canonical facts",
+      "result": "passed",
+      "observed": {
+        "new_fact_ids": [
+          "coeur-dalene-tribe-us-id-26d2d5e6",
+          "coeur-dalene-tribe-us-id-414c1d32",
+          "coeur-dalene-tribe-us-id-65e3cf3c",
+          "coeur-dalene-tribe-us-id-e8f1ef05",
+          "cold-springs-rancheria-us-ca-0804c01f",
+          "cold-springs-rancheria-us-ca-1178b37c",
+          "cold-springs-rancheria-us-ca-88b1d1db"
+        ]
+      }
+    },
+    {
+      "assertion": "Vercel differs only in CSP content hashes",
+      "result": "passed",
+      "observed": {
+        "changed_header_routes": [
+          "/theater",
+          "/theater.html",
+          "/nations",
+          "/nations.html"
+        ],
+        "route_count": 22
+      }
+    }
+  ],
+  "generated_output_ready": "Parent signaled BUILD READY before generated-file comparisons. Canonical build and full-suite execution remain parent-owned; this audit does not claim to have rerun them.",
+  "file_pins": [
+    {
+      "path": "data/nations/nations.json",
+      "bytes": 1407001,
+      "sha256": "ae0ad370d4a338debca01cd57e8b09ddc2a697a40c585fa6ecbe9fafda8120ec"
+    },
+    {
+      "path": "data/nations/nations.min.json",
+      "bytes": 1042878,
+      "sha256": "e63a268ccfd3b628fb1d8c4f2cda90eaca47d79e74cc6c0a81ffa416fb75cb4f"
+    },
+    {
+      "path": "data/nations/research/coverage_queue.json",
+      "bytes": 1755221,
+      "sha256": "209e96ffc19e6e87b0f5be937d6254d7f2b8359055794c202da0a8f3c2e37091"
+    },
+    {
+      "path": "data/nations/research/directory_sources.json",
+      "bytes": 72487,
+      "sha256": "e1c1920d443d2ba5187603079e091df058f6fcfcf9199a50cb7065284c8872ee"
+    },
+    {
+      "path": "data/nations/research/us_federal_directory.json",
+      "bytes": 419267,
+      "sha256": "1daa3498eeca3e452627a6e86f6fbfbd3808464c6c030bd2e39bb6ae4151c0e4"
+    },
+    {
+      "path": "data/theater/films.json",
+      "bytes": 690794,
+      "sha256": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652"
+    },
+    {
+      "path": "data/theater/research_queue.json",
+      "bytes": 31522,
+      "sha256": "0791a05e15aa69a020b3cd31fa7f0abdb37dbdfe9518d97dd666a6131eb03d15"
+    },
+    {
+      "path": "game/nations.json",
+      "bytes": 180,
+      "sha256": "985e0e0f47b06ea617e2fb3fe253a364b34832cb290f255a91d2e46ce0f8dfa0"
+    },
+    {
+      "path": "game/history.json",
+      "bytes": 220658,
+      "sha256": "653a795e3c0b685dbde21401db874edcc938ecd3bdad051e8643028c9d02359c"
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 13608,
+      "sha256": "fe892ab649c92d7eae68756ac1406adc3802c6a38c4807ed370a83844d9ea66c"
+    }
+  ],
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "limits": [
+    "This is an AI data-preservation and integration audit, not a human visual or source-authority approval.",
+    "Historical PR62 delivery evidence does not establish audiovisual playback, caption quality or current viewer access.",
+    "No canonical code, catalogue data or global generated files were modified by this audit. No paid run, extra agent or new cadence was created."
+  ]
+}

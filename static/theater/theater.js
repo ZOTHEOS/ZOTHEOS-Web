@@ -39,6 +39,7 @@
       summary: text(card, '.th-description') || attr(card, 'data-summary'),
       credits: text(card, '.th-film-credits') || attr(card, 'data-credits'),
       availability: text(card, '.th-film-access') || attr(card, 'data-availability'),
+      yearScope: text(card, '.th-film-year-scope > span'),
       note: text(card, '.th-content-note > span') || attr(card, 'data-content-note'),
       perspective: text(card, '.th-film-perspective > span'),
       publisher: text(card, '.th-card-publisher') || attr(card, 'data-publisher'),
@@ -635,6 +636,7 @@
     setText('theaterPerspective', r.perspective); showRow('theaterPerspectiveRow', !!r.perspective);
     setText('theaterPublisher', r.publisher);
     setText('theaterYear', r.year); showRow('theaterYearRow', !!r.year);
+    setText('theaterYearScope', r.yearScope); showRow('theaterYearScopeRow', !!r.yearScope);
     setText('theaterRuntime', r.runtime); showRow('theaterRuntimeRow', !!r.runtime);
     setText('theaterLocation', r.place); showRow('theaterPlaceRow', !!r.place);
     setText('theaterDescription', r.summary);

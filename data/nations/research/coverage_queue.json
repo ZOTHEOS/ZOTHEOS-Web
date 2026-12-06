@@ -2374,9 +2374,10 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "coeur-dalene-own-site-2026-12-06"
       ],
       "review": {
         "identity": "pending",
@@ -2392,9 +2393,32 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://www.cdatribe-nsn.gov/",
+          "final_url": "https://www.cdatribe-nsn.gov/",
+          "retrieved_at": "2026-12-06T05:49:17.661808+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 49035,
+          "sha256": "6e016b60cbc6bf0b78f887a66dfc0b72b79d293268f2e57ea8ca6fca4f194c3d",
+          "capture_retention": "Exact bytes are temporary local review files only, excluded from public publication. Public receipts retain measured metadata and short evidence.",
+          "local_capture_at_review": {
+            "filename": "steward-local-coeur-1206/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "coeur-dalene-own-site-2026-12-06",
+          "evidence_receipt": "receipts/2026-12-06-coeur-home.receipt.json",
+          "receipt_id": "r-8bf6074335b9b45f"
+        }
+      ],
+      "updated_at": "2026-12-06T05:59:42.790095+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "profile_disposition": "exists_in_registry",
+      "identity_receipt": "receipts/2026-12-06-coeur-identity.json",
+      "identity_review_kind": "Explicit source-backed identity review",
+      "note": "Distinct government identity and bounded source packet assembled; independent review/publication gates remain. Coeur four own-source facts; Cold Springs three explicitly archival/procedural facts with placeholder/current-constitution/community-source gaps retained. No current title, recognition, project outcome, deadline or health finding inferred."
     },
     {
       "task_id": "profile-us-fed-3341dfdaad50",
@@ -2408,9 +2432,13 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "cold-springs-own-site-2026-12-06",
+        "ctfc-cold-springs-directory-2026-12-06",
+        "cold-springs-constitution-2001-checked-2026-12-06",
+        "cold-springs-epa-process-2026-12-06"
       ],
       "review": {
         "identity": "pending",
@@ -2426,9 +2454,32 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://narf.org/nill/tribes/cold_springs_rancheria.html",
+          "final_url": "https://narf.org/nill/tribes/cold_springs_rancheria.html",
+          "retrieved_at": "2026-12-06T05:49:55.829515+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 8653,
+          "sha256": "4b6cd8303e56790551d1608063d053d168b818bb77fe46681c7e76a801fbf078",
+          "capture_retention": "Exact bytes are temporary local review files only, excluded from public publication. Measured receipts, short anchors and original summaries remain.",
+          "local_capture_at_review": {
+            "filename": "steward-local-cold-springs-1206/narf-gateway.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "cold-springs-constitution-2001-checked-2026-12-06",
+          "evidence_receipt": "receipts/2026-12-06-cold-springs-narf-gateway.receipt.json",
+          "receipt_id": "r-3687d7a1989e6f1a"
+        }
+      ],
+      "updated_at": "2026-12-06T05:59:42.970782+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "profile_disposition": "exists_in_registry",
+      "identity_receipt": "receipts/2026-12-06-cold-springs-identity.json",
+      "identity_review_kind": "Explicit source-backed identity review",
+      "note": "Distinct government identity and bounded source packet assembled; independent review/publication gates remain. Coeur four own-source facts; Cold Springs three explicitly archival/procedural facts with placeholder/current-constitution/community-source gaps retained. No current title, recognition, project outcome, deadline or health finding inferred."
     },
     {
       "task_id": "profile-us-fed-9793ff7164c1",
@@ -64611,6 +64662,82 @@
       "next_attempt_after": null,
       "lease_until": null,
       "note": "Own homepage summarizes1958termination/1983restoration across Rancherias. Read Cloverdale-specific primary court/administrative and implementation records before exact restoration/status/title claims. Published1921/1994facts remain attributed historical accounts; present title, acreage and legal remedies unverified."
+    },
+    {
+      "task_id": "followup-coeur-primary-dates-and-language-stages",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Coeur d’Alene primary chronology and language-project stages",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "us-west-pacific",
+      "priority": 90,
+      "priority_reason": "source_chronology_current_authority_and_coverage_gaps",
+      "status": "pending",
+      "allowed_source_ids": [
+        "coeur-dalene-own-site-2026-12-06"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "topics": [
+          "sovereignty",
+          "history",
+          "land_rights",
+          "language"
+        ],
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-06T05:59:42.349591+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Verify primary reservation-order/lake legal records before operative title/boundary claims. Visible1873timeline vs slider1860metadata kept distinct;2004–07language-project headings do not establish current grants/access/outcomes."
+    },
+    {
+      "task_id": "followup-cold-springs-current-constitution-and-community-sources",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Cold Springs current constitution, own-site content and community histories",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "us-west-pacific",
+      "priority": 90,
+      "priority_reason": "source_chronology_current_authority_and_coverage_gaps",
+      "status": "pending",
+      "allowed_source_ids": [
+        "cold-springs-own-site-2026-12-06",
+        "cold-springs-constitution-2001-checked-2026-12-06",
+        "cold-springs-epa-process-2026-12-06"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "topics": [
+          "sovereignty",
+          "history",
+          "land_rights",
+          "language"
+        ],
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-06T05:59:42.349705+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Current gov site is logo-only;2001-amended constitution is archival and not guaranteed current law. Seek own published community/culture/language/history sources and primary current-governing text. EPA2026notice is not final designation or achieved air-quality result."
     }
   ]
 }
