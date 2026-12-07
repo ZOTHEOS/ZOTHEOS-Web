@@ -1,0 +1,369 @@
+{
+  "schema_version": 1,
+  "base_commit": "fd4fa9ce477d7f2044db399a5606916d5e0cfbe9",
+  "reviewed_at": "2026-12-07T20:12:13.732878+00:00",
+  "review_kind": "Independent AI-assisted exact integration, preservation, exported education data and scoped stylesheet/security audit",
+  "result": "passed",
+  "checks": [
+    {
+      "assertion": "Exactly two distinct government profiles and eight facts added",
+      "result": "passed",
+      "observed": {
+        "profiles_before": 509,
+        "profiles_after": 511,
+        "raw_facts_before": 1523,
+        "raw_facts_after": 1531,
+        "added": [
+          "colorado-river-indian-tribes-us-az-ca",
+          "qawalangin-tribe-unalaska-us-ak"
+        ]
+      }
+    },
+    {
+      "assertion": "All 509 prior profiles/facts/metadata/source clocks deeply unchanged",
+      "result": "passed",
+      "observed": {
+        "prior_profiles": 509,
+        "changed_prior": []
+      }
+    },
+    {
+      "assertion": "Prior profile relative order retained",
+      "result": "passed",
+      "observed": {
+        "prior_ids_compared": 509
+      }
+    },
+    {
+      "assertion": "Minified JSON equals canonical data",
+      "result": "passed",
+      "observed": {
+        "canonical_count": 511,
+        "raw_facts": 1531
+      }
+    },
+    {
+      "assertion": "colorado-river-indian-tribes-us-az-ca matches reviewed source metadata and four facts",
+      "result": "passed",
+      "observed": {
+        "region": "mx-north-us-southwest",
+        "official_url": "https://crit-nsn.gov/",
+        "fact_ids": [
+          "colorado-river-indian-tribes-us-az-ca-33bb007f",
+          "colorado-river-indian-tribes-us-az-ca-1103a44c",
+          "colorado-river-indian-tribes-us-az-ca-cc72fd2f",
+          "colorado-river-indian-tribes-us-az-ca-39ef8af4"
+        ],
+        "check_date": "2026-12-07"
+      }
+    },
+    {
+      "assertion": "qawalangin-tribe-unalaska-us-ak matches reviewed source metadata and four facts",
+      "result": "passed",
+      "observed": {
+        "region": "alaska-hawaii-pacific-us",
+        "official_url": "https://www.qawalangin.com/",
+        "fact_ids": [
+          "qawalangin-tribe-unalaska-us-ak-0689c352",
+          "qawalangin-tribe-unalaska-us-ak-efacd8e0",
+          "qawalangin-tribe-unalaska-us-ak-a2d91044",
+          "qawalangin-tribe-unalaska-us-ak-ee9e5efc"
+        ],
+        "check_date": "2026-12-07"
+      }
+    },
+    {
+      "assertion": "Exactly two explicit directory crosswalk rows changed",
+      "result": "passed",
+      "observed": {
+        "changed_ids": [
+          "us-fed-669c48fa5534",
+          "us-fed-9793ff7164c1"
+        ],
+        "records": 577
+      }
+    },
+    {
+      "assertion": "Federal source snapshot, units and unresolved count discrepancy preserved",
+      "result": "passed",
+      "observed": {
+        "enumerated": 577,
+        "stated": 575,
+        "discrepancy": "unresolved"
+      }
+    },
+    {
+      "assertion": "Only two existing task handoffs and two pending followups",
+      "result": "passed",
+      "observed": {
+        "changed_tasks": [
+          "profile-us-fed-669c48fa5534",
+          "profile-us-fed-9793ff7164c1"
+        ],
+        "new_followups": [
+          "followup-crit-primary-water-law-and-government-chronology",
+          "followup-qawalangin-government-and-project-chronology"
+        ]
+      }
+    },
+    {
+      "assertion": "Review/risk fields pending/unassessed and all unrelated tasks unchanged",
+      "result": "passed",
+      "observed": {
+        "nested_reviews": "pending",
+        "risk": "unassessed"
+      }
+    },
+    {
+      "assertion": "All 119 prior source rows preserved with two reviewed own-source additions",
+      "result": "passed",
+      "observed": {
+        "before": 119,
+        "after": 121,
+        "new_source_ids": [
+          "crit-own-site-2026-12-07",
+          "qawalangin-own-site-2026-12-07"
+        ]
+      }
+    },
+    {
+      "assertion": "Entire Theater catalogue and featured edition unchanged byte for byte",
+      "result": "passed",
+      "observed": {
+        "records": 247,
+        "full_films": 34,
+        "featured": "yanuni",
+        "sha256": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652"
+      }
+    },
+    {
+      "assertion": "Original Theater queue items preserved with three source-policy research notes only",
+      "result": "passed",
+      "observed": {
+        "new_ids": [
+          "mankiller-complete-edition-2026-12-07",
+          "vision-maker-media-source-policy-review-2026-12-07",
+          "gumroad-source-policy-review-2026-12-07"
+        ],
+        "new_statuses": [
+          "needs-source-policy-review",
+          "needs-source-policy-review",
+          "needs-source-policy-review"
+        ],
+        "catalogue_change": false
+      }
+    },
+    {
+      "assertion": "Holds/overrides/source priority/Paths/resources/player/caption files unchanged",
+      "result": "passed",
+      "observed": {
+        "files": [
+          "data/nations/overrides.json",
+          "data/nations/tools/merge_overrides.json",
+          "data/nations/research/publication_holds.json",
+          "data/nations/source_priority.json",
+          "data/nations/pathways.json",
+          "data/nations/resources.json",
+          "data/nations/context_links.json",
+          "data/theater/preview_policy.json",
+          "data/theater/caption_tracks.json",
+          "tools/theater_build.py",
+          "static/theater/theater.js",
+          "docs/APPEARANCE.md"
+        ]
+      }
+    },
+    {
+      "assertion": "All other appearance/partial/game-mechanics files byte-identical",
+      "result": "passed",
+      "observed": {
+        "files_compared": 24,
+        "exclusions": [
+          "game/history.json",
+          "game/nations.json",
+          "tools/nations/partials/nations.css"
+        ],
+        "game_shards_separately_reviewed": true
+      }
+    },
+    {
+      "assertion": "Only two-property scoped citation-date CSS rule added",
+      "result": "passed",
+      "observed": {
+        "selector": ".fact > .rc time",
+        "properties": {
+          "display": "inline-block",
+          "white-space": "nowrap"
+        },
+        "comment_only_addition": true
+      }
+    },
+    {
+      "assertion": "Generated minified stylesheet readdressing matches only reviewed rule",
+      "result": "passed",
+      "observed": {
+        "previous": "static/nations/nations.f5592ab5.css",
+        "current": "static/nations/nations.e5b4c6f9.css",
+        "exact_minified_addition": ".fact>.rc time{display: inline-block;white-space: nowrap}",
+        "added_bytes": 57
+      }
+    },
+    {
+      "assertion": "All 509 prior game cards deeply unchanged and only two cards added",
+      "result": "passed",
+      "observed": {
+        "before": 509,
+        "after": 511,
+        "added": [
+          "colorado-river-indian-tribes-us-az-ca",
+          "qawalangin-tribe-unalaska-us-ak"
+        ]
+      }
+    },
+    {
+      "assertion": "Quick facts increase by four source-derived facts only",
+      "result": "passed",
+      "observed": {
+        "before": 1012,
+        "after": 1016
+      }
+    },
+    {
+      "assertion": "All 135 prior game history/context entries deeply unchanged",
+      "result": "passed",
+      "observed": {
+        "before": 135,
+        "after": 137,
+        "added": [
+          "colorado-river-indian-tribes-us-az-ca",
+          "qawalangin-tribe-unalaska-us-ak"
+        ]
+      }
+    },
+    {
+      "assertion": "Two new histories/context contain exactly eight canonical facts",
+      "result": "passed",
+      "observed": {
+        "new_fact_ids": [
+          "colorado-river-indian-tribes-us-az-ca-1103a44c",
+          "colorado-river-indian-tribes-us-az-ca-33bb007f",
+          "colorado-river-indian-tribes-us-az-ca-39ef8af4",
+          "colorado-river-indian-tribes-us-az-ca-cc72fd2f",
+          "qawalangin-tribe-unalaska-us-ak-0689c352",
+          "qawalangin-tribe-unalaska-us-ak-a2d91044",
+          "qawalangin-tribe-unalaska-us-ak-ee9e5efc",
+          "qawalangin-tribe-unalaska-us-ak-efacd8e0"
+        ]
+      }
+    },
+    {
+      "assertion": "Vercel configuration differs only in CSP content hashes",
+      "result": "passed",
+      "observed": {
+        "header_routes_with_hash_changes": [
+          "/nations",
+          "/nations.html"
+        ]
+      }
+    },
+    {
+      "assertion": "All prior research source packets and source clocks unchanged",
+      "result": "passed",
+      "observed": {
+        "changed_existing_source_paths": []
+      }
+    }
+  ],
+  "generated_output_ready": "Root signaled BUILDREADY:646pages511profiles1531rawfacts1529visible2held; game511cards1016quickfacts137histories. This reviewer did not rerun canonical build, full suite or browser checks.",
+  "audit_harness_correction": "Initial stylesheet comparison incorrectly expected unminified source/comment text inside generated CSS; no site defect was inferred. Final comparison removes the exact57-byte minified rule and requires complete old stylesheet equality.",
+  "file_pins": [
+    {
+      "path": "data/nations/nations.json",
+      "bytes": 1413756,
+      "sha256": "c5125a84f8cb325703a13ecc625a850882134bff166a60c8df2cf17af6a52421"
+    },
+    {
+      "path": "data/nations/nations.min.json",
+      "bytes": 1047847,
+      "sha256": "01b782ef2d4605d71bbacd60dd6abc344032715ff13550886fde4dcb75d903da"
+    },
+    {
+      "path": "data/nations/research/us_federal_directory.json",
+      "bytes": 420185,
+      "sha256": "317b02bb55ce1118b11d738da7e2e49b768b7a1d9a07f2f01a41b9ceb659a70a"
+    },
+    {
+      "path": "data/nations/research/coverage_queue.json",
+      "bytes": 1761054,
+      "sha256": "f435554a6818e33bf7158c5269a547737d2a62c097619f304088750b6a3e4404"
+    },
+    {
+      "path": "data/nations/research/directory_sources.json",
+      "bytes": 74363,
+      "sha256": "d0f8fb0a7a401b24555225ffc8e05edd54c7b07acc9bc8a5edfc36788f32d3df"
+    },
+    {
+      "path": "data/theater/films.json",
+      "bytes": 690794,
+      "sha256": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652"
+    },
+    {
+      "path": "data/theater/research_queue.json",
+      "bytes": 34177,
+      "sha256": "7b1f10fa9718f2b18ba7f9d90990925c1556633c27dfe926ef9ed2b53b2f7650"
+    },
+    {
+      "path": "game/nations.json",
+      "bytes": 180,
+      "sha256": "b983e9dbc97f16fbf31d0b1a6582f1ec77055b4725f41a7ae0f215d820dcaf9a"
+    },
+    {
+      "path": "game/history.json",
+      "bytes": 224195,
+      "sha256": "6301d379cfc3a880b14a66d5da88f2d23ea67df2e16b23a547f128755f429133"
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 13608,
+      "sha256": "3e4c03fa35a5f99c709fc2f3568acbfe0a700c50eb31a783365a37b9122f2160"
+    },
+    {
+      "path": "tools/nations/partials/nations.css",
+      "bytes": 65825,
+      "sha256": "78d6de838aab6f136cd26198213004a34db4db84ef5ae1ba685d77c498e1e8cb"
+    },
+    {
+      "path": "static/nations/nations.e5b4c6f9.css",
+      "bytes": 57619,
+      "sha256": "e5b4c6f9060eb5b78952e73d59515d5972b6229f55c312457d2a94a6b57b8eb6"
+    },
+    {
+      "path": "static/nations/alaska-hawaii-pacific-us.d013670b.json",
+      "bytes": 26683,
+      "sha256": "d013670b718be5ff8f08ebc0aedb1068dcbcb9d245f7a0f649bf042c6c7af802"
+    },
+    {
+      "path": "static/nations/mx-north-us-southwest.08674e4c.json",
+      "bytes": 41798,
+      "sha256": "08674e4c9aa88c00b8228738b60982a5f0ade7f8d6837f0930e9b6ec8e4714d2"
+    },
+    {
+      "path": "game/data/n-fe28ee1cffe7ca083cc9de5a7697f331.json",
+      "bytes": 280452,
+      "sha256": "fe28ee1cffe7ca083cc9de5a7697f3317c1317784c91eb6d55ed89b490530605"
+    },
+    {
+      "path": "game/data/n-7c5d181420f12e6f5148fcf915181984.json",
+      "bytes": 280983,
+      "sha256": "7c5d181420f12e6f5148fcf91518198487256cf37693beeef9f4d606d0bb051b"
+    }
+  ],
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "limits": [
+    "Exact preservation/integration audit is not human/Nation endorsement or a current legal-authority finding.",
+    "Theater policy-research notes approve no new film/current offer/playback/region-account access/caption quality; catalogue and old source clocks are unchanged.",
+    "Actual viewport/date-line/browser checks and full-suite/publication gates remain root-owned.",
+    "This audit made no shared data/code edit; only this unique ledger was written."
+  ]
+}

@@ -280,6 +280,8 @@ html[data-motion="still"] *, html[data-motion="still"] *::before, html[data-moti
 .n-sec[aria-labelledby="nContext"] > h3[id]:focus { outline: 2px solid var(--ink); outline-offset: 6px; }
 .fact > .rc a { display: inline-block; min-height: 44px; max-width: 100%; padding-block: 10px;
   vertical-align: middle; white-space: normal; overflow-wrap: anywhere; }
+/* Keep each source-check date readable as one unit on narrow screens. */
+.fact > .rc time { display: inline-block; white-space: nowrap; }
 /* Keep historical context in readable layers, separate from fact-check receipts. */
 .n-sec[aria-labelledby="nContext"] { max-width: 68ch; }
 .n-sec[aria-labelledby="nContext"] > h2 { margin-bottom: var(--sp-5); }

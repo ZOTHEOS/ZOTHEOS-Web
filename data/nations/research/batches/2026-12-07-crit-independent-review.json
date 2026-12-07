@@ -1,0 +1,107 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-07T20:02:14.697499+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/qawalangin_1207",
+  "review_kind": "Independent own-source government identity, fact context, chronology, evidence-length, robots, response integrity, respect and scoped citation-CSS review",
+  "status": "approved-with-stated-source-limits",
+  "registry_id": "colorado-river-indian-tribes-us-az-ca",
+  "base_commit": "fd4fa9ce477d7f2044db399a5606916d5e0cfbe9",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "source_pins": {
+    "data/nations/sources/us-crit-own-history-2026-12-07.raw.json": "c2f0d7e885f8a6fe059515b1c6dd61d752d0bd4cc5c5a1cbb9bc094ebb355a5a",
+    "data/nations/sources/us-crit-own-history-2026-12-07.verify.json": "dde153a3a6b4afde9ac7133c62bf12974a56ffdde8355fce93c33e23d2a8e197",
+    "data/nations/sources/us-crit-own-history-2026-12-07.respect.json": "521d474543e3faad345749bafd4940ba0eb9c55cebf494b3ac8d851b8b13483a",
+    "data/nations/research/batches/2026-12-07-crit-own-history.json": "c001be564a007ea8253eeb975e544e3c6f941875cc8504726346555086de1973",
+    "data/nations/research/receipts/2026-12-07-crit-identity.json": "f294315aaa33fbd60ae1e845393e39e64a8d03b5b1e0d2e2495edbf35fa61139",
+    "data/nations/research/receipts/us-bia-directory.json": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "data/nations/research/receipts/us-bia-directory.receipt.json": "161009daaca3d9ecb4ef3afcd5fb902d528027cd94087ecb71a7582af6b96e7f",
+    "tools/nations/partials/nations.css": "78d6de838aab6f136cd26198213004a34db4db84ef5ae1ba685d77c498e1e8cb",
+    "data/nations/research/batches/2026-12-07-citation-date-ui.json": "f2f37d1bbdef67048389effc58c798b4b23fa975c0f56545f1638c99c8f062ec",
+    "data/nations/research/receipts/2026-12-07-crit-about.receipt.json": "5266a151e19b055569e770efc0b3500e237853fce087a36868efedfa7c9dd95f",
+    "data/nations/research/receipts/2026-12-07-crit-apex-robots.receipt.json": "c6a81949a1fb48b9f8713e1c940319362628fc37a2210e147104ab2df3870145",
+    "data/nations/research/receipts/2026-12-07-crit-federal-robots.receipt.json": "c7932e83ecd36447a1fbc9f484534e9b140d4ce049898ecf7eed31106774057c",
+    "data/nations/research/receipts/2026-12-07-crit-federal.receipt.json": "2b28eb5a50ea329f8fed84ef1c15dc66340bcf763e2078040fa2a782c9ab3dc6",
+    "data/nations/research/receipts/2026-12-07-crit-government.receipt.json": "589e3d85da7c6926f14d94322e8c39bf5728ade108a3162643b3e416f3f2eb25",
+    "data/nations/research/receipts/2026-12-07-crit-home.receipt.json": "e12e242b8fa33683025aeb46c7884f323e730cfe786f9392278f105ee983c026",
+    "data/nations/research/receipts/2026-12-07-crit-water-act-govinfo.receipt.json": "29cdef31fd6e554faaa0a5ddd5a033ea9a0f4a54b131c9179eae1a658a50adc1",
+    "data/nations/research/receipts/2026-12-07-crit-water-act.receipt.json": "8a70f5dc0aa5523939df37272b6f5f2efc987a43e11571e0b0fec94efe60e1f9",
+    "data/nations/research/receipts/2026-12-07-crit-www-robots.failure.json": "ee1e036a0198f4a75d6b4872508adc8bd78d8003ee3c2286993200d4323686ae",
+    "data/nations/nations.json": "c5125a84f8cb325703a13ecc625a850882134bff166a60c8df2cf17af6a52421",
+    "data/nations/research/us_federal_directory.json": "317b02bb55ce1118b11d738da7e2e49b768b7a1d9a07f2f01a41b9ceb659a70a",
+    "data/nations/research/coverage_queue.json": "f435554a6818e33bf7158c5269a547737d2a62c097619f304088750b6a3e4404"
+  },
+  "checks": [
+    {
+      "check": "response-integrity-and-single-federal-clock",
+      "result": "pass",
+      "detail": "All eight captured HTTP bodies match every nested/individual receipt URL, status, byte length and SHA256. Own substantive HTML, federal name and both robots responses were independently read from retained captures; no network requests were made by this review. Shared federal bytes keep the one actual retrieval timestamp."
+    },
+    {
+      "check": "robots-transport-and-pacing",
+      "result": "pass",
+      "detail": "Apex robots is a genuine IIS404 response, handled under the existing verifier no-policy rule; no challenge or TLS bypass. The historical www-host TLS failure has no invented HTTP response/status/body hash and labels its later failure-record time honestly. Fresh Govinfo robots200 permits exact content paths for both applicable reviewed user agents. Own factual gaps [3.795775, 3.741866, 53.725686] seconds are all at least three; no outreach, form, private, media or account access."
+    },
+    {
+      "check": "literal-anchors-and-source-clocks",
+      "result": "pass",
+      "detail": "All four exact anchors occur in their actual cited source bodies and have word counts [4, 7, 6, 8]; summary lengths [131, 139, 94, 123] characters. Canonical helper reproduces every batch ID. Event1865 stays separate from December7check; institutional descriptions remain undated."
+    },
+    {
+      "check": "distinct-government-and-name",
+      "result": "pass",
+      "detail": "Own pages publish Colorado River Indian Tribes and locate its reservation along the river in Arizona and California. The exact longer federal name is a preserved alias and appears in fresh federal bytes and archived BIA550. Own valid-TLS apex content is separately sourced, not an inferred redirect from failed www. Four named Tribes describe the CRIT community without conflating all Mohave, Chemehuevi, Hopi or Navajo people, their other governments or full territories. Historical BIA clock stays October12."
+    },
+    {
+      "check": "attributed-reservation-chronology",
+      "result": "pass",
+      "detail": "The cited About paragraph explicitly dates the reservation to1865 and says Mohave and Chemehuevi people had inhabited the area for centuries. Public wording attributes this institutional history and does not turn it into a people-origin, recognition event, original-instrument finding or current title/boundary claim. Population/acreage figures in the same undated page are excluded."
+    },
+    {
+      "check": "undated-Council-structure",
+      "result": "pass",
+      "detail": "The actual Government paragraph describes nine Council members and gives each elected member a four-year term. The separate bi-annual wording is not interpreted. No listed officeholder, vacancy, enrollment/election eligibility, current result or constitutional-effective date is copied or inferred."
+    },
+    {
+      "check": "museum-purpose-and-respect",
+      "result": "pass",
+      "detail": "The cited homepage Museum paragraph supports safeguarding collections and education about Tribal history for members/community/visitors. Public wording states institutional purpose, not present opening hours, universal cultural permission, current operating outcomes or rights to reuse images/objects. No cultural objects, personal details, artwork or voices enter the packet."
+    },
+    {
+      "check": "visible-water-document-date-conflict",
+      "result": "pass-with-deferral",
+      "detail": "Independently rendered and visually read first/final pages of both eight-page retained PDFs using Poppler, four actual PNGs total. Both show JAN.5,2023 in headers and Approved January5,2022 on their final page. Different measured bytes do not resolve that visible inconsistency. This review does not certify interior legal effect, operative agreements or an enactment date; no water-law fact is approved. The four temporary PNGs were individually removed afterward; source PDFs remain temporary for root cleanup."
+    },
+    {
+      "check": "homepage-date-and-past-notices",
+      "result": "pass",
+      "detail": "The generated December7,2026 News heading appears alongside older2022,2024and2025 notices, applications and named officeholders. It is correctly excluded as a statement-wide publication date, current service/eligibility/deadline/health/tax advice, emergency or financial outcome."
+    },
+    {
+      "check": "verification-respect-binding",
+      "result": "pass",
+      "detail": "Verification and respect indexes0through3 bind exactly the same four-fact raw candidate, final acronym expansion, source limits, names and IDs. Actual review times and raw SHA are recorded. Source and identity reviews are AI-assisted, with no human review, Nation endorsement or cultural permission claimed."
+    },
+    {
+      "check": "separately-requested-citation-date-CSS",
+      "result": "code-review-pass-browser-pending",
+      "detail": "Read the actual diff and UI ledger: only `.fact > .rc time` gains inline-block and nowrap, plus a comment. Short friendly check dates stay one text unit while `.fact > .rc a` retains wrapping, max-width and44px targets. No selector affects whole source links, Indigenous names, content, clocks, scripts, controls, theme tokens or motion. No code-review blocker; actual generated320/390/1440 layouts, all-date line boxes, browser behavior and production remain root-owned gates."
+    },
+    {
+      "check": "final-canonical-directory-and-queue-integration",
+      "result": "pass",
+      "detail": "Final CRIT profile exactly matches all reviewed source metadata, full federal alias, four source facts/evidence and computed IDs. Region is mx-north-us-southwest, official/name URLs use the separately reviewed apex, and all new check/source/last-verified clocks are December7. Exactly two source-name crosswalks link the two distinct governments; original577records,575stated discrepancy and recognition dates are preserved. Exactly two existing tasks go to needs_review with nested reviews pending/risk unassessed, and two new pending followups retain legal/project limits. Every one of509prior profiles, facts, metadata and source clocks is deeply equal to base, with prior relative order preserved. minJSON equals canonical. No other shared edits were made by this reviewer."
+    }
+  ],
+  "blocking_issues": [],
+  "integration_scope": "Final source/canonical metadata, four-fact/ID/date equality, two explicit identity crosswalks, two handoffs/two pending followups and all509prior-profile preservation checks passed. Final canonical/directory/queue public pins added after root integration. Generated game/build/browser/production gates remain root-owned.",
+  "remaining_limits": [
+    "Original1865instrument, operative governing documents and current water-law chronology/implementation need further primary-source review.",
+    "Undated institutional descriptions do not establish current officeholders, openings, eligibility, program access or measured outcomes.",
+    "Whole-PDF legal analysis and current legal rights are not certified; only first/final date inconsistency was independently visually checked.",
+    "Citation CSS still requires actual generated-page browser/visual checks.",
+    "No independent human, Nation or accessibility-technology certification is claimed."
+  ],
+  "capture_policy": "Public pins include sanitized source packets, exact receipts, historical BIA public archive and scoped CSS/UI ledger only. Full local bodies and rendered PNGs are excluded from pins/publication.",
+  "integration_reviewed_at": "2026-12-07T20:05:49.515092+00:00"
+}

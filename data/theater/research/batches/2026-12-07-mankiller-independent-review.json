@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-07T20:05:14.481608+00:00",
+  "review_kind": "Independent AI-assisted exact receipt, source-policy scope, discovery limits and no-publication review by root integrator",
+  "status": "approved-as-research-hold-only",
+  "catalogue_action": "none",
+  "checks": [
+    "All16 actual body lengths/hashes and individual/nested receipts match; all17 public packet/receipt pins recorded. Full local captures are not publication artifacts.",
+    "Actual retained VMM five-page terms section4(f) and Gumroad terms section14(e) independently read; both raise automated collection/use restrictions. Robots checks are distinct from those terms; no permission from a robots response is inferred.",
+    "All requested paths permitted by measured robots for ZOTHEOSResearch and ChatGPT-User; measured same-origin intervals meet project minimum. No VMM or Gumroad source read follows its restrictive terms capture.",
+    "Permitted producer historical context remains separate from exact selected-cut, current-offer, price, region, captions and successful playback. No body/product-state/media metadata is imported into the catalogue.",
+    "Mankiller stays a research hold; no film added, no new image origin, player, frame or paid request. Existing records are not automatically removed and no legal conclusion about their use is made."
+  ],
+  "same_origin_minimum_seconds": {
+    "valhallaent.gumroad.com": 21.297685,
+    "gumroad.com": 4.062594,
+    "www.mankillerdoc.com": 4.016978,
+    "tubitv.com": 46.012706,
+    "visionmakermedia.org": 45.836187
+  },
+  "source_pins": {
+    "data/theater/research/batches/2026-12-07-mankiller-source-policy-hold.json": "08ecdc3c8c7e3f3b5d2041aade728f0edeea97507b1439991048e2710751efa5",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-current.receipt.json": "c370b3a9ed4aa7baad44487ecfd74ef454b9c54398ae54e4dd4024fb41a5d885",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-linked.receipt.json": "a49c29832eef1404c4e041304ba49329f8267940fbf79800fe6e6df1a1344642",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-terms.receipt.json": "41cd87ce5c236d97f9d5854db0f66500566989d3d89526d4844f7b7332028c8a",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-about.receipt.json": "238061c46b2bb94deffd87b128bfacd36623ea40ec96539e0ca1a988a3670b61",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-director.receipt.json": "98f48aefaa87b391960aca08990dda29416f868e079f905b410ef4107a720fe9",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-home.receipt.json": "bbdf8bea3904b22501a7949c87d5d3dfc5f737ebdd1d9ee512721abe74e48ca1",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-stream.receipt.json": "7958a8a6aeb5fc652fc730ea9655d57eac5c0dc1518bc0f4c416dc129087ff05",
+    "data/theater/research/batches/2026-12-07-mankiller-tubi-film.receipt.json": "e56f66cfcb79a2292624ff9d766393bbc996700463fa4e6997729961569705a1",
+    "data/theater/research/batches/2026-12-07-mankiller-tubi-terms.receipt.json": "ceab9cf313948a272a4724fca81984618cc2f2789c6bfd9b997a5b144b53f926",
+    "data/theater/research/batches/2026-12-07-mankiller-vmm-film.receipt.json": "d3c2a7e15482133c5c9657a5d3fef7e23793008efdde635ffb6373454c64cab7",
+    "data/theater/research/batches/2026-12-07-mankiller-vmm-terms.receipt.json": "913b48e3f926570eddd0c277a4bd52a7738d893fa795b94d77fee530009bd810",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-platform-robots.receipt.json": "29fcf918cdafaeac3208357f49cd3312f6e6290c874801427cefd450903a9832",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-robots.receipt.json": "308e2935d2a3f99c2d50d7e487e471db62af3b58b94dea50ed2f9cdf8764d7af",
+    "data/theater/research/batches/2026-12-07-mankiller-mankiller-robots.receipt.json": "41de1dbb732d2fe0dcec6c092e01b90fa91dc14d9867b65f206e6ee185d467b1",
+    "data/theater/research/batches/2026-12-07-mankiller-tubi-robots.receipt.json": "e103d9b558bc7d8076a3f6a7a8a42d97e6d5421b87c45b06c9ccf797be935a1a",
+    "data/theater/research/batches/2026-12-07-mankiller-vmm-robots.receipt.json": "12162899af7c335d43a8e3c5fc97eaad320abc0e7b229b301d90d9839fd2dcdb"
+  },
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "pending": [
+    "Resolve applicable publisher collection/use scope before future automated VMM or Gumroad reads or new additions relying on their material.",
+    "Find a resolving authorized complete edition with permitted source review; actual selected-cut/runtime/captions/availability/playback remain unverified."
+  ]
+}

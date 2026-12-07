@@ -1,0 +1,307 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-07",
+  "prepared_at": "2026-12-07T20:00:41.206848+00:00",
+  "status": "needs-source-policy-review",
+  "review_kind": "AI-assisted bounded full-documentary discovery and permission-scope review; not a publication approval",
+  "catalogue_action": "none",
+  "film_title": "Mankiller",
+  "record": null,
+  "duplicate_check": {
+    "existing_catalogue_records": 247,
+    "existing_full_film_records": 34,
+    "matching_existing_title_or_id": false,
+    "related_discovery_limits": [
+      "We Still Live Here already has a trailer; not duplicated.",
+      "We Breathe Again has an unresolved November20 availability lead; no repeated source reads in this run."
+    ],
+    "scope": "One Mankiller work investigated; no alternative edit or trailer is counted as another film."
+  },
+  "permitted_producer_context": {
+    "sources": [
+      "data/theater/research/batches/2026-12-07-mankiller-producer-home.receipt.json",
+      "data/theater/research/batches/2026-12-07-mankiller-producer-about.receipt.json",
+      "data/theater/research/batches/2026-12-07-mankiller-producer-director.receipt.json",
+      "data/theater/research/batches/2026-12-07-mankiller-producer-stream.receipt.json"
+    ],
+    "summary": "The filmmakers’ own site identifies Red-Horse Native Productions and Valhalla Entertainment as producers, Valerie Red-Horse Mohl as director/producer, and a March2018 PBS premiere. Its stream page describes a complete74-minute film and links a legacy Valhalla Gumroad item. These historical and identity observations do not establish a currently accessible selected cut.",
+    "date_scope": "March2018 is explicitly the PBS premiere. No original theatrical release or storefront upload year is inferred from it, and the alternate Tubi2017 label is not adopted.",
+    "perspective_scope": "The director’s own statement identifies her as a Native American woman and the biography says Cherokee ancestry. No enrollment/citizenship, universal representation, permission from the Cherokee Nation or endorsement is inferred.",
+    "exclusions": "No leadership metrics, historical school/health claims, contemporary institutional outcomes or quotations from the film are imported."
+  },
+  "viewing_path_limits": {
+    "producer_linked_legacy": "https://valhallaent.gumroad.com/l/XnbOk",
+    "separate_same_storefront_discovery": "https://valhallaent.gumroad.com/l/ylgke",
+    "legacy_scope": "The own producer page links the legacy item. Its retained response/product state did not justify treating that legacy offer as currently available. HTTP200 alone is not viewing availability.",
+    "new_product_scope": "A separately discovered item on the same named producer storefront was inspected, but its metadata is not approved as publication evidence after the platform terms restriction was read. No price/current-offer or successful purchase/playback claim is made.",
+    "alternate_tubi": "https://tubitv.com/movies/704484/mankiller",
+    "tubi_scope": "The Tubi page and its terms destination were read. The terms response contained only a shell, not substantive terms. Specific Tubi licensing chain, cut equivalence, actual regional/account access and playback remain unresolved; no Tubi edition is selected.",
+    "runtime_scope": "The producer lists the film at74minutes; selected-cut duration was not measured. No equivalence with the separate Tubi75-minute listing is claimed.",
+    "access_scope": "No forms, accounts, purchases, donations, film playback, caption bodies or media files were accessed. Institutional/public-screening permission is not inferred from any personal viewing offer."
+  },
+  "policy_holds": [
+    {
+      "publisher": "Vision Maker Media",
+      "status": "needs-source-policy-review",
+      "terms_url": "https://visionmakermedia.org/wp-content/uploads/2026/01/Final-Terms-of-Service-Vision-Maker-Media-Website.pdf",
+      "receipt": "data/theater/research/batches/2026-12-07-mankiller-vmm-terms.receipt.json",
+      "section": "Section4(f): Prohibited Uses Of The Site",
+      "short_exact_anchor": "without the Organization’s express written consent",
+      "policy_summary": "The terms restrict unauthorized automated collection and content reuse. The public-search-engine exception is not assumed to cover this website research or publication. Robots permission alone does not settle this restriction.",
+      "action": "No further automated VMM reads after the terms were inspected. No new VMM-derived catalogue record proposed; future scope must be resolved before reuse. Existing records are not automatically removed.",
+      "document_date_scope": "PDF footer states Board Approved December2,2025. The January2026 upload path is not treated as an effective or publication date."
+    },
+    {
+      "publisher": "Gumroad",
+      "status": "needs-source-policy-review",
+      "terms_url": "https://gumroad.com/terms",
+      "receipt": "data/theater/research/batches/2026-12-07-mankiller-gumroad-terms.receipt.json",
+      "section": "Section14(e): User Conduct And Certain Restrictions;14(b) addresses framing",
+      "short_exact_anchor": "use any manual or automated software, devices or other processes",
+      "policy_summary": "The terms restrict webpage-data scraping/download by manual or automated processes and restrict framing. The narrow search-engine exception is not assumed to apply here. Robots permission does not override these terms.",
+      "action": "No further Gumroad reads after the terms were inspected. No current offer, price, captions, runtime or viewing availability is published from the captured product metadata; no embed or media access is proposed."
+    }
+  ],
+  "receipts": [
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-gumroad-current.receipt.json",
+      "url": "https://valhallaent.gumroad.com/l/ylgke",
+      "final_url": "https://valhallaent.gumroad.com/l/ylgke",
+      "retrieved_at": "2026-12-07T19:56:31.438778+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 33163,
+      "sha256": "a33b2782c33579c1d40b9d60b20ef5a177fe95cc96d7a1ba9e61af2b16190c88",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/gumroad-current.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-gumroad-linked.receipt.json",
+      "url": "https://valhallaent.gumroad.com/l/XnbOk",
+      "final_url": "https://valhallaent.gumroad.com/l/XnbOk",
+      "retrieved_at": "2026-12-07T19:54:57.592405+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 30151,
+      "sha256": "15168b4f7b513f2892f568f734496fbe960af1a8b67ef2446baadd42be3c8464",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/gumroad-linked.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-gumroad-terms.receipt.json",
+      "url": "https://gumroad.com/terms",
+      "final_url": "https://gumroad.com/terms",
+      "retrieved_at": "2026-12-07T19:57:34.633554+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 152727,
+      "sha256": "e4373f3fb8434813db861507467b9154b0602954feb191ce8a2496d9759466be",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/gumroad-terms.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-producer-about.receipt.json",
+      "url": "https://www.mankillerdoc.com/about-the-project",
+      "final_url": "https://www.mankillerdoc.com/about-the-project",
+      "retrieved_at": "2026-12-07T19:53:31.108306+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 84010,
+      "sha256": "ad5d109884799b12d59bce3fd7ba4e1f04f3ec171eb97aafe660e217e13260ac",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/producer-about.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-producer-director.receipt.json",
+      "url": "https://www.mankillerdoc.com/director-producer",
+      "final_url": "https://www.mankillerdoc.com/director-producer",
+      "retrieved_at": "2026-12-07T19:53:35.125284+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 98356,
+      "sha256": "6a2ac9df446a1d923d9e40660ddd53c2b692e6cc8f0b22cf5f6ea2da2207fa7a",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/producer-director.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-producer-home.receipt.json",
+      "url": "https://www.mankillerdoc.com/",
+      "final_url": "https://www.mankillerdoc.com/",
+      "retrieved_at": "2026-12-07T19:55:01.934430+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 97030,
+      "sha256": "92c8fc83dc51a336e8254470332d558d1661dd6fdbc5f6a2936bdcd45b10078d",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/producer-home.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-producer-stream.receipt.json",
+      "url": "https://www.mankillerdoc.com/stream-mankiller",
+      "final_url": "https://www.mankillerdoc.com/stream-mankiller",
+      "retrieved_at": "2026-12-07T19:52:31.559806+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 76497,
+      "sha256": "c629721be84b6eefeb55ce6f4f23e46036ae132c908ddb3afe17c78d5d9a38bf",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/producer-stream.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-tubi-film.receipt.json",
+      "url": "https://tubitv.com/movies/704484/mankiller",
+      "final_url": "https://tubitv.com/movies/704484/mankiller",
+      "retrieved_at": "2026-12-07T19:52:35.800675+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 311288,
+      "sha256": "8a231a425a3ee2913214a7b514917a49129e94c8bdcee308f606c7080368e5ac",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/tubi-film.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-tubi-terms.receipt.json",
+      "url": "https://tubitv.com/static/terms",
+      "final_url": "https://tubitv.com/static/terms",
+      "retrieved_at": "2026-12-07T19:53:21.813381+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 272817,
+      "sha256": "b5b20e3b9196a2c3c1be95b10e237e3efa8bff1d2ffdcca822d207de08e73469",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/tubi-terms.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-vmm-film.receipt.json",
+      "url": "https://visionmakermedia.org/film-library/mankiller/",
+      "final_url": "https://visionmakermedia.org/film-library/mankiller/",
+      "retrieved_at": "2026-12-07T19:52:27.383905+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 47392,
+      "sha256": "669686d83226025dc02fb1d9a63f49cf07f3ee2c6d181d493dc9b7e07e714441",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/vmm-film.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-vmm-terms.receipt.json",
+      "url": "https://visionmakermedia.org/wp-content/uploads/2026/01/Final-Terms-of-Service-Vision-Maker-Media-Website.pdf",
+      "final_url": "https://visionmakermedia.org/wp-content/uploads/2026/01/Final-Terms-of-Service-Vision-Maker-Media-Website.pdf",
+      "retrieved_at": "2026-12-07T19:53:26.841753+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 128838,
+      "sha256": "2072d1f637cb549d89e2d4297d324f227cba3b729ed630042316295d3f8a94a9",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/vmm-terms.body.pdf"
+    }
+  ],
+  "robots": [
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-gumroad-platform-robots.receipt.json",
+      "url": "https://gumroad.com/robots.txt",
+      "final_url": "https://gumroad.com/robots.txt",
+      "retrieved_at": "2026-12-07T19:57:30.570960+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 39703,
+      "sha256": "01b26414d2cc8b756a1e11080fdef91253af670c4c1cdd3cfeaf1f5ebb18f964",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/gumroad-platform-robots.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-gumroad-robots.receipt.json",
+      "url": "https://valhallaent.gumroad.com/robots.txt",
+      "final_url": "https://valhallaent.gumroad.com/robots.txt",
+      "retrieved_at": "2026-12-07T19:54:36.294720+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 96,
+      "sha256": "d77000d77554605d936d1cf910f14ea2f18024b80006d66ed3f6907d95dcd83f",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/gumroad-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-mankiller-robots.receipt.json",
+      "url": "https://www.mankillerdoc.com/robots.txt",
+      "final_url": "https://www.mankillerdoc.com/robots.txt",
+      "retrieved_at": "2026-12-07T19:51:45.378437+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 1510,
+      "sha256": "963c93c872fa5b1d3b6c0f943c06488ad1c81315e7e8909bbc709f368409f501",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/mankiller-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-tubi-robots.receipt.json",
+      "url": "https://tubitv.com/robots.txt",
+      "final_url": "https://tubitv.com/robots.txt",
+      "retrieved_at": "2026-12-07T19:51:49.369365+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 370,
+      "sha256": "1a4187bc3b8df4b7340ad4a766a18378d6212a8fb55d0de15bd6a33ee0c9e414",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/tubi-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-07-mankiller-vmm-robots.receipt.json",
+      "url": "https://visionmakermedia.org/robots.txt",
+      "final_url": "https://visionmakermedia.org/robots.txt",
+      "retrieved_at": "2026-12-07T19:51:41.547718+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 156,
+      "sha256": "b2385f54624d3efead9d859c0223b74e0b0fc18af0df87de4620724620adecac",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1207/vmm-robots.body.txt"
+    }
+  ],
+  "robots_and_pacing": {
+    "user_agent": "ZOTHEOSResearch/1.0 (+https://zotheos.org)",
+    "method": "Actual robots bodies read first. Applicable public paths checked; VMM declares3second crawl delay. Requests used at least3.1seconds between same-origin reads after response completion, with later followups farther apart.",
+    "policy_discovery_order": "VMM film/robots read before the linked restrictive terms; no later VMM reads. Gumroad product/robots reads preceded the platform restrictive terms; no later Gumroad reads. No denial or restriction was bypassed.",
+    "terms_limits": "Tubi200terms shell is not recorded as successful substantive terms review. Producer Squarespace robots restrict APIs/config/static/query paths; no such endpoints were requested."
+  },
+  "art_discovery_only": [
+    {
+      "source": "https://www.mankillerdoc.com/stream-mankiller",
+      "url": "http://static1.squarespace.com/static/559c5b04e4b0ac7495e9d58a/t/58be0c5c893fc0f7273fda3f/1488850089997/dd.jpg?format=1500w",
+      "scope": "Exact producer og:image URL, not requested, downloaded, rehosted or approved for automatic display. Original HTTP preserved as discovery only."
+    },
+    {
+      "source": "https://valhallaent.gumroad.com/l/ylgke",
+      "url": "https://public-files.gumroad.com/tuthy3w1wq6cfh2k670jeuq1g8yt",
+      "scope": "Provider thumbnail metadata only, not requested/downloaded or approved for display; origin outside current Theater image allowlist. No fabricated image hash or image-quality review."
+    }
+  ],
+  "capture_policy": "Full HTML/PDF and anonymous page/form state remain in local temporary captures only. Public receipts retain URLs, measured response metadata and short policy anchors. No session headers, cookies, tokens, product props, full prose, screenshots or media are published. Parent may remove local captures after independent review.",
+  "source_pins": {
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-current.receipt.json": "c370b3a9ed4aa7baad44487ecfd74ef454b9c54398ae54e4dd4024fb41a5d885",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-linked.receipt.json": "a49c29832eef1404c4e041304ba49329f8267940fbf79800fe6e6df1a1344642",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-platform-robots.receipt.json": "29fcf918cdafaeac3208357f49cd3312f6e6290c874801427cefd450903a9832",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-robots.receipt.json": "308e2935d2a3f99c2d50d7e487e471db62af3b58b94dea50ed2f9cdf8764d7af",
+    "data/theater/research/batches/2026-12-07-mankiller-gumroad-terms.receipt.json": "41cd87ce5c236d97f9d5854db0f66500566989d3d89526d4844f7b7332028c8a",
+    "data/theater/research/batches/2026-12-07-mankiller-mankiller-robots.receipt.json": "41de1dbb732d2fe0dcec6c092e01b90fa91dc14d9867b65f206e6ee185d467b1",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-about.receipt.json": "238061c46b2bb94deffd87b128bfacd36623ea40ec96539e0ca1a988a3670b61",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-director.receipt.json": "98f48aefaa87b391960aca08990dda29416f868e079f905b410ef4107a720fe9",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-home.receipt.json": "bbdf8bea3904b22501a7949c87d5d3dfc5f737ebdd1d9ee512721abe74e48ca1",
+    "data/theater/research/batches/2026-12-07-mankiller-producer-stream.receipt.json": "7958a8a6aeb5fc652fc730ea9655d57eac5c0dc1518bc0f4c416dc129087ff05",
+    "data/theater/research/batches/2026-12-07-mankiller-tubi-film.receipt.json": "e56f66cfcb79a2292624ff9d766393bbc996700463fa4e6997729961569705a1",
+    "data/theater/research/batches/2026-12-07-mankiller-tubi-robots.receipt.json": "e103d9b558bc7d8076a3f6a7a8a42d97e6d5421b87c45b06c9ccf797be935a1a",
+    "data/theater/research/batches/2026-12-07-mankiller-tubi-terms.receipt.json": "ceab9cf313948a272a4724fca81984618cc2f2789c6bfd9b997a5b144b53f926",
+    "data/theater/research/batches/2026-12-07-mankiller-vmm-film.receipt.json": "d3c2a7e15482133c5c9657a5d3fef7e23793008efdde635ffb6373454c64cab7",
+    "data/theater/research/batches/2026-12-07-mankiller-vmm-robots.receipt.json": "12162899af7c335d43a8e3c5fc97eaad320abc0e7b229b301d90d9839fd2dcdb",
+    "data/theater/research/batches/2026-12-07-mankiller-vmm-terms.receipt.json": "913b48e3f926570eddd0c277a4bd52a7738d893fa795b94d77fee530009bd810"
+  },
+  "pending": [
+    "Independent integrator review of the exact retained robots/terms bodies and policy scope before any future VMM or Gumroad reads/additions.",
+    "Resolve an authorized complete viewing edition through sources whose collection/use scope is permitted; do not infer that the legacy producer link remains available.",
+    "Actual audiovisual playback, selected-edit duration, captions, regional/account access and screening licenses remain unverified.",
+    "No outreach or permission requests are sent by this batch."
+  ],
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "builder_validation": "Not run; no candidate catalogue record or global catalogue change is proposed."
+}

@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "prepared_at": "2026-12-07T19:52:45.645086+00:00",
+  "scope": "Keep each fact citation date as one unbroken readable unit at phone widths; preserve the existing source-link wrapping and touch targets.",
+  "trigger": "Independent December6 browser review observed one Coeur check date wrapping its year onto a following line.",
+  "status": "implemented-awaiting-independent-browser-review",
+  "changed_file": "tools/nations/partials/nations.css",
+  "sha256": "78d6de838aab6f136cd26198213004a34db4db84ef5ae1ba685d77c498e1e8cb",
+  "preserved": "No fact text, date clock, source destination, controls, scripts, motion, theme tokens or game mechanics change.",
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "validation_plan": "Canonical build and existing full-suite gates, independent real-page 1440/390/320viewport and all-date line-box checks. No redundant implementation-mirroring test added for this two-property reversible stylesheet change."
+}

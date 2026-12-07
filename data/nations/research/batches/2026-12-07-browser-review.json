@@ -1,0 +1,2091 @@
+{
+  "schema_version": 1,
+  "review_started_at": "2026-12-07T20:11:27.709076+00:00",
+  "behavior_checks_finished_at": "2026-12-07T20:11:48.285973+00:00",
+  "reviewed_at": "2026-12-07T20:14:50.949070+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted browser reviewer /root/crit_1207",
+  "review_kind": "Actual generated desktop/mobile profiles, atomic citation-date layout, native history navigation and Theater regression review with settled visual critique",
+  "status": "approved-with-stated-test-limits",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "browser": "158.0.8127.108",
+  "execution_environment": {
+    "files": "Current generated local repository files served at https://zotheos.org URLs through an isolated Playwright Chrome route fixture. No local server or workstation service started.",
+    "headers": "Actual vercel.json route headers applied, including page CSP.",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        844
+      ]
+    ],
+    "device_scale_factor": 1,
+    "reduced_motion": "reduce",
+    "offsite_page_requests": "All intercepted and aborted. Provider media/thumbnail responses were not fetched or displayed.",
+    "offsite_requests_aborted": 67,
+    "offsite_origins_aborted": [
+      "https://assets.nfbcdn.ca",
+      "https://i.vimeocdn.com",
+      "https://i.ytimg.com",
+      "https://www.youtube-nocookie.com"
+    ],
+    "javascript_page_exceptions": [],
+    "csp_violations": [],
+    "local_404s": []
+  },
+  "page_viewport_checks": 18,
+  "checked_pages": [
+    "nations/directory.html",
+    "nations/colorado-river-indian-tribes-us-az-ca.html",
+    "nations/qawalangin-tribe-unalaska-us-ak.html",
+    "nations/coeur-dalene-tribe-us-id.html",
+    "nations/resources.html",
+    "theater.html"
+  ],
+  "checks": [
+    {
+      "page": "directory",
+      "viewport": [
+        1440,
+        900
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "detail": {
+        "reviewed_links": [
+          {
+            "query": "Colorado River Indian Tribes",
+            "label": "Read the researched profile",
+            "keyboard_destination": "https://zotheos.org/nations/colorado-river-indian-tribes-us-az-ca"
+          },
+          {
+            "query": "Qawalangin Tribe of Unalaska",
+            "label": "Read the researched profile",
+            "keyboard_destination": "https://zotheos.org/nations/qawalangin-tribe-unalaska-us-ak"
+          }
+        ]
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "colorado-river-indian-tribes-us-az-ca",
+      "viewport": [
+        1440,
+        900
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07"
+        ],
+        "official_url": "https://crit-nsn.gov/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 1043.5,
+                  "y": 924.59375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 1043.5,
+                "y": 922.59375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 922.59375,
+                "right": 1113.90625,
+                "bottom": 941.28125,
+                "left": 1043.5
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 939.953125,
+                  "y": 1140.46875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 939.953125,
+                "y": 1138.46875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1138.46875,
+                "right": 1010.359375,
+                "bottom": 1157.15625,
+                "left": 939.953125
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 772.640625,
+                  "y": 1356.34375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 772.640625,
+                "y": 1354.34375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1354.34375,
+                "right": 843.046875,
+                "bottom": 1373.03125,
+                "left": 772.640625
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 817.625,
+                  "y": 1528.21875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 817.625,
+                "y": 1526.21875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1526.21875,
+                "right": 888.03125,
+                "bottom": 1544.90625,
+                "left": 817.625
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "qawalangin-tribe-unalaska-us-ak",
+      "viewport": [
+        1440,
+        900
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07"
+        ],
+        "official_url": "https://www.qawalangin.com/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 951.625,
+                  "y": 844.71875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 951.625,
+                "y": 842.71875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 842.71875,
+                "right": 1022.03125,
+                "bottom": 861.40625,
+                "left": 951.625
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 821.15625,
+                  "y": 1060.59375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 821.15625,
+                "y": 1058.59375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1058.59375,
+                "right": 891.5625,
+                "bottom": 1077.28125,
+                "left": 821.15625
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 835.078125,
+                  "y": 1232.46875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 835.078125,
+                "y": 1230.46875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1230.46875,
+                "right": 905.484375,
+                "bottom": 1249.15625,
+                "left": 835.078125
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 903.125,
+                  "y": 1404.34375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 903.125,
+                "y": 1402.34375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1402.34375,
+                "right": 973.53125,
+                "bottom": 1421.03125,
+                "left": 903.125
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "coeur-dalene-tribe-us-id",
+      "viewport": [
+        1440,
+        900
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-06",
+          "2026-12-06",
+          "2026-12-06",
+          "2026-12-06"
+        ],
+        "official_url": "https://www.cdatribe-nsn.gov/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 766.875,
+                  "y": 844.71875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 766.875,
+                "y": 842.71875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 842.71875,
+                "right": 837.28125,
+                "bottom": 861.40625,
+                "left": 766.875
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 892.140625,
+                  "y": 1016.59375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 892.140625,
+                "y": 1014.59375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1014.59375,
+                "right": 962.546875,
+                "bottom": 1033.28125,
+                "left": 892.140625
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 597.03125,
+                  "y": 1232.46875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 597.03125,
+                "y": 1230.46875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1230.46875,
+                "right": 667.4375,
+                "bottom": 1249.15625,
+                "left": 597.03125
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 853.890625,
+                  "y": 1404.34375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 853.890625,
+                "y": 1402.34375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1402.34375,
+                "right": 924.296875,
+                "bottom": 1421.03125,
+                "left": 853.890625
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "resources",
+      "viewport": [
+        1440,
+        900
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "detail": {
+        "native_keyboard_history_groups": [
+          {
+            "id": "history-colorado-river-indian-tribes-us-az-ca",
+            "native_open": true,
+            "canonical_facts_present": 4
+          },
+          {
+            "id": "history-qawalangin-tribe-unalaska-us-ak",
+            "native_open": true,
+            "canonical_facts_present": 4
+          }
+        ],
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 374.421875,
+                  "y": 770.265625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 374.421875,
+                "y": 768.265625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 768.265625,
+                "right": 444.828125,
+                "bottom": 786.953125,
+                "left": 374.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 374.421875,
+                  "y": 1043.703125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 374.421875,
+                "y": 1041.703125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1041.703125,
+                "right": 444.828125,
+                "bottom": 1060.390625,
+                "left": 374.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 348.328125,
+                  "y": 1244.453125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 348.328125,
+                "y": 1242.453125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1242.453125,
+                "right": 418.734375,
+                "bottom": 1261.140625,
+                "left": 348.328125
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 374.421875,
+                  "y": 1499.203125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 374.421875,
+                "y": 1497.203125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1497.203125,
+                "right": 444.828125,
+                "bottom": 1515.890625,
+                "left": 374.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 374.421875,
+                  "y": 9647.0625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 374.421875,
+                "y": 9645.0625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 9645.0625,
+                "right": 444.828125,
+                "bottom": 9663.75,
+                "left": 374.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 374.421875,
+                  "y": 9920.5,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 374.421875,
+                "y": 9918.5,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 9918.5,
+                "right": 444.828125,
+                "bottom": 9937.1875,
+                "left": 374.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 348.328125,
+                  "y": 10155.0625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 348.328125,
+                "y": 10153.0625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 10153.0625,
+                "right": 418.734375,
+                "bottom": 10171.75,
+                "left": 348.328125
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 374.421875,
+                  "y": 10357.3125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 374.421875,
+                "y": 10355.3125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 10355.3125,
+                "right": 444.828125,
+                "bottom": 10374,
+                "left": 374.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "theater",
+      "viewport": [
+        1440,
+        900
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 1440,
+        "scroll": 1440,
+        "body": 1440
+      },
+      "detail": {
+        "records": 247,
+        "full_films": 34,
+        "selected_story": "unspoken-native-american-boarding-schools",
+        "release_edition_notes": "Original KUED broadcast on February 16, 2016, as announced by the station. The selected complete YouTube edition was uploaded March 12, 2023.",
+        "original_year_displayed": "2016",
+        "full_film_search_results": 1,
+        "preview_state": "hold-note",
+        "mounted_frame_srcs": [
+          "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1"
+        ],
+        "play_pressed": false,
+        "media_playback_claimed": false
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "directory",
+      "viewport": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "detail": {
+        "reviewed_links": [
+          {
+            "query": "Colorado River Indian Tribes",
+            "label": "Read the researched profile",
+            "keyboard_destination": "https://zotheos.org/nations/colorado-river-indian-tribes-us-az-ca"
+          },
+          {
+            "query": "Qawalangin Tribe of Unalaska",
+            "label": "Read the researched profile",
+            "keyboard_destination": "https://zotheos.org/nations/qawalangin-tribe-unalaska-us-ak"
+          }
+        ]
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "colorado-river-indian-tribes-us-az-ca",
+      "viewport": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07"
+        ],
+        "official_url": "https://crit-nsn.gov/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1047.0625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1045.0625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1045.0625,
+                "right": 168.828125,
+                "bottom": 1063.75,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1356.1875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1354.1875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1354.1875,
+                "right": 168.828125,
+                "bottom": 1372.875,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1638.125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1636.125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1636.125,
+                "right": 168.828125,
+                "bottom": 1654.8125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1920.0625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1918.0625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1918.0625,
+                "right": 168.828125,
+                "bottom": 1936.75,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "qawalangin-tribe-unalaska-us-ak",
+      "viewport": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07"
+        ],
+        "official_url": "https://www.qawalangin.com/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 913.65625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 911.65625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 911.65625,
+                "right": 168.828125,
+                "bottom": 930.34375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1221.28125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1219.28125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1219.28125,
+                "right": 168.828125,
+                "bottom": 1237.96875,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1530.40625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1528.40625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1528.40625,
+                "right": 168.828125,
+                "bottom": 1547.09375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1839.53125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1837.53125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1837.53125,
+                "right": 168.828125,
+                "bottom": 1856.21875,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "coeur-dalene-tribe-us-id",
+      "viewport": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-06",
+          "2026-12-06",
+          "2026-12-06",
+          "2026-12-06"
+        ],
+        "official_url": "https://www.cdatribe-nsn.gov/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 72.328125,
+                  "y": 932.6875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 72.328125,
+                "y": 930.6875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 930.6875,
+                "right": 142.734375,
+                "bottom": 949.375,
+                "left": 72.328125
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1202.59375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1200.59375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1200.59375,
+                "right": 168.828125,
+                "bottom": 1219.28125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 16,
+                  "y": 1476.375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 16,
+                "y": 1474.375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1474.375,
+                "right": 86.40625,
+                "bottom": 1493.0625,
+                "left": 16
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1754.78125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1752.78125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1752.78125,
+                "right": 168.828125,
+                "bottom": 1771.46875,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "resources",
+      "viewport": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "detail": {
+        "native_keyboard_history_groups": [
+          {
+            "id": "history-colorado-river-indian-tribes-us-az-ca",
+            "native_open": true,
+            "canonical_facts_present": 4
+          },
+          {
+            "id": "history-qawalangin-tribe-unalaska-us-ak",
+            "native_open": true,
+            "canonical_facts_present": 4
+          }
+        ],
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 797.078125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 795.078125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 795.078125,
+                "right": 168.828125,
+                "bottom": 813.765625,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1124.890625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1122.890625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1122.890625,
+                "right": 168.828125,
+                "bottom": 1141.578125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1380.015625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1378.015625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1378.015625,
+                "right": 168.828125,
+                "bottom": 1396.703125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1689.140625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1687.140625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1687.140625,
+                "right": 168.828125,
+                "bottom": 1705.828125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 10377.234375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 10375.234375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 10375.234375,
+                "right": 168.828125,
+                "bottom": 10393.921875,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 10705.046875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 10703.046875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 10703.046875,
+                "right": 168.828125,
+                "bottom": 10721.734375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 10986.984375,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 10984.984375,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 10984.984375,
+                "right": 168.828125,
+                "bottom": 11003.671875,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 11216.421875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 11214.421875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 11214.421875,
+                "right": 168.828125,
+                "bottom": 11233.109375,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "theater",
+      "viewport": [
+        390,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 390,
+        "scroll": 390,
+        "body": 390
+      },
+      "detail": {
+        "records": 247,
+        "full_films": 34,
+        "selected_story": "unspoken-native-american-boarding-schools",
+        "release_edition_notes": "Original KUED broadcast on February 16, 2016, as announced by the station. The selected complete YouTube edition was uploaded March 12, 2023.",
+        "original_year_displayed": "2016",
+        "full_film_search_results": 1,
+        "preview_state": "hold-note",
+        "mounted_frame_srcs": [
+          "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1"
+        ],
+        "play_pressed": false,
+        "media_playback_claimed": false
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "directory",
+      "viewport": [
+        320,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "detail": {
+        "reviewed_links": [
+          {
+            "query": "Colorado River Indian Tribes",
+            "label": "Read the researched profile",
+            "keyboard_destination": "https://zotheos.org/nations/colorado-river-indian-tribes-us-az-ca"
+          },
+          {
+            "query": "Qawalangin Tribe of Unalaska",
+            "label": "Read the researched profile",
+            "keyboard_destination": "https://zotheos.org/nations/qawalangin-tribe-unalaska-us-ak"
+          }
+        ]
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "colorado-river-indian-tribes-us-az-ca",
+      "viewport": [
+        320,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07"
+        ],
+        "official_url": "https://crit-nsn.gov/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1152.453125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1150.453125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1150.453125,
+                "right": 168.828125,
+                "bottom": 1169.140625,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1488.765625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1486.765625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1486.765625,
+                "right": 168.828125,
+                "bottom": 1505.453125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1797.890625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1795.890625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1795.890625,
+                "right": 168.828125,
+                "bottom": 1814.578125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 2079.828125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 2077.828125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 2077.828125,
+                "right": 168.828125,
+                "bottom": 2096.515625,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "qawalangin-tribe-unalaska-us-ak",
+      "viewport": [
+        320,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07",
+          "2026-12-07"
+        ],
+        "official_url": "https://www.qawalangin.com/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 965.515625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 963.515625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 963.515625,
+                "right": 168.828125,
+                "bottom": 982.203125,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1293.328125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1291.328125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1291.328125,
+                "right": 168.828125,
+                "bottom": 1310.015625,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1602.453125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1600.453125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1600.453125,
+                "right": 168.828125,
+                "bottom": 1619.140625,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1911.578125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1909.578125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1909.578125,
+                "right": 168.828125,
+                "bottom": 1928.265625,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "coeur-dalene-tribe-us-id",
+      "viewport": [
+        320,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "detail": {
+        "exact_facts": 4,
+        "source_dates": [
+          "2026-12-06",
+          "2026-12-06",
+          "2026-12-06",
+          "2026-12-06"
+        ],
+        "official_url": "https://www.cdatribe-nsn.gov/",
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 920.65625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 918.65625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 918.65625,
+                "right": 168.828125,
+                "bottom": 937.34375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1248.46875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1246.46875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1246.46875,
+                "right": 168.828125,
+                "bottom": 1265.15625,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 72.328125,
+                  "y": 1537.40625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 72.328125,
+                "y": 1535.40625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1535.40625,
+                "right": 142.734375,
+                "bottom": 1554.09375,
+                "left": 72.328125
+              }
+            },
+            {
+              "text": "6 Dec 2026",
+              "datetime": "2026-12-06",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1873.71875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1871.71875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1871.71875,
+                "right": 168.828125,
+                "bottom": 1890.40625,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 44
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "resources",
+      "viewport": [
+        320,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "detail": {
+        "native_keyboard_history_groups": [
+          {
+            "id": "history-colorado-river-indian-tribes-us-az-ca",
+            "native_open": true,
+            "canonical_facts_present": 4
+          },
+          {
+            "id": "history-qawalangin-tribe-unalaska-us-ak",
+            "native_open": true,
+            "canonical_facts_present": 4
+          }
+        ],
+        "atomic_dates_and_targets": {
+          "date_units": [
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 796.90625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 794.90625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 794.90625,
+                "right": 168.828125,
+                "bottom": 813.59375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1124.71875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1122.71875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1122.71875,
+                "right": 168.828125,
+                "bottom": 1141.40625,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1400.03125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1398.03125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1398.03125,
+                "right": 168.828125,
+                "bottom": 1416.71875,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 1709.15625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 1707.15625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 1707.15625,
+                "right": 168.828125,
+                "bottom": 1725.84375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 11027.40625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 11025.40625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 11025.40625,
+                "right": 168.828125,
+                "bottom": 11044.09375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 11382.40625,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 11380.40625,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 11380.40625,
+                "right": 168.828125,
+                "bottom": 11399.09375,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 11691.53125,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 11689.53125,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 11689.53125,
+                "right": 168.828125,
+                "bottom": 11708.21875,
+                "left": 98.421875
+              }
+            },
+            {
+              "text": "7 Dec 2026",
+              "datetime": "2026-12-07",
+              "display": "inline-block",
+              "whiteSpace": "nowrap",
+              "boxes": [
+                {
+                  "x": 98.421875,
+                  "y": 11920.96875,
+                  "width": 70.40625,
+                  "height": 14
+                }
+              ],
+              "rect": {
+                "x": 98.421875,
+                "y": 11918.96875,
+                "width": 70.40625,
+                "height": 18.6875,
+                "top": 11918.96875,
+                "right": 168.828125,
+                "bottom": 11937.65625,
+                "left": 98.421875
+              }
+            }
+          ],
+          "source_correction_targets_checked": 8,
+          "minimum_target_height": 64.1875
+        }
+      },
+      "csp_violations": []
+    },
+    {
+      "page": "theater",
+      "viewport": [
+        320,
+        844
+      ],
+      "result": "pass",
+      "layout": {
+        "viewport": 320,
+        "scroll": 320,
+        "body": 320
+      },
+      "detail": {
+        "records": 247,
+        "full_films": 34,
+        "selected_story": "unspoken-native-american-boarding-schools",
+        "release_edition_notes": "Original KUED broadcast on February 16, 2016, as announced by the station. The selected complete YouTube edition was uploaded March 12, 2023.",
+        "original_year_displayed": "2016",
+        "full_film_search_results": 1,
+        "preview_state": "hold-note",
+        "mounted_frame_srcs": [
+          "https://www.youtube-nocookie.com/embed/-OtfBPE4u1U?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1"
+        ],
+        "play_pressed": false,
+        "media_playback_claimed": false
+      },
+      "csp_violations": []
+    }
+  ],
+  "citation_date_checks": {
+    "date_units_measured": 60,
+    "profile_date_units": 36,
+    "opened_resource_date_units": 24,
+    "source_or_correction_targets_measured": 96,
+    "method": "Range.selectNodeContents(time) and actual Range.getClientRects verify all text boxes share the same vertical line (less than0.5CSS-pixel Ydifference); computed inline-block/nowrap, inside-viewport horizontal bounds and no page overflow also asserted. Source/correction anchor bounding boxes retain at least44CSS-pixel height.",
+    "limit": "Checks cover the visible facts in three profiles and two opened Resources records at the three measured viewports. This is not a sitewide proof for every source title, display scale or browser."
+  },
+  "visual_critique": {
+    "method": "Eight final PNGs opened and visually inspected with view_image after document.fonts.ready and settling. Six full-page profile captures at1440and390, one opened Resources viewport390, and one selected-story edition-note viewport390.",
+    "final_images_reviewed": 8,
+    "total_image_inspections": 9,
+    "findings": [
+      "Both new profiles preserve complete upright names, the CRIT full federal-name alias and correct own-site destinations; fact/source sections and correction links remain readable on desktop and phone.",
+      "The prior Coeur page retains four exact facts and the original December6check dates. Friendly date text stays intact as a single unit at320and390; individual Checked wording can fall on a preceding line without breaking the date itself.",
+      "Long source titles wrap inside their citation columns while source and correction targets remain at least44pixels high. No horizontal overflow or overlapping source text was observed in these views.",
+      "Native Resources summaries open by keyboard and reveal the exact canonical facts and source URLs. The inspected phone viewport shows readable opened history text and intact date units.",
+      "Theater’s selected Unspoken notes visibly distinguish the2016broadcast from2023upload. The Full Film label, source/access limits and held preview remain. All three locally mounted iframe URLs contain autoplay=0 and playsinline=1; Play was not pressed."
+    ],
+    "nonblocking_followup": "Phone citation metadata and long footer copy remain dense, though readable. This patch keeps the date unit intact; it does not redesign all citation rows or shorten existing footer content.",
+    "capture_recheck": {
+      "observed_at": "2026-12-07T20:13:02.901607+00:00",
+      "scope": "One initial1440Coeurfull-page PNG showed incomplete rasterized text/tiles despite passing exact DOM/layout assertions. It was recaptured in a fresh instance of the same Chrome version with networkidle/fonts-ready and a1000ms settling interval, then visually inspected with all content complete.",
+      "cause": "Unestablished; no source or production code was changed to obtain the complete recapture."
+    }
+  },
+  "blocking_issues": [],
+  "source_pins": {
+    "data/nations/nations.json": "c5125a84f8cb325703a13ecc625a850882134bff166a60c8df2cf17af6a52421",
+    "data/nations/sources/us-crit-own-history-2026-12-07.raw.json": "c2f0d7e885f8a6fe059515b1c6dd61d752d0bd4cc5c5a1cbb9bc094ebb355a5a",
+    "data/nations/sources/us-qawalangin-own-history-2026-12-07.raw.json": "dd8b38933a9f191835acccb293ff6233831261f349e792d71dd1f3d0b1a5f8a6",
+    "data/theater/films.json": "265d2557c2e02d4294c862c399aef2f2f0ac09bce27188a100b0830255aaf652",
+    "data/theater/preview_policy.json": "d1f098a8f69e125c4176c71ee18610b11d648c7d559f0625459a38d0eb2f3592",
+    "nations/coeur-dalene-tribe-us-id.html": "3637ca337fad31c0dd40c31eb168d5b6167213d6812a21abf630a71a7ab2c29b",
+    "nations/colorado-river-indian-tribes-us-az-ca.html": "087617dbf3b8a652793d66738aef65721b94832497b24066fd940275b1c69a33",
+    "nations/directory.html": "0399bf1fdd6efab83e143d349ae8caf9cb75da7b4dbfba81db9570642c31ac66",
+    "nations/qawalangin-tribe-unalaska-us-ak.html": "9b91020a08d1c7c76e7ccb8f01e73b8c427f4cc0fdc2a1d29e14713214a39599",
+    "nations/resources.html": "dc156959dbe91ee4bb668358edc5e93d98f3f57d5802e8d2aeaf9ea6a79403f3",
+    "static/appearance/calavera.css": "aa497196e4888264260ac2f5fcb5a9b5e0d73694f5295c2e3e816c96301510c1",
+    "static/nations/nations.e5b4c6f9.css": "e5b4c6f9060eb5b78952e73d59515d5972b6229f55c312457d2a94a6b57b8eb6",
+    "static/theater/theater.css": "2bf03972ef921f699d2537d268be6a6ac7b9f29fddf8682fdf0b5cb802cd47d9",
+    "static/theater/theater.js": "1bb31dc4dff6b61dcd401d2494d2b1085baf8eba6b5e44833cefdf0879198d92",
+    "theater.html": "89158511f7f35442fb6b9bab4384a46659082fb25919236b793b3ed2b834dfc9",
+    "tools/nations/partials/nations.css": "78d6de838aab6f136cd26198213004a34db4db84ef5ae1ba685d77c498e1e8cb",
+    "vercel.json": "3e4c03fa35a5f99c709fc2f3568acbfe0a700c50eb31a783365a37b9122f2160"
+  },
+  "test_limits": [
+    "Actual generated local files with committed Vercel headers; reduced motion and viewport emulation only. All offsite traffic aborted; no provider playback, caption-quality, remote-thumbnail or physical-device/geographic/account certification.",
+    "These are AI-run browser/visual checks, not human display approval, assistive-technology conformance or Nation endorsement.",
+    "The base default appearance and reduced-motion preference were exercised; other appearances/motion modes are not newly certified here.",
+    "Local fixture bytes/headers do not establish deployed Vercel output; live publication verification remains root’s lane."
+  ],
+  "temporary_cleanup": {
+    "owned_directory": "steward-local-browser-1207",
+    "files_removed": 10,
+    "includes": "One QA script, one result JSON and eight inspected final PNGs. One initial incomplete capture was overwritten by its complete fresh-browser recheck. No screenshot/source-body bytes enter public pins."
+  }
+}
