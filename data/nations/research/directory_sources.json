@@ -2005,6 +2005,39 @@
       "discovery_date": "2026-12-06",
       "status": "source_retrieved",
       "note": "EPA September29,2026letter/information invitation read; procedural stage only, not final designation, open-deadline guarantee or measured pollution/health result."
+    },
+    {
+      "source_id": "crit-own-site-2026-12-07",
+      "countries": [
+        "US"
+      ],
+      "entity_unit": "nation_owned_source",
+      "url": "https://crit-nsn.gov/",
+      "allowed_hosts": [
+        "www.crit-nsn.gov",
+        "crit-nsn.gov"
+      ],
+      "stated_count": null,
+      "as_of": null,
+      "discovery_date": "2026-12-07",
+      "status": "source_retrieved",
+      "note": "HTTPS discovery host reviewed against the existing measured historical BIA directory (CRIT550/Qawalangin187). Not yet a fact/source-availability/identity approval. Robots and actual body reads required before writing facts. Discovery www robots read failed TLS hostname verification with no HTTP/body. Root reviewed same institutional registrable-domain apex crit-nsn.gov as an independent HTTPS candidate; valid TLS/robots and own identity still required. No TLS bypass. Actual own pages read and independent AI source/identity/respect review completed; institutional dates/purposes remain separate from present outcomes. Research gaps remain in the batch."
+    },
+    {
+      "source_id": "qawalangin-own-site-2026-12-07",
+      "countries": [
+        "US"
+      ],
+      "entity_unit": "nation_owned_source",
+      "url": "https://www.qawalangin.com/",
+      "allowed_hosts": [
+        "www.qawalangin.com"
+      ],
+      "stated_count": null,
+      "as_of": null,
+      "discovery_date": "2026-12-07",
+      "status": "source_retrieved",
+      "note": "HTTPS discovery host reviewed against the existing measured historical BIA directory (CRIT550/Qawalangin187). Not yet a fact/source-availability/identity approval. Robots and actual body reads required before writing facts. Actual own pages read and independent AI source/identity/respect review completed; institutional dates/purposes remain separate from present outcomes. Research gaps remain in the batch."
     }
   ]
 }

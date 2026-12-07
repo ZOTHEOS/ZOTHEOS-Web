@@ -1,0 +1,13 @@
+{
+  "url": "https://www.crit-nsn.gov/robots.txt",
+  "retrieval_method": "http",
+  "result": "transport_failure",
+  "error_type": "SSLCertVerificationError",
+  "error": "Certificate verification failed: hostname mismatch; certificate not valid for www.crit-nsn.gov.",
+  "http_response_received": false,
+  "capture_retention": "No local response body, HTTP status, byte length or SHA256 exists for this failed TLS handshake. No TLS bypass or own-page read followed.",
+  "next": "Review separately sourced apex host before its own robots read. This failure does not establish website content, denial or outage cause.",
+  "recorded_at": "2026-12-07T19:51:14.879438+00:00",
+  "attempt_date": "2026-12-07",
+  "timestamp_limit": "Exact initial handshake attempt time was not separately captured; recorded_at is the later failure-record write time."
+}

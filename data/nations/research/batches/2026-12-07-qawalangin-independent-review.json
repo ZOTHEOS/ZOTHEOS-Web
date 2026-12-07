@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-07T20:02:12.103034+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/crit_1207",
+  "review_kind": "Independent own-source camp chronology, planned-versus-held forum, environmental program purpose, language mission, typed government identity, source integrity and respect review",
+  "status": "approved-with-stated-source-limits",
+  "registry_id": "qawalangin-tribe-unalaska-us-ak",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "source_pins": {
+    "data/nations/sources/us-qawalangin-own-history-2026-12-07.raw.json": "dd8b38933a9f191835acccb293ff6233831261f349e792d71dd1f3d0b1a5f8a6",
+    "data/nations/sources/us-qawalangin-own-history-2026-12-07.verify.json": "6ced6193ee5f92b93248763b3fef2d6a88ac49bee43fe5833f9fa2cfbb95300a",
+    "data/nations/sources/us-qawalangin-own-history-2026-12-07.respect.json": "183a88ee3de696418cb54d1c77e7afac72ee5697e7d4bb16d776fe656d8a47b4",
+    "data/nations/research/batches/2026-12-07-qawalangin-own-history.json": "e8e0c3ad50716bcad36e702f364b9b1c25281199bc3ae33665e31d94bb1ec01f",
+    "data/nations/research/receipts/2026-12-07-qawalangin-identity.json": "6aaf50fb0e083160ff5e0286e2de193823cee2f2a96f391372460ba7b5f4ab35",
+    "data/nations/research/receipts/2026-12-07-qawalangin-brownfields.receipt.json": "afa8493640ce0139cfd4adfc764839836b5f6b04ef88d9c0f162fe2dc45c827a",
+    "data/nations/research/receipts/2026-12-07-qawalangin-camp.receipt.json": "cd866e7921f5c014263ec7a574066add4de372c0139269dc6347d22f46247b2d",
+    "data/nations/research/receipts/2026-12-07-qawalangin-council.receipt.json": "8fc1e93e94b70a0405a0484137a7e27a53a367f67eb14a3d076f8117420ebe65",
+    "data/nations/research/receipts/2026-12-07-qawalangin-forum.receipt.json": "c4affbd08de88e0cd6ffb19143f19ed7095b7ac0d89df590ff33fd392b3850fa",
+    "data/nations/research/receipts/2026-12-07-qawalangin-history.receipt.json": "1f086eb46d49f284018004139464a89a23ad18446f3a09050536da893aa00bd1",
+    "data/nations/research/receipts/2026-12-07-qawalangin-home.receipt.json": "9a34b7ecf5d94b4d9d12eb1d3d698d9cccbb105a196bc09ffc805f9d9b7fada9",
+    "data/nations/research/receipts/2026-12-07-qawalangin-own-robots.receipt.json": "b6ffe86773938333479edca80d3eed64b5fd3aa6953214941e86ed8dcad69b67",
+    "data/nations/research/receipts/2026-12-07-qawalangin-resilience.receipt.json": "87bc5b90714d10f6b7e16d595a6dea237f0449728ab2bdd5fb7e5517863e0359",
+    "data/nations/research/receipts/2026-12-07-crit-federal.receipt.json": "2b28eb5a50ea329f8fed84ef1c15dc66340bcf763e2078040fa2a782c9ab3dc6",
+    "data/nations/research/receipts/2026-12-07-crit-federal-robots.receipt.json": "c7932e83ecd36447a1fbc9f484534e9b140d4ce049898ecf7eed31106774057c",
+    "data/nations/research/receipts/us-bia-directory.json": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "data/nations/research/receipts/us-bia-directory.receipt.json": "161009daaca3d9ecb4ef3afcd5fb902d528027cd94087ecb71a7582af6b96e7f",
+    "data/nations/nations.json": "c5125a84f8cb325703a13ecc625a850882134bff166a60c8df2cf17af6a52421",
+    "data/nations/research/us_federal_directory.json": "317b02bb55ce1118b11d738da7e2e49b768b7a1d9a07f2f01a41b9ceb659a70a",
+    "data/nations/research/coverage_queue.json": "f435554a6818e33bf7158c5269a547737d2a62c097619f304088750b6a3e4404",
+    "data/nations/research/directory_sources.json": "d0f8fb0a7a401b24555225ffc8e05edd54c7b07acc9bc8a5edfc36788f32d3df"
+  },
+  "checks": [
+    {
+      "check": "response-integrity-and-actual-reads",
+      "result": "pass",
+      "detail": "All eight own source/robots captures and two shared federal captures have exact individual/nested receipt equality, measured byte lengths and SHA256 values. All returned200 with unchanged final URLs. Seven own HTML page bodies were independently read as visible text; both robots policies and the exact federal name passage were read. No fresh network requests were made for this review."
+    },
+    {
+      "check": "robots-and-pacing",
+      "result": "pass",
+      "detail": "Qawalangin wildcard robots allows public paths and excludes lightbox requests. PetalBot and advertising crawler groups do not apply to ZOTHEOSResearch or ChatGPT-User; no applicable crawl delay exists. Govinfo permits the exact public content path. Both policies precede factual reads. Actual same-origin own factual gaps in seconds: 50.081924, 4.653811, 4.612051, 62.083302, 5.359224, 57.206085. No login, form, registration, external resource, image, audio or presentation recording was requested."
+    },
+    {
+      "check": "literal-anchors-and-stable-ids",
+      "result": "pass",
+      "detail": "All four evidence anchors occur literally in their cited HTML after ordinary whitespace extraction; counts are 6, 8, 10, 9 words, within4to12. Public text lengths are 116, 128, 133, 125 characters. The canonical assembler helper exactly reproduces all four batch IDs; raw binding, verify/respect indexes and review references agree."
+    },
+    {
+      "check": "camp-1997-purpose-and-name",
+      "result": "pass",
+      "detail": "The Camp history explicitly gives August1997 establishment with preservation of Unangan ways of being as its purpose. The public fact preserves month/year without an invented day, achieved cultural outcome, current camp access or origin-of-people claim. CampQungaayux follows the own page-title spelling; the page also has a styled circumflex variant. Named teachers, protected practices, objects, site coordinates, dated registration terms and recordings are excluded."
+    },
+    {
+      "check": "forum-stages",
+      "result": "pass",
+      "detail": "Resilience explicitly separates originally scheduled September2020 inUnalaska from held virtual November3to5,2021. The linked forum page independently repeats2021dates; its November21,2021 label applies to followup contact/recording material, not event occurrence or a new publication date. Public wording reports the held forum and original schedule, with no current event, ongoing grant, completed plan or climate outcome inferred."
+    },
+    {
+      "check": "brownfields-description-versus-results",
+      "result": "pass",
+      "detail": "The own page says the Tribal Response Program helps address assessment, cleanup, redevelopment or reuse and defines sites using presence or potential presence of contaminants. The candidate accurately reports support and actual/possible contamination, rather than completed remediation, verified safety, measured health or exposure, inventories, current financing or an open public-comment process. Linked public records and reporting forms are not used."
+    },
+    {
+      "check": "mission-versus-language-outcomes",
+      "result": "pass",
+      "detail": "The homepage vows to safeguard and support language, culture, customs and traditions for future generations. Public wording calls this a published mission; no achieved fluency, completed preservation, universal representation, available lessons or permission to repurpose cultural material is claimed."
+    },
+    {
+      "check": "distinct-government-identity-and-place",
+      "result": "pass",
+      "detail": "Own homepage, fresh federal notice and historical BIAOBJECTID187 use exactly QawalanginTribeofUnalaska, with the same own HTTPSdomain. Archive bytes/hash and originalOctober12retrieval clock match its actual receipt. No aliases or identity crosswalks are inferred from regional Unangax̂/Unangan terminology, APIA, CityofUnalaska, corporate bodies or other governments. Unalaska/Alaska is browsing geography, not land title or exclusive jurisdiction."
+    },
+    {
+      "check": "respect-and-unpublished-material",
+      "result": "pass",
+      "detail": "The broader Unangan page includes cultural practices, named people and objects. None enters these four facts; no general cultural assertion is used as a government milestone or permission. The Council page lists people/meeting timing but supplies no candidate governance structure. No sacred/funerary image, protected place, private personal record, current risk finding, recognition adjudication, human review or Nation endorsement is invented."
+    },
+    {
+      "check": "canonical-directory-queue-integration",
+      "result": "pass",
+      "detail": "All four canonical facts exactly equal the reviewed raw text, kind, as_of, source and evidence; assembler IDs match and verified/checked/last_verified clocks are December7. Profile metadata and Alaska/Hawaii/USPacific region match. Directory669c48fa5534 confirms only this distinct government, its exact own name/URL and identity receipt while preserving original federal name/aliases/source/January30date. Official-site review references that same receipt. Profile handoff stays needs_review with exists_in_registry, nested reviews pending and risk unassessed; the new government/project-chronology followup stays pending. The widerAPIA identity/inventory task remains deeply unchanged and pending. Source catalog has121rows, preserves every earlier119row and contains the reviewed Qawalangin own host as source_retrieved. All509prior canonical profiles/facts/clocks and their relative order remain deeply unchanged from basefd4fa9ce."
+    }
+  ],
+  "blocking_issues": [],
+  "remaining_limits": [
+    "The four attributed facts are a bounded first profile, not full Tribal history or complete Alaska/worldwide coverage.",
+    "Current governing instrument, Tribal history milestones, language vitality, program availability/results, environmental remediation outcomes and wider typed Alaska inventories remain unverified.",
+    "Current Camp registration, meetings, funding, eligibility and linked public-record content were not verified. Published historical/current-project headings do not make them current."
+  ],
+  "integration_scope": "Final canonical four-fact/metadata/ID/clock equality, exact directory government identity/website links, queue handoff/followup and preserved widerAPIA pending status checked after root integration. Canonical/directory/queue/source catalog bytes are pinned. All509preexisting profiles and relative order are unchanged from basefd4fa9ce. Root build, browser and publication gates remain separate. Reviewer changed only this independent-review ledger.",
+  "capture_policy": "Public pins contain source packets, exact sanitized receipts and the preexisting public historical BIA archive only. Full local bodies remain excluded from publication.",
+  "integration_reviewed_at": "2026-12-07T20:05:37.012407+00:00"
+}
