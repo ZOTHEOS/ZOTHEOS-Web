@@ -2038,6 +2038,40 @@
       "discovery_date": "2026-12-07",
       "status": "source_retrieved",
       "note": "HTTPS discovery host reviewed against the existing measured historical BIA directory (CRIT550/Qawalangin187). Not yet a fact/source-availability/identity approval. Robots and actual body reads required before writing facts. Actual own pages read and independent AI source/identity/respect review completed; institutional dates/purposes remain separate from present outcomes. Research gaps remain in the batch."
+    },
+    {
+      "source_id": "cskt-own-site-2026-12-09",
+      "countries": [
+        "US"
+      ],
+      "entity_unit": "nation_owned_source",
+      "url": "https://cskt.org/",
+      "allowed_hosts": [
+        "cskt.org",
+        "www.cskt.org"
+      ],
+      "stated_count": null,
+      "as_of": null,
+      "discovery_date": "2026-12-09",
+      "status": "source_retrieved",
+      "note": "Reviewed exact HTTPS own-source discovery host from historical BIAOBJECTID341. Current robots/body/name checks still required; directory status is not an identity or recognition finding. Actual own source/identity and separate AI source/respect reviews completed; dates, missions, access and identity limits remain explicit. No recognition adjudication or complete inventory claim."
+    },
+    {
+      "source_id": "muwekma-own-site-2026-12-09",
+      "countries": [
+        "US"
+      ],
+      "entity_unit": "nation_owned_source",
+      "url": "https://www.muwekma.org/",
+      "allowed_hosts": [
+        "www.muwekma.org",
+        "muwekma.org"
+      ],
+      "stated_count": null,
+      "as_of": null,
+      "discovery_date": "2026-12-09",
+      "status": "source_retrieved",
+      "note": "Reviewed own-source HTTPS discovery hosts from public search leads, including a university reference to the own URL. Not an approved identity/history/recognition finding; actual own robots/body/name review required. Distinguish other Ohlone communities, organizations and similarly named consulting entities. Actual own source/identity and separate AI source/respect reviews completed; dates, missions, access and identity limits remain explicit. No recognition adjudication or complete inventory claim."
     }
   ]
 }

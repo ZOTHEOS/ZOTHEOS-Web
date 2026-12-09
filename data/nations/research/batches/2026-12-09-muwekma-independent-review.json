@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-09T19:53:38.747086+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/cskt_1209",
+  "review_kind": "Independent own-source institutional history, exact evidence, event chronology, distinct identity and respect review",
+  "status": "approved-with-stated-source-limits",
+  "registry_id": "muwekma-ohlone-tribe-us-ca",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "source_pins": {
+    "data/nations/research/batches/2026-12-09-muwekma-own-history.json": "5a0a371c9f11d4f39abec8a2abcb6e3c929485768c58e2b8b7ebb800ff8bc33d",
+    "data/nations/research/receipts/2026-12-09-muwekma-community.receipt.json": "775bec71105efc4debe2a4edc360b9f64529025798cb2be7214498dd57f0f6fc",
+    "data/nations/research/receipts/2026-12-09-muwekma-exhibition.receipt.json": "897bc636dcade503dd30ec71f0e25d0a0eb12943a0e576df49e2dd74680e2318",
+    "data/nations/research/receipts/2026-12-09-muwekma-footer.receipt.json": "d3696dee6cda2dc669b03c7765b68e213fd9479bcdc3955d80458be8b89b6161",
+    "data/nations/research/receipts/2026-12-09-muwekma-gardens.failure.json": "87d3e1beb24ff3a9dfedd9296c4284604e3788b43d5f62ec5cbe3c0969ca3a8e",
+    "data/nations/research/receipts/2026-12-09-muwekma-header.receipt.json": "30b57f0c0e7f7af9dc757971174c6723b3a1a55b9c50287c0a6841b20a4a7a43",
+    "data/nations/research/receipts/2026-12-09-muwekma-home.receipt.json": "e90987ebe464bd87aa47aca46cfb828538d8f2f3923c31fa0b679f530305b307",
+    "data/nations/research/receipts/2026-12-09-muwekma-identity.json": "111f1aa4049655db4f014e3985bb288542ca5ac02320b0cdf54cc46973e8c673",
+    "data/nations/research/receipts/2026-12-09-muwekma-language.receipt.json": "f3067410affcc76657379bf7e5e77d2aba5f88bab828b6ff3daab721eec4630c",
+    "data/nations/research/receipts/2026-12-09-muwekma-own-robots.receipt.json": "c465d1f23b1c29ebcd885e06a83ca471de4a11afc73dcada218396aa0f1c1f41",
+    "data/nations/sources/us-muwekma-own-history-2026-12-09.raw.json": "b436954d68c1fbdbdec4ae8eba36c5b31c4238c2c3927016a1037d0acd40af54",
+    "data/nations/sources/us-muwekma-own-history-2026-12-09.respect.json": "a596e5041dc3e9af019a02316c166520b72d3af4aa61388ab4a4790abd9e0522",
+    "data/nations/sources/us-muwekma-own-history-2026-12-09.verify.json": "f4717b9a115ac761cc1f1cc4b06a039ddcb7b4ffdcb452d47db1a6841f030255",
+    "data/nations/nations.json": "2a95a4c32a51005e5c064ac894fb42f0893b21e8015ecc0bfbd119d47b3312fa",
+    "data/nations/research/coverage_queue.json": "81f750682f67cc517179a2623d4d877e1fb3d350c0c2cf94f1aef15281ea9252",
+    "data/nations/research/directory_sources.json": "c65958d7d1ba12396787f09055951fcbc37e7b24767df7e0b982b61902ef4179",
+    "data/nations/research/us_federal_directory.json": "f304e057d73179d59df83a2830b4c05acee9023554bc1a6507eaa69448751ee9"
+  },
+  "checks": [
+    {
+      "check": "response-integrity",
+      "result": "pass",
+      "detail": "Seven exact retained bodies match measured lengths/SHA256, individual receipts and nested batch entries; six factual HTML responses and one robots response are HTTP 200. No new network requests were made for this review."
+    },
+    {
+      "check": "robots-and-successful-read-pacing",
+      "result": "pass-with-stated-timing-limit",
+      "detail": "Measured empty Disallow robots policy permits all requested paths for ZOTHEOSResearch/1.0 and ChatGPT-User, with no crawl delay. Successful response clocks have minimum 3.658770 seconds spacing. The separate failed TLS request has only an explicitly post-attempt recording clock, so this review does not claim to independently establish its exact interval or all-attempt timing."
+    },
+    {
+      "check": "honest-transport-failure-and-placeholder",
+      "result": "pass",
+      "detail": "Native Gardens connection-reset failure remains a transport failure without invented HTTP/body/hash/cause and was not retried. Its recorded_at is explicitly not the original request time. Community Relations HTTP 200 contains Coming Soon and is not treated as an operating program."
+    },
+    {
+      "check": "literal-evidence-and-source-bindings",
+      "result": "pass",
+      "detail": "All three exact anchors occur in their cited pages, contain 8, 8 and 10 words and generate the listed factIDs. Current public facts contain 80, 94 and 147 characters. Two language-page anchors total 16 words and the separate learning-page anchor 10 words. RawSHA and sidecar indexes bind the final virtual-tour wording."
+    },
+    {
+      "check": "2002-committee-milestone",
+      "result": "pass",
+      "detail": "The source explicitly places committee establishment in 2002. The fact attributes that institutional date; source misspelling in the short anchor remains literal. Claims of first/revived speech, named family lineages, language samples, current availability and measured revitalization outcomes are excluded."
+    },
+    {
+      "check": "2004-workshop-caption",
+      "result": "pass",
+      "detail": "The own caption identifies a Chochenyo workshop at San Jose State University on March 20, 2004. This is historical workshop context, not a current class, registration, teaching permission or achieved outcome. No lesson text, images or participant identities are published."
+    },
+    {
+      "check": "virtual-tour-and-distinct-partners",
+      "result": "pass",
+      "detail": "The actual learning page calls the project a virtual walking tour and separately names members of the Muwekma Ohlone Tribe, Ohlone Indian Tribe and SCU Community Heritage Lab. The adjacent project title spells out Santa Clara University. Final fact preserves virtual and distinct partners without implying legal identity, all-Ohlone representation or current tour availability."
+    },
+    {
+      "check": "own-name-and-unit",
+      "result": "pass",
+      "detail": "Homepage official welcome gives the fuller own name; footer gives Muwekma Ohlone Tribe and navigation separates Tribal Government/Council/committees/administration. The short preferred name/full own-name alias refer to this own-published community account. No federal/state directory crosswalk, recognition finding, current legal powers, citizenship, ancestry authentication or exclusive representation is approved."
+    },
+    {
+      "check": "no-conflated-organizations-or-identities",
+      "result": "pass",
+      "detail": "The separately linked Preservation Foundation, differently named Ohlone partner and similarly named consulting/corporate domain are not aliases or approved identity relationships. Current canonical name/alias/own-URL discovery found no prior Muwekma profile; integration equality remains a later parent-owned check."
+    },
+    {
+      "check": "source-use-and-respect-limits",
+      "result": "pass",
+      "detail": "Footer copyright is not cultural/reuse permission. Recognition/lineage/genomic/funerary/spiritual claims, protected places, private contacts, language lessons and cultural media are excluded. The published source title remains an authentic quotation; no project-team wording is introduced."
+    },
+    {
+      "check": "packet-and-inclusion-scope",
+      "result": "pass",
+      "detail": "Verification and respect files keep the three reviewed facts and name with actual AI review labels. One own-source example advances the outside-recognition-inventory lane; it does not close that lane, define Indigenous identity or create a government-list denominator."
+    },
+    {
+      "check": "canonical-and-inclusion-handoff-integration",
+      "result": "pass",
+      "detail": "Final canonical Muwekma profile exactly matches all three raw facts, evidence-derived IDs, sources, metadata and December 9 verified/last-verified clocks, with the explicit virtual-tour wording. Global totals are 513 profiles and 1538 raw facts. Preferred short name/full own-name alias and Bay Area browsing description remain exact. Identity directory_id remains null and no federal directory row links this registry ID. The source-inventory task is needs_review for one bounded own-source example, with nested reviews pending and risk unassessed; it explicitly does not complete the inclusion lane. A separate priority-94 continuation remains pending. The source catalogue has 123 rows and the own-host row is source_retrieved without a recognition adjudication."
+    }
+  ],
+  "blocking_issues": [],
+  "remaining_limits": [
+    "Generated browser/layout, release checks and publication/live verification remain parent-owned and pending this final source/integration review snapshot.",
+    "Exact timing of the failed NativeGardens request is unknown; no full all-attempt pace certification is made.",
+    "Current recognition/court chronology and identity relationships among separately named organizations remain unadjudicated.",
+    "Current committee/tour access, cultural reuse permission, outcomes and wider inclusive inventories remain unresolved."
+  ],
+  "integration_scope": "Final canonical equality, exact metadata/source/verification clocks, null directory identity, inclusion-handoff scope, pending wider continuation and own-source catalogue row rechecked after parent integration. Four shared public-file pins added. This reviewer made no shared canonical/directory/queue/source edits.",
+  "capture_policy": "Only public sanitized packet/identity/receipt files are pinned. Full local bodies, anonymous form/page state, screenshots and media are excluded."
+}

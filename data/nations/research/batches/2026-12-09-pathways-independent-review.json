@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-09T19:47:39.404610+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted reviewer /root/muwekma_1209",
+  "review_kind": "Independent source-bound council-preparation example, capability-boundary, privacy and exact Paths integration review",
+  "status": "approved-with-stated-source-limits",
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "source_pins": {
+    "data/nations/pathways.json": "a42979b402b6e3ec5a32d943c8a43f010ac2d2849742814b3682efd00e2c280e",
+    "data/nations/research/batches/2026-12-09-pathways-council-practice.json": "088100aab051f54859ce4b509acef89f7baef0c62edfec3e18816c89407dbf05",
+    "data/nations/sources/us-cskt-own-history-2026-12-09.raw.json": "dfa6464b9ff3b54ffdc3b9dd66d2e31d75d5198c1a6a82d7e7264ecaea9fee03",
+    "data/nations/research/batches/2026-12-09-cskt-own-history.json": "f2db3521741e427336515544476574ba3c2eaeb515df719d230a90d5855485d8",
+    "data/nations/research/receipts/2026-12-09-cskt-council.receipt.json": "8b9ab4e3603bee827fe373fb7f149c935871df9ce9bac4b4b6d60015efd13c4b",
+    "data/nations/nations.json": "2a95a4c32a51005e5c064ac894fb42f0893b21e8015ecc0bfbd119d47b3312fa"
+  },
+  "checks": [
+    {
+      "check": "literal-source-and-link-scope",
+      "result": "pass",
+      "detail": "The measured actual own Council HTML contains the agenda-request invitation and one nonempty Council Agenda Request Form anchor. The linked form was not fetched, opened or submitted by this reviewer. This proves an observed publisher link, not current eligibility, a deadline, acceptance, a right to speak or an institutional decision."
+    },
+    {
+      "check": "hypothetical-private-preparation",
+      "result": "pass",
+      "detail": "The question is explicitly hypothetical, steps produce a private source/decision brief, and the boundary labels an offline exercise. Proposed requests and actual Council decisions remain separate. Current participation rules/routes/deadlines and material permissions require checking before any request is considered."
+    },
+    {
+      "check": "privacy-and-capability-boundaries",
+      "result": "pass",
+      "detail": "Public records, unanswered questions, unknown dates/responsibilities and qualified review remain separate. Personal case files, confidential records and protected cultural knowledge stay out of public drafts. Existing website source links and printable materials are described accurately; no app sending, representation, automatic legal authority, successful request or promised result is claimed."
+    },
+    {
+      "check": "canonical-binding-and-holds-pending",
+      "result": "pass-with-pending-integration",
+      "detail": "The example binds exactly the new CSKT government and computed Council-form fact f24fa8bf. Government/fact integration, existing hold dependency behavior, canonical rendering and browser checks remain parent-owned gates; no unpublished candidate is represented here as already live."
+    },
+    {
+      "check": "exact-existing-content-preservation",
+      "result": "pass",
+      "detail": "Compared full Paths JSON with base d5adaffa4c2a73b210654384188998210e274945. Removing only the appended CSKT example yields exact deep equality. All ten chapters, preexisting examples, steps, sources, deliverables, plates, capabilities and other fields remain unchanged."
+    },
+    {
+      "check": "final-canonical-source-binding",
+      "result": "pass",
+      "detail": "Canonical CSKT government now contains the exact verified December9Council-link fact f24fa8bf. The three private-preparation steps exactly match the proposal and one-example-only Paths delta still passes against base. All ten chapters preserve their existing content, sources and capabilities; the only change is the one appended example. Build, removal dependencies, actual rendered/browser and publication gates remain pending."
+    }
+  ],
+  "blocking_issues": [],
+  "pending": [
+    "Normal build/removal-dependency gates, actual desktop/mobile browser review, reviewed PR and live publication verification.",
+    "Council source is an undated observation; participation/agenda rules and availability require current source checks before a person acts."
+  ],
+  "integration_reviewed_at": "2026-12-09T19:54:35.692705+00:00"
+}
