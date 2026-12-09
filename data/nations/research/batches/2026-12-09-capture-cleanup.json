@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "finished_at": "2026-12-09T19:56:34.636227+00:00",
+  "method": "Individually removed only exact untracked measured source bodies, identical receipt copies and two owned local helper/state files after independent review; checked root containment, no reparse points and complete owned-folder inventory before removing empty folders.",
+  "source_bodies_removed": 32,
+  "local_receipt_copies_removed": 17,
+  "owned_helpers_removed": 2,
+  "files_removed": 51,
+  "body_bytes_removed": 4381449,
+  "source_capture_metadata": [
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-council.receipt.json",
+      "body_bytes": 325982,
+      "sha256": "09756fd29bf08f65b6563d7cd328e16f4b2b7a8e28b35c7cd5d9b7ac29b985f2"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-culture.receipt.json",
+      "body_bytes": 339321,
+      "sha256": "167a42a4f557f4e479138eb8aec5f8f33612d0c55d476fb10b21f3324a6505b1"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-federal-robots.receipt.json",
+      "body_bytes": 5092,
+      "sha256": "44c5698f1245cef059b8722b6108a87a128c61dbf4c25fbe11402952b805309c"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-federal.receipt.json",
+      "body_bytes": 27547,
+      "sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-home.receipt.json",
+      "body_bytes": 383558,
+      "sha256": "12cfc3641bb70f70f4743d7874fde39aa436c4fe6884a16c501edc6df151cfc3"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-own-robots.receipt.json",
+      "body_bytes": 182,
+      "sha256": "c3ae4abdea1f8288d66745fcfceb481173dd9a337dba852261f0ff9c4d7862c7"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-protection.receipt.json",
+      "body_bytes": 320104,
+      "sha256": "adb9f0e17d046f6ecfd55ea07590e3cc110ec161996ed2cf233b7529286ec526"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-cskt-story.receipt.json",
+      "body_bytes": 345669,
+      "sha256": "6e8b2b4116a6fdffd51403659032074b38c85cd93cf84f1fe91ff8bb9b462b8a"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-muwekma-community.receipt.json",
+      "body_bytes": 5096,
+      "sha256": "71648975fa523d8500752ef2242faceb70cd221a08e34eb473fb36415c4c7c5f"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-muwekma-exhibition.receipt.json",
+      "body_bytes": 30630,
+      "sha256": "d847e3971da415e0d84af5e8217961615df4d32ceeeafc4dbea22bd9b834c85d"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-muwekma-footer.receipt.json",
+      "body_bytes": 1661,
+      "sha256": "6033cf69026cde286d24e75d4aaa38c103e059f35861a15f6817b7cfd2e532b7"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-muwekma-header.receipt.json",
+      "body_bytes": 14588,
+      "sha256": "95b6281324f82b55deb9d8ae9081f277b036ba2d72709225350e40661bfa2dc0"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-muwekma-home.receipt.json",
+      "body_bytes": 131534,
+      "sha256": "da35e363ebcec028220b866179289970da33e0cbd8ed87e96b7a49b34459d249"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-muwekma-language.receipt.json",
+      "body_bytes": 21081,
+      "sha256": "fcb98e6476e9493e947514c0ed5f3dfe9c31ff1600225c5c8fba170e6a75be60"
+    },
+    {
+      "receipt": "data/nations/research/receipts/2026-12-09-muwekma-own-robots.receipt.json",
+      "body_bytes": 25,
+      "sha256": "e5b0ced34aa0387b2ffc898873fd0f73deed3e2b30c6163b8713f9c7fc629f05"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-about.receipt.json",
+      "body_bytes": 179224,
+      "sha256": "a4e86e8317f3213806db809f130a7a74154bfbfc9b6330f2325b1a49bd145cea"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-home.receipt.json",
+      "body_bytes": 153033,
+      "sha256": "b1170e30b89e4d596c97246d7930aa4ac74dd5994fc99b3e7a4d250b153217a1"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-robots.receipt.json",
+      "body_bytes": 1514,
+      "sha256": "904a675699ad12f34baa4a0e3e9d1029736617f9116dc286b92810c383c8c9ba"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film-canonical.receipt.json",
+      "body_bytes": 45054,
+      "sha256": "eb97c2a2c3125d77edff5c4c00635cce813275ea4a75880369b80099148b102c"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film.receipt.json",
+      "body_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-robots.receipt.json",
+      "body_bytes": 172,
+      "sha256": "df4434d7a530ee65732235cbe89480d45eff920417f9a717d9754a1f865d90a0"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-film.receipt.json",
+      "body_bytes": 535314,
+      "sha256": "c41db552fcc70a566752b3e972314ffd4ee16dd1227a7e70e0ab0c5c4901f5ae"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-robots.receipt.json",
+      "body_bytes": 578,
+      "sha256": "fb0415e67468d835202a094e4f64bf2719bed725c4887ecf16fc92413e88b67d"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-terms.receipt.json",
+      "body_bytes": 389699,
+      "sha256": "a9c175f4afc0d650c3832157ba2069e30b5fc71ec2e1822333f808cf02903b61"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-demand.receipt.json",
+      "body_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-robots.receipt.json",
+      "body_bytes": 30242,
+      "sha256": "b076c41a641a33acc075b9275c9edb0cb100308adcf93a9ee4ca326a005b81a9"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-robots.receipt.json",
+      "body_bytes": 2141,
+      "sha256": "8e8cb58d810473a52cce903be5ffb73d948eef981bbd101cffbf8dc2c02fcf4e"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-show.receipt.json",
+      "body_bytes": 75621,
+      "sha256": "863dd8e24ac2f3a6fdd860fbb74ed37d6749e2a56d5b9e71ab074a3dbef19eb6"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-terms.receipt.json",
+      "body_bytes": 61136,
+      "sha256": "49a5acd2b526bbd9eda9888da8fbacb72f996922d959066515b5822d3b551ce6"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-oembed.receipt.json",
+      "body_bytes": 9,
+      "sha256": "78342a0905a72ce44da083dcb5d23b8ea0c16992ba2a82eece97e033d76ba3d3"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-robots.receipt.json",
+      "body_bytes": 792,
+      "sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f"
+    },
+    {
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-watch.receipt.json",
+      "body_bytes": 954850,
+      "sha256": "914eca7c763b143decc22fb77c72c824209b331be4fead1c689e94848c3e01e3"
+    }
+  ],
+  "receipt_copy_metadata": [
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-about.receipt.json",
+      "bytes": 551,
+      "sha256": "fb2094d14cd602a0e2a2a7d2da5926e681bb306566edfc7ed56d7f8dea88c082"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-home.receipt.json",
+      "bytes": 540,
+      "sha256": "68a610db25aee3cbd73a1bdd2e4abbcc1e4e2f494b39fdf8c9caff1db0e841d5"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-robots.receipt.json",
+      "bytes": 560,
+      "sha256": "eca65f4b41425c86423061281b8f348014c0b5889a5d1909857a7437ced0fd63"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film-canonical.receipt.json",
+      "bytes": 567,
+      "sha256": "24fa3f746d2e89fb825a1dbb9331852dec0c79bec2bbf108c33124d5a2c93b59"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film.receipt.json",
+      "bytes": 614,
+      "sha256": "af97e6c477971304f6c115724b357408c3cb4c378410bbd543764f9cf4956e18"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-robots.receipt.json",
+      "bytes": 541,
+      "sha256": "5ceb1137dc2a7405ee5cceeb10dcd715d16dd30eb4cd02d5b5a492d28d3830f8"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-film.receipt.json",
+      "bytes": 547,
+      "sha256": "b18a24e0487937641d35b46f458337523278d02b5c714df45f72d2b500595f7e"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-robots.receipt.json",
+      "bytes": 523,
+      "sha256": "970850ea8b149ae0ec69c55aae066d4207659094ec706a69a71f652f69f9186e"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-terms.receipt.json",
+      "bytes": 530,
+      "sha256": "d7f09beeac6cdaaae441a938379ef283046b701cb8186d564cfd3f00983725b4"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-demand.receipt.json",
+      "bytes": 594,
+      "sha256": "7bcf92e0a6f6cbc0a1bb0c25640ec84b0f7e54e606c8dcc03a98d6d5b9f6562e"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-robots.receipt.json",
+      "bytes": 527,
+      "sha256": "22baf5e5ae716a792bf2942b749be5a3dd8fa4f4295a0e776a2ea4ad91e42cc1"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-robots.receipt.json",
+      "bytes": 509,
+      "sha256": "168ccbd635664c96eaeef3e78aa212ec5a0013897217969ebdb05369eedae78a"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-show.receipt.json",
+      "bytes": 551,
+      "sha256": "691d20d3de34ef916839718a4127ec7a6290283bb2ba0238adb51781af57657b"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-terms.receipt.json",
+      "bytes": 514,
+      "sha256": "3e43b8ebf9a3eaf620c07c6f6ec10725eca7fb08222edf6b0e83224e83f87b20"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-oembed.receipt.json",
+      "bytes": 681,
+      "sha256": "9bda2ec3d52488d2e78dc492c6a95f12a065d1054cc2bc16734c98a6acb40712"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-robots.receipt.json",
+      "bytes": 525,
+      "sha256": "be8c593b60cc0384bea0768a758cca57c67c6ddd6799b0fd699c5ea88f8a1b59"
+    },
+    {
+      "public_receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-watch.receipt.json",
+      "bytes": 560,
+      "sha256": "cdba1c241a6b0ce32fe02ca08b0eb299bded709a286fb462521cafb94c1234ae"
+    }
+  ],
+  "helper_metadata": [
+    {
+      "name": "fetch.py",
+      "bytes": 2247,
+      "sha256": "5073b3642de2c1a1668ba8c7e6ee2b1e9d738188736df71caf9b6061d047e9f7"
+    },
+    {
+      "name": "pacing.json",
+      "bytes": 229,
+      "sha256": "521c73f64c35d30af0c3c8f00bb8dd78ff9db2e384fc413e467de6064e0c8df1"
+    }
+  ],
+  "limits": "No full bodies, anonymous provider/page state, scripts, media URLs/files, PDF screenshots or browser PNGs are publication artifacts; sanitized receipts, short evidence and original summaries remain."
+}

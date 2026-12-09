@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "base_commit": "d5adaffa4c2a73b210654384188998210e274945",
+  "reviewed_at": "2026-12-09T19:58:35.170073+00:00",
+  "review_kind": "Independent AI-assisted exact own-source profile/Paths/Theater integration, preservation, game educational exports and security audit",
+  "result": "passed",
+  "checks": [
+    {
+      "assertion": "Exactly two own-source profiles and seven facts added",
+      "result": "passed",
+      "observed": {
+        "before_profiles": 511,
+        "after_profiles": 513,
+        "before_raw_facts": 1531,
+        "after_raw_facts": 1538,
+        "added": [
+          "confederated-salish-kootenai-tribes-us-mt",
+          "muwekma-ohlone-tribe-us-ca"
+        ]
+      }
+    },
+    {
+      "assertion": "All511prior profiles/facts/metadata/source clocks deeply unchanged",
+      "result": "passed",
+      "observed": {
+        "prior_profiles": 511,
+        "changed_prior": []
+      }
+    },
+    {
+      "assertion": "Prior profile relative order retained",
+      "result": "passed",
+      "observed": {
+        "prior_ids_compared": 511
+      }
+    },
+    {
+      "assertion": "Minified data and derived header totals match canonical registry",
+      "result": "passed",
+      "observed": {
+        "profiles": 513,
+        "raw_facts": 1538
+      }
+    },
+    {
+      "assertion": "confederated-salish-kootenai-tribes-us-mt exactly matches reviewed own-source metadata/facts/IDs/clocks",
+      "result": "passed",
+      "observed": {
+        "facts": 4,
+        "region": "us-west-pacific",
+        "official_url": "https://cskt.org/",
+        "fact_ids": [
+          "confederated-salish-kootenai-tribes-us-mt-5a5aa658",
+          "confederated-salish-kootenai-tribes-us-mt-5f796fe1",
+          "confederated-salish-kootenai-tribes-us-mt-199eff83",
+          "confederated-salish-kootenai-tribes-us-mt-f24fa8bf"
+        ]
+      }
+    },
+    {
+      "assertion": "muwekma-ohlone-tribe-us-ca exactly matches reviewed own-source metadata/facts/IDs/clocks",
+      "result": "passed",
+      "observed": {
+        "facts": 3,
+        "region": "us-west-pacific",
+        "official_url": "https://www.muwekma.org/",
+        "fact_ids": [
+          "muwekma-ohlone-tribe-us-ca-752731e6",
+          "muwekma-ohlone-tribe-us-ca-6d5d70ab",
+          "muwekma-ohlone-tribe-us-ca-804d6586"
+        ]
+      }
+    },
+    {
+      "assertion": "Exactly one explicit CSKT federal-directory crosswalk changed",
+      "result": "passed",
+      "observed": {
+        "changed_ids": [
+          "us-fed-91259d2297a1"
+        ],
+        "records": 577
+      }
+    },
+    {
+      "assertion": "Muwekma creates no federal/state crosswalk or recognition classification",
+      "result": "passed",
+      "observed": {
+        "scope": "One own-source inclusion case, no government-list identity link; wider continuation remains pending."
+      }
+    },
+    {
+      "assertion": "Source snapshot and unresolved577vs575discrepancy preserve original fields",
+      "result": "passed",
+      "observed": {
+        "enumerated": 577,
+        "stated": 575,
+        "discrepancy": "unresolved"
+      }
+    },
+    {
+      "assertion": "Only two existing handoffs and two pending followups",
+      "result": "passed",
+      "observed": {
+        "changed_tasks": [
+          "followup-us-outside-recognition-typed-sources",
+          "profile-us-fed-91259d2297a1"
+        ],
+        "new_followups": [
+          "followup-cskt-primary-history-and-current-policy",
+          "followup-us-outside-recognition-typed-sources-2026-12-09"
+        ]
+      }
+    },
+    {
+      "assertion": "Review/risk state and open broad inclusion continuation retained",
+      "result": "passed",
+      "observed": {
+        "nested_reviews": "pending",
+        "risk": "unassessed",
+        "wider_inclusion_priority": 94
+      }
+    },
+    {
+      "assertion": "All121prior source rows exact; only two own-source rows appended",
+      "result": "passed",
+      "observed": {
+        "before": 121,
+        "after": 123,
+        "new_ids": [
+          "cskt-own-site-2026-12-09",
+          "muwekma-own-site-2026-12-09"
+        ]
+      }
+    },
+    {
+      "assertion": "Paths contains only one source-bound hypothetical example addition",
+      "result": "passed",
+      "observed": {
+        "chapter": "representation-and-power",
+        "total_chapters": 10,
+        "new_examples": 1,
+        "new_fact_ids": [
+          "confederated-salish-kootenai-tribes-us-mt-f24fa8bf"
+        ]
+      }
+    },
+    {
+      "assertion": "Theater count/order and246other records unchanged",
+      "result": "passed",
+      "observed": {
+        "records": 247,
+        "full_films": 34,
+        "changed_ids": [
+          "inhabitants"
+        ]
+      }
+    },
+    {
+      "assertion": "Inhabitants changes only availability/year_scope and two new dated sources",
+      "result": "passed",
+      "observed": {
+        "selected_viewing": "trailer",
+        "old_sources_preserved": 3,
+        "new_sources": 2,
+        "fields": [
+          "availability",
+          "year_scope",
+          "sources append"
+        ]
+      }
+    },
+    {
+      "assertion": "All Theater players/images/older source clocks and top metadata preserved",
+      "result": "passed",
+      "observed": {
+        "featured": "yanuni",
+        "no_new_record": true,
+        "all_player_ids_and_thumbnail_fields": "unchanged"
+      }
+    },
+    {
+      "assertion": "Theater queue preserves all old records and adds three bounded research notes",
+      "result": "passed",
+      "observed": {
+        "new_ids": [
+          "keep-talking-complete-edition-2026-12-09",
+          "inhabitants-complete-edition-context-2026-12-09",
+          "vimeo-automated-source-scope-2026-12-09"
+        ],
+        "older_items_exact": 38
+      }
+    },
+    {
+      "assertion": "Holds/overrides/source priorities/resources/player/captions/renderers byte-identical",
+      "result": "passed",
+      "observed": {
+        "files": [
+          "data/nations/overrides.json",
+          "data/nations/tools/merge_overrides.json",
+          "data/nations/research/publication_holds.json",
+          "data/nations/source_priority.json",
+          "data/nations/resources.json",
+          "data/nations/context_links.json",
+          "data/theater/preview_policy.json",
+          "data/theater/caption_tracks.json",
+          "tools/theater_build.py",
+          "static/theater/theater.js",
+          "tools/game_nations.py",
+          "tools/nations_build.py",
+          "docs/APPEARANCE.md"
+        ]
+      }
+    },
+    {
+      "assertion": "Appearance/CSS/partials/templates and game mechanics unchanged",
+      "result": "passed",
+      "observed": {
+        "files_compared": 37,
+        "game_data_exports_separate": true
+      }
+    },
+    {
+      "assertion": "All prior Nations source packets and clocks unchanged",
+      "result": "passed",
+      "observed": {
+        "prior_source_files": 275,
+        "changed_existing_sources": []
+      }
+    },
+    {
+      "assertion": "All511prior game quick cards exact; only two cards added",
+      "result": "passed",
+      "observed": {
+        "before": 511,
+        "after": 513,
+        "added": [
+          "confederated-salish-kootenai-tribes-us-mt",
+          "muwekma-ohlone-tribe-us-ca"
+        ]
+      }
+    },
+    {
+      "assertion": "Only four source-derived quick facts added",
+      "result": "passed",
+      "observed": {
+        "before_quick_facts": 1016,
+        "after_quick_facts": 1020
+      }
+    },
+    {
+      "assertion": "All137prior game histories/context entries exact; two added",
+      "result": "passed",
+      "observed": {
+        "before": 137,
+        "after": 139,
+        "added": [
+          "confederated-salish-kootenai-tribes-us-mt",
+          "muwekma-ohlone-tribe-us-ca"
+        ]
+      }
+    },
+    {
+      "assertion": "New game histories retain exactly seven canonical facts and source clocks",
+      "result": "passed",
+      "observed": {
+        "new_full_facts": 7,
+        "fact_ids": [
+          "confederated-salish-kootenai-tribes-us-mt-199eff83",
+          "confederated-salish-kootenai-tribes-us-mt-5a5aa658",
+          "confederated-salish-kootenai-tribes-us-mt-5f796fe1",
+          "confederated-salish-kootenai-tribes-us-mt-f24fa8bf",
+          "muwekma-ohlone-tribe-us-ca-6d5d70ab",
+          "muwekma-ohlone-tribe-us-ca-752731e6",
+          "muwekma-ohlone-tribe-us-ca-804d6586"
+        ]
+      }
+    },
+    {
+      "assertion": "Vercel JSON differs only in CSP content hashes",
+      "result": "passed",
+      "observed": {
+        "changed_header_routes": [
+          "/nations",
+          "/nations.html"
+        ]
+      }
+    }
+  ],
+  "generated_output_ready": "Parent signaled BUILDREADY:648pages513profiles1538rawfacts1536visible2held; game513cards1020quickfacts139histories. This reviewer did not run the canonical build, full suite or browser checks.",
+  "file_pins": [
+    {
+      "path": "data/nations/nations.json",
+      "bytes": 1419632,
+      "sha256": "2a95a4c32a51005e5c064ac894fb42f0893b21e8015ecc0bfbd119d47b3312fa"
+    },
+    {
+      "path": "data/nations/nations.min.json",
+      "bytes": 1052105,
+      "sha256": "2eafcded5c12d720ebfd8cf98c19520f5f965b7ef203daa4d5ce0e5306f34913"
+    },
+    {
+      "path": "data/nations/research/us_federal_directory.json",
+      "bytes": 420649,
+      "sha256": "f304e057d73179d59df83a2830b4c05acee9023554bc1a6507eaa69448751ee9"
+    },
+    {
+      "path": "data/nations/research/coverage_queue.json",
+      "bytes": 1766276,
+      "sha256": "81f750682f67cc517179a2623d4d877e1fb3d350c0c2cf94f1aef15281ea9252"
+    },
+    {
+      "path": "data/nations/research/directory_sources.json",
+      "bytes": 76059,
+      "sha256": "c65958d7d1ba12396787f09055951fcbc37e7b24767df7e0b982b61902ef4179"
+    },
+    {
+      "path": "data/nations/pathways.json",
+      "bytes": 61139,
+      "sha256": "a42979b402b6e3ec5a32d943c8a43f010ac2d2849742814b3682efd00e2c280e"
+    },
+    {
+      "path": "data/theater/films.json",
+      "bytes": 691937,
+      "sha256": "be4868a6c9346af41f4cf4bc0cef5d4643138bd523fee898b16ee181b2d8fc19"
+    },
+    {
+      "path": "data/theater/research_queue.json",
+      "bytes": 36625,
+      "sha256": "132c87e4de9855f3ec6435b8539ebb83c58f26a6bea5e566742a32b6b850a215"
+    },
+    {
+      "path": "game/nations.json",
+      "bytes": 180,
+      "sha256": "68a08c2c8fb9f6569374aad530c54b27e4541a746fad6ca0edb51c7cfab9ef3f"
+    },
+    {
+      "path": "game/history.json",
+      "bytes": 227129,
+      "sha256": "c1a8318c02535ad610a014552c250dee2f87ddf2cdcbc35ac88a3ec3cdf280fa"
+    },
+    {
+      "path": "vercel.json",
+      "bytes": 13608,
+      "sha256": "0574bf1878c5045f743cf9d94b980468a6870f6c8d42c2e66e59904ea7b186a8"
+    },
+    {
+      "path": "tools/nations/partials/nations.css",
+      "bytes": 65825,
+      "sha256": "78d6de838aab6f136cd26198213004a34db4db84ef5ae1ba685d77c498e1e8cb"
+    },
+    {
+      "path": "game/data/n-9ca338d1066ab3f33c084446e00da980.json",
+      "bytes": 281983,
+      "sha256": "9ca338d1066ab3f33c084446e00da980960696a9608eeb903e24841105b2800c"
+    },
+    {
+      "path": "game/data/n-41fd9101baf5cfdf88e76f6759407b3c.json",
+      "bytes": 281515,
+      "sha256": "41fd9101baf5cfdf88e76f6759407b3cc130e40ca92a6d5e626dfd624895639a"
+    },
+    {
+      "path": "static/nations/us-west-pacific.fabe174a.json",
+      "bytes": 68160,
+      "sha256": "fabe174a32808a943d9c97c03a9fd878e2e2060da99ba8aaba2ea88ffb7a9bf8"
+    }
+  ],
+  "person_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "limits": [
+    "Exact integration/preservation audit is not human/Nation approval, current legal authority, recognition adjudication or complete coverage.",
+    "Theater update preserves a trailer and documents a separately listed inaccessible full edition; it establishes no playback, caption quality, current access, region/account eligibility or restored provider permission.",
+    "Generated/font/hold/full-suite/browser/live publication outcomes are parent gates; this audit does not replace them.",
+    "No shared data, code or generated surface was changed by this audit; only this unique ledger was written."
+  ]
+}

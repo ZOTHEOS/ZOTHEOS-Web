@@ -1,0 +1,389 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-09",
+  "prepared_at": "2026-12-09T19:45:55.945498+00:00",
+  "status": "needs-current-complete-edition-review",
+  "review_kind": "AI-assisted bounded own-publisher/broadcaster complete-edition discovery and availability review; no publication approval",
+  "catalogue_action": "propose-context-only-update-existing-trailer",
+  "record": null,
+  "duplicate_check": {
+    "existing_catalogue_records": 247,
+    "existing_full_film_records": 34,
+    "keep_talking_existing": false,
+    "inhabitants_existing_id": "inhabitants",
+    "inhabitants_existing_viewing": "trailer",
+    "inhabitants_existing_runtime": "2m 44s",
+    "scope": "Two bounded film leads investigated; neither adds a title or changes an existing edition/player/source clock."
+  },
+  "leads": [
+    {
+      "title": "Keep Talking",
+      "status": "needs-current-viewing-edition",
+      "producer_source": "https://kartemquin.org/film/keep-talking/",
+      "producer_context": "Kartemquin identifies a2017co-production,80-minute runtime and KarenLynnWeinberg as director/producer. The listing describes KodiakAlutiiq language revitalization; dated fluent-speaker numbers and named participants’ sensitive personal histories are not imported.",
+      "viewing_destination": "https://vimeo.com/ondemand/keeptalking",
+      "measured_outcome": "The exact producer-linked destination returned302to/ondemand/ended with zero body bytes; no full-current-offer, price, captions, region/account access or playback approval.",
+      "broadcaster_limit": "WETA show-page HTML does not establish a selected complete episode. A general Passport promotion is not a film-specific access finding.",
+      "next": "Locate a resolving permissible rights-holder complete edition before adding this absent title. No VMM/Gumroad/NFB/Reciprocity material was fetched or reused."
+    },
+    {
+      "title": "Inhabitants",
+      "existing_id": "inhabitants",
+      "status": "full-edition-upgrade-deferred",
+      "filmmaker_sources": [
+        "https://www.inhabitantsfilm.com/",
+        "https://www.inhabitantsfilm.com/about"
+      ],
+      "broadcaster_source": "https://www.trtworld.com/video/18271426",
+      "edition_scope": "TRTWorld lists a53-minute Storyteller FullFilm edition, distinct from the existing2m44strailer and from any original feature-length cut. Duration metadata is not actual viewing.",
+      "broadcaster_primary_pointer": "The retained desktop/mobile primary media pointer is video/youtube with the exact O7YHinymu6s ID. Other suggested-video HLS pointers do not establish this film’s availability. An original direct-media asset reference was not requested or published.",
+      "provider_outcome": "The exact linked YouTube oEmbed endpoint returned403. A separate preplanned public watch-page read returned200with LOGIN_REQUIRED/Privatevideo and no videoDetails/caption/thumbnail fields. Neither response is permission or successful playback; no further provider reads, retries, account entry or media requests followed.",
+      "perspective_scope": "Fresh ownAbout supports the existing TribalAdvisoryBoard and named filmmaker/producer credits. No new enrollment, universal representation, community endorsement, current program effectiveness or film-wide content review inferred.",
+      "next": "Keep existing stableID,trailer player/metadata and October16source clocks unchanged. Resolve a current public authorized complete edition before a full-film upgrade; no duplicate title or full-film count change."
+    }
+  ],
+  "evidence_locators": [
+    {
+      "receipt": "kartemquin-film-canonical",
+      "source_url": "https://kartemquin.org/film/keep-talking/",
+      "public_observation": "Producer lists Keep Talking,2017,80minutes and KarenLynnWeinberg as director/producer; WatchtheFilm points to the exact VimeoOnDemand URL. These are listing observations, not successful access.",
+      "short_anchor": "Watch the Film"
+    },
+    {
+      "receipt": "vimeo-demand",
+      "source_url": "https://vimeo.com/ondemand/keeptalking",
+      "public_observation": "Measured302with zero response-body bytes and Location https://vimeo.com/ondemand/ended. The Location is not a current film offer or a diagnosed reason for withdrawal."
+    },
+    {
+      "receipt": "trt-film",
+      "source_url": "https://www.trtworld.com/video/18271426",
+      "public_observation": "Own broadcaster page labels Inhabitants as FullFilm, shows53:00 and JSON-LD PT53M, and links exact YouTube O7YHinymu6s. Its publication field is April24,2025; this is not established as original feature release or YouTube upload date.",
+      "short_anchor": "Inhabitants | Storyteller | Full Film"
+    },
+    {
+      "receipt": "youtube-watch",
+      "source_url": "https://www.youtube.com/watch?v=O7YHinymu6s",
+      "public_observation": "Retained public page response has playabilityStatus LOGIN_REQUIRED and reason Privatevideo; videoDetails,captions and thumbnail metadata absent. No login or media request followed.",
+      "short_anchor": "Private video"
+    }
+  ],
+  "receipts": [
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-about.receipt.json",
+      "url": "https://www.inhabitantsfilm.com/about",
+      "final_url": "https://www.inhabitantsfilm.com/about",
+      "retrieved_at": "2026-12-09T19:41:42.364454+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 179224,
+      "sha256": "a4e86e8317f3213806db809f130a7a74154bfbfc9b6330f2325b1a49bd145cea",
+      "content_type": "text/html;charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/inhabitants-about.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-home.receipt.json",
+      "url": "https://www.inhabitantsfilm.com/",
+      "final_url": "https://www.inhabitantsfilm.com/",
+      "retrieved_at": "2026-12-09T19:40:38.789024+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 153033,
+      "sha256": "b1170e30b89e4d596c97246d7930aa4ac74dd5994fc99b3e7a4d250b153217a1",
+      "content_type": "text/html;charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/inhabitants-home.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film-canonical.receipt.json",
+      "url": "https://kartemquin.org/film/keep-talking/",
+      "final_url": "https://kartemquin.org/film/keep-talking/",
+      "retrieved_at": "2026-12-09T19:38:35.459691+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 45054,
+      "sha256": "eb97c2a2c3125d77edff5c4c00635cce813275ea4a75880369b80099148b102c",
+      "content_type": "text/html; charset=UTF-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/kartemquin-film-canonical.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film.receipt.json",
+      "url": "https://kartemquin.org/films/keep-talking/",
+      "final_url": "https://kartemquin.org/films/keep-talking/",
+      "retrieved_at": "2026-12-09T19:38:21.458397+00:00",
+      "retrieval_method": "http",
+      "http_status": 301,
+      "body_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_type": "text/html; charset=UTF-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/kartemquin-film.body.html",
+      "location": "https://kartemquin.org/film/keep-talking/"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-film.receipt.json",
+      "url": "https://www.trtworld.com/video/18271426",
+      "final_url": "https://www.trtworld.com/video/18271426",
+      "retrieved_at": "2026-12-09T19:40:39.395310+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 535314,
+      "sha256": "c41db552fcc70a566752b3e972314ffd4ee16dd1227a7e70e0ab0c5c4901f5ae",
+      "content_type": "text/html; charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/trt-film.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-terms.receipt.json",
+      "url": "https://www.trtworld.com/terms",
+      "final_url": "https://www.trtworld.com/terms",
+      "retrieved_at": "2026-12-09T19:41:41.195714+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 389699,
+      "sha256": "a9c175f4afc0d650c3832157ba2069e30b5fc71ec2e1822333f808cf02903b61",
+      "content_type": "text/html; charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/trt-terms.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-demand.receipt.json",
+      "url": "https://vimeo.com/ondemand/keeptalking",
+      "final_url": "https://vimeo.com/ondemand/keeptalking",
+      "retrieved_at": "2026-12-09T19:39:33.468372+00:00",
+      "retrieval_method": "http",
+      "http_status": 302,
+      "body_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "content_type": "text/html; charset=UTF-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/vimeo-demand.body.html",
+      "location": "https://vimeo.com/ondemand/ended"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-show.receipt.json",
+      "url": "https://weta.org/watch/shows/keep-talking",
+      "final_url": "https://weta.org/watch/shows/keep-talking",
+      "retrieved_at": "2026-12-09T19:38:22.006216+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 75621,
+      "sha256": "863dd8e24ac2f3a6fdd860fbb74ed37d6749e2a56d5b9e71ab074a3dbef19eb6",
+      "content_type": "text/html; charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/weta-show.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-terms.receipt.json",
+      "url": "https://weta.org/terms",
+      "final_url": "https://weta.org/terms",
+      "retrieved_at": "2026-12-09T19:38:52.532733+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 61136,
+      "sha256": "49a5acd2b526bbd9eda9888da8fbacb72f996922d959066515b5822d3b551ce6",
+      "content_type": "text/html; charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/weta-terms.body.html"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-oembed.receipt.json",
+      "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DO7YHinymu6s&format=json",
+      "final_url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DO7YHinymu6s&format=json",
+      "retrieved_at": "2026-12-09T19:42:41.668837+00:00",
+      "retrieval_method": "http",
+      "http_status": 403,
+      "body_bytes": 9,
+      "sha256": "78342a0905a72ce44da083dcb5d23b8ea0c16992ba2a82eece97e033d76ba3d3",
+      "content_type": "application/json; charset=UTF-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/youtube-oembed.body.json"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-watch.receipt.json",
+      "url": "https://www.youtube.com/watch?v=O7YHinymu6s",
+      "final_url": "https://www.youtube.com/watch?v=O7YHinymu6s",
+      "retrieved_at": "2026-12-09T19:42:45.062155+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 954850,
+      "sha256": "914eca7c763b143decc22fb77c72c824209b331be4fead1c689e94848c3e01e3",
+      "content_type": "text/html; charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/youtube-watch.body.html"
+    }
+  ],
+  "robots": [
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-robots.receipt.json",
+      "url": "https://www.inhabitantsfilm.com/robots.txt",
+      "final_url": "https://www.inhabitantsfilm.com/robots.txt",
+      "retrieved_at": "2026-12-09T19:40:22.693115+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 1514,
+      "sha256": "904a675699ad12f34baa4a0e3e9d1029736617f9116dc286b92810c383c8c9ba",
+      "content_type": "text/plain;charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/inhabitants-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-robots.receipt.json",
+      "url": "https://kartemquin.org/robots.txt",
+      "final_url": "https://kartemquin.org/robots.txt",
+      "retrieved_at": "2026-12-09T19:38:03.431543+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 172,
+      "sha256": "df4434d7a530ee65732235cbe89480d45eff920417f9a717d9754a1f865d90a0",
+      "content_type": "text/plain; charset=utf-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/kartemquin-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-robots.receipt.json",
+      "url": "https://www.trtworld.com/robots.txt",
+      "final_url": "https://www.trtworld.com/robots.txt",
+      "retrieved_at": "2026-12-09T19:40:23.049121+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 578,
+      "sha256": "fb0415e67468d835202a094e4f64bf2719bed725c4887ecf16fc92413e88b67d",
+      "content_type": "text/plain",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/trt-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-robots.receipt.json",
+      "url": "https://vimeo.com/robots.txt",
+      "final_url": "https://vimeo.com/robots.txt",
+      "retrieved_at": "2026-12-09T19:39:21.362300+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 30242,
+      "sha256": "b076c41a641a33acc075b9275c9edb0cb100308adcf93a9ee4ca326a005b81a9",
+      "content_type": "text/plain;charset=UTF-8",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/vimeo-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-robots.receipt.json",
+      "url": "https://weta.org/robots.txt",
+      "final_url": "https://weta.org/robots.txt",
+      "retrieved_at": "2026-12-09T19:38:03.932338+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 2141,
+      "sha256": "8e8cb58d810473a52cce903be5ffb73d948eef981bbd101cffbf8dc2c02fcf4e",
+      "content_type": "text/plain",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/weta-robots.body.txt"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-robots.receipt.json",
+      "url": "https://www.youtube.com/robots.txt",
+      "final_url": "https://www.youtube.com/robots.txt",
+      "retrieved_at": "2026-12-09T19:42:21.713586+00:00",
+      "retrieval_method": "http",
+      "http_status": 200,
+      "body_bytes": 792,
+      "sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f",
+      "content_type": "text/plain",
+      "capture_retention": "Full body retained in local temporary review files only, excluded from publication.",
+      "local_capture": "steward-local-theater-1209/youtube-robots.body.txt"
+    }
+  ],
+  "policy_review": [
+    {
+      "publisher": "Vimeo",
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-robots.receipt.json",
+      "scope": "The measured path rules allow /ondemand/keeptalking for the declared research agent and ChatGPT-User with a2second crawl-delay. The leading comments separately restrict automated/user-content collection while mentioning approved services and select AIassistants. That prose scope is not resolved here and is not labeled a blanket ban on all factual research.",
+      "short_exact_anchor": "Access to user-generated content, including videos, user profiles, comments, and metadata,",
+      "action": "No further Vimeo source,profile,metadata,terms or media requests after the notice/output and302outcome. Parent must independently review scope before future additions relying on it.",
+      "protocol_limit": "The demand request was issued after a path-parser allow check in the same tool block that first surfaced the robots prose notice for semantic review. Its response was302with zero body bytes. Do not call this a completed permission review; no film content/metadata was approved from that request."
+    },
+    {
+      "publisher": "TRTWorld",
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-terms.receipt.json",
+      "scope": "Actual Terms1.4 reserve protected performances/works and3.5 addresses automatic-program server overload. No general scraping clause was found in this bounded review; generic copyright is not treated as proof that original factual metadata review or ordinary linking is prohibited. No TRT media/art/quotation or embedded player is proposed.",
+      "short_exact_anchor": "The performances and/or works with reserved rights",
+      "action": "Availability failure independently prevents the upgrade; no general rights or source-policy conclusion is made about existing records."
+    },
+    {
+      "publisher": "WETA",
+      "receipt": "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-terms.receipt.json",
+      "scope": "Actual public terms discuss personal use and applicable intellectual-property law; no automated collection clause was found in the read text. No WETA creative material or player is reproduced."
+    }
+  ],
+  "crawl_policy": {
+    "user_agent": "ZOTHEOSResearch/1.0 (+https://zotheos.org)",
+    "pacing": "At least3.15seconds after each completed same-origin response; measured receipt clocks retained. Robots requested before public pages; path rules checked for research agent and ChatGPT-User.",
+    "redirects": "Kartemquin plural /films path returned301to same-host singular /film canonical path, then canonical200. The Vimeo302destination was not followed.",
+    "limits": "No VMM,NFB,Reciprocity,Gumroad or FrameXsource requests; no proxy/session/access bypass, movie/caption/image body, accounts, forms, purchases, donations or outreach.",
+    "measured_same_origin_minimum_seconds": {
+      "www.inhabitantsfilm.com": 16.095909,
+      "kartemquin.org": 14.001294,
+      "www.trtworld.com": 16.346189,
+      "vimeo.com": 12.106072,
+      "weta.org": 18.073878,
+      "www.youtube.com": 3.393318
+    }
+  },
+  "thumbnail_review": {
+    "action": "No new thumbnail, thumbnailHEAD or image body read. Exact linked private YouTube page supplied no public thumbnailmetadata; broadcaster/producer art was not approved for display. Existing Inhabitants trailer thumbnail remains unchanged.",
+    "media_scope": "Only HTML,JSON,text and robots bodies captured; direct media pointers were never requested."
+  },
+  "source_pins": {
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-about.receipt.json": "fb2094d14cd602a0e2a2a7d2da5926e681bb306566edfc7ed56d7f8dea88c082",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-home.receipt.json": "68a610db25aee3cbd73a1bdd2e4abbcc1e4e2f494b39fdf8c9caff1db0e841d5",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-inhabitants-robots.receipt.json": "eca65f4b41425c86423061281b8f348014c0b5889a5d1909857a7437ced0fd63",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film-canonical.receipt.json": "24fa3f746d2e89fb825a1dbb9331852dec0c79bec2bbf108c33124d5a2c93b59",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-film.receipt.json": "af97e6c477971304f6c115724b357408c3cb4c378410bbd543764f9cf4956e18",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-kartemquin-robots.receipt.json": "5ceb1137dc2a7405ee5cceeb10dcd715d16dd30eb4cd02d5b5a492d28d3830f8",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-film.receipt.json": "b18a24e0487937641d35b46f458337523278d02b5c714df45f72d2b500595f7e",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-robots.receipt.json": "970850ea8b149ae0ec69c55aae066d4207659094ec706a69a71f652f69f9186e",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-trt-terms.receipt.json": "d7f09beeac6cdaaae441a938379ef283046b701cb8186d564cfd3f00983725b4",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-demand.receipt.json": "7bcf92e0a6f6cbc0a1bb0c25640ec84b0f7e54e606c8dcc03a98d6d5b9f6562e",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-vimeo-robots.receipt.json": "22baf5e5ae716a792bf2942b749be5a3dd8fa4f4295a0e776a2ea4ad91e42cc1",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-robots.receipt.json": "168ccbd635664c96eaeef3e78aa212ec5a0013897217969ebdb05369eedae78a",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-show.receipt.json": "691d20d3de34ef916839718a4127ec7a6290283bb2ba0238adb51781af57657b",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-weta-terms.receipt.json": "3e43b8ebf9a3eaf620c07c6f6ec10725eca7fb08222edf6b0e83224e83f87b20",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-oembed.receipt.json": "9bda2ec3d52488d2e78dc492c6a95f12a065d1054cc2bc16734c98a6acb40712",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-robots.receipt.json": "be8c593b60cc0384bea0768a758cca57c67c6ddd6799b0fd699c5ea88f8a1b59",
+    "data/theater/research/batches/2026-12-09-keep-talking-inhabitants-youtube-watch.receipt.json": "cdba1c241a6b0ce32fe02ca08b0eb299bded709a286fb462521cafb94c1234ae",
+    "data/theater/research/batches/2026-12-09-inhabitants-context-candidate.json": "b5b049c2be0d6172824fb698679a174c081730562c58b6f8e92b7506263f4b13"
+  },
+  "capture_policy": "Full bodies, anonymous page/player/client state and local scripts remain local temporary review files only, excluded from publication. Public files retain measured receipts, short evidence and original limited summaries; no raw provider/player properties or direct-media URLs.",
+  "pending": [
+    "Independent parent review of exact retained sources/robots/terms, proposed metadata-only candidate and preserved-field/source-prefix equality before applying.",
+    "Resolve current authorized complete editions and Vimeo notice scope before using unresolved sources or upgrading the existing trailer.",
+    "Actual audiovisual playback, selected-cut equivalence, caption availability/quality, regional/account/physical-device access remain unverified."
+  ],
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "builder_validation": {
+    "method": "In-memory theater_build.validate on exact actual247-recordcatalogue with the single proposed replacement. No render/build or shared data write.",
+    "result": "passed",
+    "checked_at": "2026-12-09T19:47:22.167668+00:00",
+    "scope": "Schema validation does not establish playback, access rights or factual source approval."
+  },
+  "prepared_at_metadata_proposal": "2026-12-09T19:46:56.205572+00:00",
+  "candidate_record": "data/theater/research/batches/2026-12-09-inhabitants-context-candidate.json",
+  "candidate_sha256": "b5b049c2be0d6172824fb698679a174c081730562c58b6f8e92b7506263f4b13",
+  "proposed_change_contract": {
+    "stable_id": "inhabitants",
+    "allowed_changed_fields": [
+      "availability",
+      "sources",
+      "year_scope"
+    ],
+    "old_source_prefix_count": 3,
+    "added_source_entries": [
+      "https://www.trtworld.com/video/18271426",
+      "https://www.youtube.com/watch?v=O7YHinymu6s"
+    ],
+    "preserved": "Every existing field except availability and sources remains equal as a JSON value; year_scope is added. All three old source objects remain exact and ordered before two dated factual availability observations. Existing2m44strailer/playerIDs/thumbnail/credits/synopsis/topics/watchURL/yearnull and all oldchecks remain untouched. No full-film upgrade or count change.",
+    "access_limit": "A different broadcaster edition is not silently substituted into the selected trailer. No currently accessible complete edition, new player or playback/caption claim."
+  }
+}

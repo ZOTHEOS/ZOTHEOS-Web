@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "review_started_at": "2026-12-09T20:00:10.089978+00:00",
+  "behavior_checks_finished_at": "2026-12-09T20:00:25.345512+00:00",
+  "reviewed_at": "2026-12-09T20:04:35.753616+00:00",
+  "reviewer": "ZOTHEOS independent AI-assisted browser reviewer /root/cskt_1209",
+  "review_kind": "Actual generated desktop/mobile profile and inclusive-search review, private Council planning example and scoped Theater edition regression with settled visual critique",
+  "status": "approved-with-stated-test-limits",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "browser": "158.0.8127.108",
+  "execution_environment": {
+    "files": "Current generated local repository files served at https://zotheos.org URLs through an isolated Playwright Chrome route fixture. No local server or workstation service started.",
+    "headers": "Actual vercel.json route headers, including page CSP, applied to matched routes.",
+    "viewports": [
+      [
+        1440,
+        900
+      ],
+      [
+        390,
+        844
+      ],
+      [
+        320,
+        844
+      ]
+    ],
+    "device_scale_factor": 1,
+    "reduced_motion": "reduce",
+    "offsite_requests": "All intercepted and aborted. No remote media/thumbnail response was fetched or displayed.",
+    "offsite_requests_aborted": 99,
+    "offsite_origins_aborted": [
+      "https://assets.nfbcdn.ca",
+      "https://i.vimeocdn.com",
+      "https://i.ytimg.com",
+      "https://image.pbs.org",
+      "https://player.vimeo.com"
+    ],
+    "javascript_page_exceptions": [],
+    "csp_violations": [],
+    "local_404s": []
+  },
+  "page_viewport_checks": 18,
+  "checked_pages": [
+    "nations.html",
+    "nations/directory.html",
+    "nations/confederated-salish-kootenai-tribes-us-mt.html",
+    "nations/muwekma-ohlone-tribe-us-ca.html",
+    "nations/paths-to-action.html",
+    "theater.html"
+  ],
+  "checks": [
+    {
+      "page": "Nations hub",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": [
+        {
+          "query": "Confederated Salish and Kootenai Tribes",
+          "href": "/nations/confederated-salish-kootenai-tribes-us-mt"
+        },
+        {
+          "query": "Muwekma Ohlone Tribe",
+          "href": "/nations/muwekma-ohlone-tribe-us-ca"
+        },
+        {
+          "query": "Muwekma Ohlone Tribe of the San Francisco Bay Area",
+          "href": "/nations/muwekma-ohlone-tribe-us-ca"
+        }
+      ],
+      "layout": {
+        "inner": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Directory",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": "Exact federal CSKT label focuses and links to its distinct profile; no Muwekma federal profile link exists.",
+      "layout": {
+        "inner": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "confederated-salish-kootenai-tribes-us-mt",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": "Exact facts, sources, aliases, own URL, semantic/friendly Dec9 dates, keyboard Facts navigation, atomic date units and 44px source/correction links.",
+      "date_units": 4,
+      "touch_targets": 8,
+      "layout": {
+        "inner": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "muwekma-ohlone-tribe-us-ca",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": "Exact facts, sources, aliases, own URL, semantic/friendly Dec9 dates, keyboard Facts navigation, atomic date units and 44px source/correction links.",
+      "date_units": 3,
+      "touch_targets": 6,
+      "layout": {
+        "inner": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Paths To Action",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": "Exact CSKT source fact/citation, three reader-controlled private preparation steps, current-Council-rules and capability boundaries, native blank-brief link and no submitted form.",
+      "layout": {
+        "inner": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": {
+        "width": 1440,
+        "height": 900
+      },
+      "checks": "Inhabitants stays a 2m44s Vimeo trailer; year-null hidden, scoped full-edition/private-video note appears in card and selected story, 3old+2new source clocks, 247records/34full and actual type filters. Private YouTube ID never mounted.",
+      "source_dates": [
+        "2026-10-16",
+        "2026-10-16",
+        "2026-10-16",
+        "2026-12-09",
+        "2026-12-09"
+      ],
+      "iframe_sources": [
+        "https://player.vimeo.com/video/553983264?autoplay=0&dnt=1&title=0&byline=0&portrait=0&playsinline=1"
+      ],
+      "layout": {
+        "inner": 1440,
+        "scroll": 1440,
+        "body": 1440
+      }
+    },
+    {
+      "page": "Nations hub",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": [
+        {
+          "query": "Confederated Salish and Kootenai Tribes",
+          "href": "/nations/confederated-salish-kootenai-tribes-us-mt"
+        },
+        {
+          "query": "Muwekma Ohlone Tribe",
+          "href": "/nations/muwekma-ohlone-tribe-us-ca"
+        },
+        {
+          "query": "Muwekma Ohlone Tribe of the San Francisco Bay Area",
+          "href": "/nations/muwekma-ohlone-tribe-us-ca"
+        }
+      ],
+      "layout": {
+        "inner": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Directory",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": "Exact federal CSKT label focuses and links to its distinct profile; no Muwekma federal profile link exists.",
+      "layout": {
+        "inner": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "confederated-salish-kootenai-tribes-us-mt",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": "Exact facts, sources, aliases, own URL, semantic/friendly Dec9 dates, keyboard Facts navigation, atomic date units and 44px source/correction links.",
+      "date_units": 4,
+      "touch_targets": 8,
+      "layout": {
+        "inner": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "muwekma-ohlone-tribe-us-ca",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": "Exact facts, sources, aliases, own URL, semantic/friendly Dec9 dates, keyboard Facts navigation, atomic date units and 44px source/correction links.",
+      "date_units": 3,
+      "touch_targets": 6,
+      "layout": {
+        "inner": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Paths To Action",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": "Exact CSKT source fact/citation, three reader-controlled private preparation steps, current-Council-rules and capability boundaries, native blank-brief link and no submitted form.",
+      "layout": {
+        "inner": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "checks": "Inhabitants stays a 2m44s Vimeo trailer; year-null hidden, scoped full-edition/private-video note appears in card and selected story, 3old+2new source clocks, 247records/34full and actual type filters. Private YouTube ID never mounted.",
+      "source_dates": [
+        "2026-10-16",
+        "2026-10-16",
+        "2026-10-16",
+        "2026-12-09",
+        "2026-12-09"
+      ],
+      "iframe_sources": [
+        "https://player.vimeo.com/video/553983264?autoplay=0&dnt=1&title=0&byline=0&portrait=0&playsinline=1"
+      ],
+      "layout": {
+        "inner": 390,
+        "scroll": 390,
+        "body": 390
+      }
+    },
+    {
+      "page": "Nations hub",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "checks": [
+        {
+          "query": "Confederated Salish and Kootenai Tribes",
+          "href": "/nations/confederated-salish-kootenai-tribes-us-mt"
+        },
+        {
+          "query": "Muwekma Ohlone Tribe",
+          "href": "/nations/muwekma-ohlone-tribe-us-ca"
+        },
+        {
+          "query": "Muwekma Ohlone Tribe of the San Francisco Bay Area",
+          "href": "/nations/muwekma-ohlone-tribe-us-ca"
+        }
+      ],
+      "layout": {
+        "inner": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "Directory",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "checks": "Exact federal CSKT label focuses and links to its distinct profile; no Muwekma federal profile link exists.",
+      "layout": {
+        "inner": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "confederated-salish-kootenai-tribes-us-mt",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "checks": "Exact facts, sources, aliases, own URL, semantic/friendly Dec9 dates, keyboard Facts navigation, atomic date units and 44px source/correction links.",
+      "date_units": 4,
+      "touch_targets": 8,
+      "layout": {
+        "inner": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "muwekma-ohlone-tribe-us-ca",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "checks": "Exact facts, sources, aliases, own URL, semantic/friendly Dec9 dates, keyboard Facts navigation, atomic date units and 44px source/correction links.",
+      "date_units": 3,
+      "touch_targets": 6,
+      "layout": {
+        "inner": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "Paths To Action",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "checks": "Exact CSKT source fact/citation, three reader-controlled private preparation steps, current-Council-rules and capability boundaries, native blank-brief link and no submitted form.",
+      "layout": {
+        "inner": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    },
+    {
+      "page": "Theater",
+      "viewport": {
+        "width": 320,
+        "height": 844
+      },
+      "checks": "Inhabitants stays a 2m44s Vimeo trailer; year-null hidden, scoped full-edition/private-video note appears in card and selected story, 3old+2new source clocks, 247records/34full and actual type filters. Private YouTube ID never mounted.",
+      "source_dates": [
+        "2026-10-16",
+        "2026-10-16",
+        "2026-10-16",
+        "2026-12-09",
+        "2026-12-09"
+      ],
+      "iframe_sources": [
+        "https://player.vimeo.com/video/553983264?autoplay=0&dnt=1&title=0&byline=0&portrait=0&playsinline=1"
+      ],
+      "layout": {
+        "inner": 320,
+        "scroll": 320,
+        "body": 320
+      }
+    }
+  ],
+  "citation_date_checks": {
+    "profile_date_units_measured": 21,
+    "profile_source_or_correction_targets_measured": 42,
+    "method": "Actual Range text line boxes remain on one vertical line; computed inline-block/nowrap and inside-viewport bounds checked. All measured profile source/correction anchors retain at least44 CSS-pixel height.",
+    "limit": "These measurements cover the seven visible profile facts at the three viewports, not every date/title/control across the website."
+  },
+  "visual_critique": {
+    "method": "Ten final actual PNGs opened with view_image after fonts resolved and settling. Twelve image inspections total, including two initial long-element Paths captures that were replaced by ordinary viewport captures. No screenshot bytes or hashes are public pins.",
+    "final_images_reviewed": 10,
+    "total_image_inspections": 12,
+    "coverage": {
+      "new_profiles": {
+        "pages": [
+          "confederated-salish-kootenai-tribes-us-mt",
+          "muwekma-ohlone-tribe-us-ca"
+        ],
+        "widths": [
+          1440,
+          390
+        ],
+        "count": 4,
+        "capture": "Full page"
+      },
+      "Paths_Council_example": {
+        "widths": [
+          1440,
+          390
+        ],
+        "count": 4,
+        "capture": "Ordinary desktop and phone source/practice views plus two phone middle/boundary views"
+      },
+      "Theater_Inhabitants_notes": {
+        "widths": [
+          1440,
+          390
+        ],
+        "count": 2,
+        "capture": "Selected-story note viewport, not provider imagery or whole-page film review"
+      }
+    },
+    "findings": [
+      "Both profile names remain complete and upright; full own/federal aliases, location descriptions, source credits and seven exact facts remain readable on desktop and phone.",
+      "The CSKT Council fact, three private preparation steps and capability boundary remain visibly distinct. Ordinary phone scroll views show the complete middle steps, offline/no-submission boundary, reflection and blank-brief link.",
+      "Inhabitants remains an Official Trailer with 2m44s runtime; the note clearly separates the unverified original year, 53-minute TRT listing, 2025 publication and December9 private-video observation. The selected ready frame remains the legacy Vimeo553983264 trailer.",
+      "No blocking clipping, horizontal overflow or overlapping text observed in the final reviewed views. Existing mobile metadata and long footer copy are dense but readable."
+    ],
+    "nonblocking_followup": "Source/correction metadata and footer text remain visually dense on narrow screens; this review does not claim a redesign of all citations or footer content.",
+    "capture_recheck": {
+      "finished_at": "2026-12-09T20:02:34.631974+00:00",
+      "method": "The initial two Paths element screenshots contained the sticky header within a long stitched element capture. Replaced them with ordinary viewport screenshots at the actual page scroll positions and inspected two additional phone middle/boundary views. No DOM styling or production source was changed.",
+      "cause": "Not established beyond the observed element-capture interaction; no site defect inferred."
+    }
+  },
+  "harness_corrections": [
+    "The first attempt assumed raw canonical fact-array order. The renderer legitimately changes display order, so the final harness matches each exact fact text to its own citation/date; no site source was changed.",
+    "An initial check asked innerText from a catalogue card hidden by current paging/filter state. Final checks separately verify stored DOM note text and then require exact visible text after the actual search/type-filter and keyboard Details interaction. No production change was made."
+  ],
+  "blocking_issues": [],
+  "source_pins": {
+    "data/nations/nations.json": "2a95a4c32a51005e5c064ac894fb42f0893b21e8015ecc0bfbd119d47b3312fa",
+    "data/nations/pathways.json": "a42979b402b6e3ec5a32d943c8a43f010ac2d2849742814b3682efd00e2c280e",
+    "data/theater/films.json": "be4868a6c9346af41f4cf4bc0cef5d4643138bd523fee898b16ee181b2d8fc19",
+    "nations.html": "f9e6c266a27f92054899920eeee9ac4291cc4d506967e06c50f5e2f61706e7af",
+    "nations/directory.html": "fb805ed37e88d9dbd744f5748467e073b096492062640709896c00ca999d93e7",
+    "nations/paths-to-action.html": "41f3298ec372845febaf1e3c98aba0e77e9e0f77ca8a803228bf1fa861ea4de8",
+    "theater.html": "d6ad2f2ac66d5d47cfb67957d387f652b24cbfd68d0b78434abca3dc750bd8f5",
+    "vercel.json": "0574bf1878c5045f743cf9d94b980468a6870f6c8d42c2e66e59904ea7b186a8",
+    "nations/confederated-salish-kootenai-tribes-us-mt.html": "452b34c04f963d794e200d4f29f3beda235bb2ac7475b696c66950e85c5a0213",
+    "nations/muwekma-ohlone-tribe-us-ca.html": "b228f25d8fb4f4f3f057abdb8dc2f846f902818d98e6059f1b2fd243f17baab0",
+    "static/nations/nations.e5b4c6f9.css": "e5b4c6f9060eb5b78952e73d59515d5972b6229f55c312457d2a94a6b57b8eb6"
+  },
+  "test_limits": [
+    "Exact local generated files and real configured headers, default appearance, reduced motion and CSS viewport emulation only. Other themes/motion modes, physical devices and assistive-technology conformance are not newly certified.",
+    "All provider requests were aborted. Gray/unloaded provider regions and connection text in the fixture do not establish remote thumbnails, actual trailer playback, captions, geographic/account access or full-film availability.",
+    "The private YouTube edition was never mounted. All three observed iframe URLs remain player.vimeo.com/video/553983264 with autoplay=0 and playsinline=1; Play was not pressed.",
+    "Council/form source links were not activated externally, no request or purchase was submitted, and preparation does not establish eligibility or acceptance.",
+    "Live deployed Vercel bytes and headers remain the parent publication lane. AI-run review does not imply human display approval or Nation endorsement."
+  ],
+  "temporary_cleanup": {
+    "owned_directory": "steward-local-browser-1209",
+    "files_removed": 13,
+    "includes": "Two local QA/recheck scripts, one result JSON and ten final inspected PNGs; initial Paths captures were overwritten by ordinary-viewport rechecks."
+  }
+}

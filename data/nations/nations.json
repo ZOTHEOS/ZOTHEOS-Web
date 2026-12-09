@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "generated": "2026-12-07",
-  "count": 511,
-  "facts": 1531,
+  "generated": "2026-12-09",
+  "count": 513,
+  "facts": 1538,
   "regions": {
     "africa": 41,
     "alaska-hawaii-pacific-us": 23,
@@ -18,7 +18,7 @@
     "oceania": 46,
     "us-east-southeast": 44,
     "us-plains-midwest": 44,
-    "us-west-pacific": 53
+    "us-west-pacific": 55
   },
   "nations": [
     {
@@ -33670,6 +33670,153 @@
           "status": "verified",
           "checked": "2026-12-06",
           "last_verified": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "confederated-salish-kootenai-tribes-us-mt",
+      "region": "us-west-pacific",
+      "name": "Confederated Salish and Kootenai Tribes",
+      "also": [
+        "Confederated Salish and Kootenai Tribes of the Flathead Reservation",
+        "CSKT"
+      ],
+      "pronounce": null,
+      "lands": "Flathead Indian Reservation in northwestern Montana, United States",
+      "countries": [
+        "US"
+      ],
+      "official_url": "https://cskt.org/",
+      "name_source_url": "https://cskt.org/our-story/",
+      "facts": [
+        {
+          "id": "confederated-salish-kootenai-tribes-us-mt-5a5aa658",
+          "text": "The Confederated Salish and Kootenai Tribes (CSKT) describe a union of Bitterroot Salish, Upper Pend d’Oreille and Kootenai.",
+          "kind": "governance",
+          "as_of": null,
+          "source": {
+            "title": "Who We Are",
+            "publisher": "Confederated Salish and Kootenai Tribes",
+            "url": "https://cskt.org/our-story/",
+            "accessed": "2026-12-09"
+          },
+          "evidence": "union of three distinct tribal nations",
+          "status": "verified",
+          "checked": "2026-12-09",
+          "last_verified": "2026-12-09"
+        },
+        {
+          "id": "confederated-salish-kootenai-tribes-us-mt-5f796fe1",
+          "text": "CSKT’s history dates the Flathead Reservation’s establishment to the Hellgate Treaty of 1855.",
+          "kind": "history",
+          "as_of": "1855",
+          "source": {
+            "title": "Who We Are",
+            "publisher": "Confederated Salish and Kootenai Tribes",
+            "url": "https://cskt.org/our-story/",
+            "accessed": "2026-12-09"
+          },
+          "evidence": "The Hellgate Treaty of 1855 established the Flathead Reservation",
+          "status": "verified",
+          "checked": "2026-12-09",
+          "last_verified": "2026-12-09"
+        },
+        {
+          "id": "confederated-salish-kootenai-tribes-us-mt-199eff83",
+          "text": "The Séliš-Ql̓ispé Culture Committee states a mission to preserve the culture, language and history of its ancestors.",
+          "kind": "language",
+          "as_of": null,
+          "source": {
+            "title": "Séliš-Ql̓ispé Culture Committee",
+            "publisher": "Confederated Salish and Kootenai Tribes",
+            "url": "https://cskt.org/sqcc/",
+            "accessed": "2026-12-09"
+          },
+          "evidence": "To preserve, protect, and perpetuate the culture",
+          "status": "verified",
+          "checked": "2026-12-09",
+          "last_verified": "2026-12-09"
+        },
+        {
+          "id": "confederated-salish-kootenai-tribes-us-mt-f24fa8bf",
+          "text": "CSKT’s Council page links a form for requesting an item on the Tribal Council agenda.",
+          "kind": "governance",
+          "as_of": null,
+          "source": {
+            "title": "Tribal Council",
+            "publisher": "Confederated Salish and Kootenai Tribes",
+            "url": "https://cskt.org/tribal-council/",
+            "accessed": "2026-12-09"
+          },
+          "evidence": "Council Agenda Request Form",
+          "status": "verified",
+          "checked": "2026-12-09",
+          "last_verified": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "muwekma-ohlone-tribe-us-ca",
+      "region": "us-west-pacific",
+      "name": "Muwekma Ohlone Tribe",
+      "also": [
+        "Muwekma Ohlone Tribe of the San Francisco Bay Area"
+      ],
+      "pronounce": null,
+      "lands": "San Francisco Bay Area, California, United States",
+      "countries": [
+        "US"
+      ],
+      "official_url": "https://www.muwekma.org/",
+      "name_source_url": "https://www.muwekma.org/",
+      "facts": [
+        {
+          "id": "muwekma-ohlone-tribe-us-ca-752731e6",
+          "text": "The Tribe’s language page dates establishment of its language committee to 2002.",
+          "kind": "history",
+          "as_of": "2002",
+          "source": {
+            "title": "Chochenyo Language Revitalization",
+            "publisher": "Muwekma Ohlone Tribe",
+            "url": "https://www.muwekma.org/language-revitalization.html",
+            "accessed": "2026-12-09"
+          },
+          "evidence": "language commitee was established and began the quest",
+          "status": "verified",
+          "checked": "2026-12-09",
+          "last_verified": "2026-12-09"
+        },
+        {
+          "id": "muwekma-ohlone-tribe-us-ca-6d5d70ab",
+          "text": "The language page records a Chochenyo workshop at San Jose State University on March 20, 2004.",
+          "kind": "history",
+          "as_of": "2004",
+          "source": {
+            "title": "Chochenyo Language Revitalization",
+            "publisher": "Muwekma Ohlone Tribe",
+            "url": "https://www.muwekma.org/language-revitalization.html",
+            "accessed": "2026-12-09"
+          },
+          "evidence": "March 20, 2004 - San Jose State University",
+          "status": "verified",
+          "checked": "2026-12-09",
+          "last_verified": "2026-12-09"
+        },
+        {
+          "id": "muwekma-ohlone-tribe-us-ca-804d6586",
+          "text": "The Tribe’s learning page describes a virtual Native History Tour with the Ohlone Indian Tribe and Santa Clara University’s Community Heritage Lab.",
+          "kind": "culture",
+          "as_of": null,
+          "source": {
+            "title": "We are Muwekma and We are still Here",
+            "publisher": "Muwekma Ohlone Tribe",
+            "url": "https://www.muwekma.org/we-are-muwekma.html",
+            "accessed": "2026-12-09"
+          },
+          "evidence": "the Ohlone Indian Tribe, and the SCU Community Heritage Lab.",
+          "status": "verified",
+          "checked": "2026-12-09",
+          "last_verified": "2026-12-09"
         }
       ]
     }

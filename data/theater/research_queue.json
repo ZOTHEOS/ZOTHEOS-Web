@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-07",
+  "updated": "2026-12-09",
   "scope": "Worldwide growing collection with Indigenous voices first. Inclusive geography, current availability and deeper source context remain ongoing; no complete-coverage claim.",
   "items": [
     {
@@ -583,6 +583,45 @@
       "independent_review": "research/batches/2026-12-07-mankiller-independent-review.json",
       "reason": "Gumroad terms raise collection/use scope questions beyond robots permission. No further automated reads or new additions relying on these sources until scope is resolved.",
       "next": "Review applicable permission scope without repeating restricted reads or sending outreach. This finding does not automatically remove existing records or conclude that their distribution is unauthorized."
+    },
+    {
+      "id": "keep-talking-complete-edition-2026-12-09",
+      "title": "Keep Talking",
+      "status": "needs-current-viewing-edition",
+      "checked": "2026-12-09",
+      "source_urls": [
+        "https://kartemquin.org/film/keep-talking/"
+      ],
+      "batch": "research/batches/2026-12-09-keep-talking-inhabitants.json",
+      "independent_review": "research/batches/2026-12-09-inhabitants-independent-review.json",
+      "reason": "Producer identifies a complete80minute film, but its exact viewing link returned302toanendeddestination. No film added; no cause or current offer inferred.",
+      "next": "Find resolving permitted rights-holder/broadcaster complete-edition evidence; do not repeat the ended-link check without new information."
+    },
+    {
+      "id": "inhabitants-complete-edition-context-2026-12-09",
+      "title": "Inhabitants",
+      "status": "context-reviewed-full-edition-deferred",
+      "checked": "2026-12-09",
+      "source_urls": [
+        "https://www.trtworld.com/video/18271426",
+        "https://www.youtube.com/watch?v=O7YHinymu6s"
+      ],
+      "batch": "research/batches/2026-12-09-keep-talking-inhabitants.json",
+      "independent_review": "research/batches/2026-12-09-inhabitants-independent-review.json",
+      "reason": "A separate53minute broadcaster FullFilm listing links a private provider response. Existing2m44strailer retained; only honest context/availability and two dated sources added. No full-film or viewing success claim.",
+      "next": "Resolve a currently public authorized complete edition before upgrade; preserve selected-trailer identity and older source clocks."
+    },
+    {
+      "id": "vimeo-automated-source-scope-2026-12-09",
+      "status": "needs-source-policy-review",
+      "checked": "2026-12-09",
+      "source_urls": [
+        "https://vimeo.com/robots.txt"
+      ],
+      "batch": "research/batches/2026-12-09-keep-talking-inhabitants.json",
+      "independent_review": "research/batches/2026-12-09-inhabitants-independent-review.json",
+      "reason": "Leadingrobotsnotice discusses written permission, approved services/select AIassistants and user-content collection. Path-parserpermission does notsettle thatscope.",
+      "next": "Resolve permitted automation/content scope before new automated Vimeo reads or new additions relying on its metadata. No automatic removal, playback restriction or blanket license conclusion for existing records."
     }
   ]
 }

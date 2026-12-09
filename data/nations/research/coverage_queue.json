@@ -2585,9 +2585,10 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "cskt-own-site-2026-12-09"
       ],
       "review": {
         "identity": "pending",
@@ -2603,9 +2604,32 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://cskt.org/our-story/",
+          "retrieved_at": "2026-12-09T19:37:55.900923+00:00",
+          "retrieval_method": "http",
+          "capture_retention": "Exact bytes are temporary local review captures only, excluded from public publication. Public receipts retain measured metadata, short anchors and original summaries.",
+          "final_url": "https://cskt.org/our-story/",
+          "http_status": 200,
+          "body_bytes": 345669,
+          "sha256": "6e8b2b4116a6fdffd51403659032074b38c85cd93cf84f1fe91ff8bb9b462b8a",
+          "local_capture_at_review": {
+            "filename": "steward-local-cskt-1209/story.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "cskt-own-site-2026-12-09",
+          "evidence_receipt": "batches/2026-12-09-cskt-own-history.json",
+          "receipt_id": "r-dc0fba76cbb83777"
+        }
+      ],
+      "updated_at": "2026-12-09T19:50:58.101115+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Own-source identity/history case and independently reviewed profile added. Institutional dates and purposes remain separate from current outcomes/access; source limits stay in dated batch.",
+      "profile_disposition": "exists_in_registry",
+      "identity_receipt": "receipts/2026-12-09-cskt-identity.json",
+      "identity_review_kind": "Explicit source-backed identity review"
     },
     {
       "task_id": "profile-us-fed-bba3f2448908",
@@ -64436,9 +64460,10 @@
       "region": "us-inclusion-special-scopes",
       "priority": 94,
       "priority_reason": "owner_priority_inclusive_us_coverage",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "tataviam-own-site-2026-11-24"
+        "tataviam-own-site-2026-11-24",
+        "muwekma-own-site-2026-12-09"
       ],
       "review": {
         "identity": "pending",
@@ -64449,10 +64474,29 @@
         "status": "unassessed",
         "signals": []
       },
-      "receipts": [],
-      "updated_at": "2026-11-24T20:03:54.724172+00:00",
+      "receipts": [
+        {
+          "url": "https://www.muwekma.org/",
+          "final_url": "https://www.muwekma.org/",
+          "retrieved_at": "2026-12-09T19:37:43.359077+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 131534,
+          "sha256": "da35e363ebcec028220b866179289970da33e0cbd8ed87e96b7a49b34459d249",
+          "capture_retention": "Exact response bytes remain in temporary local review files only, excluded from public publication. Public receipts retain measured metadata, short anchors and original summaries.",
+          "local_capture_at_review": {
+            "filename": "steward-local-muwekma-1209/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "muwekma-own-site-2026-12-09",
+          "evidence_receipt": "batches/2026-12-09-muwekma-own-history.json",
+          "receipt_id": "r-d13aa60bd20257d3"
+        }
+      ],
+      "updated_at": "2026-12-09T19:50:58.202565+00:00",
       "next_attempt_after": null,
-      "note": "The Tataviam own-source example does not enumerate all communities or resolve recognition status. Expand typed own-source discovery with preferred names, identities and distinct peoples/governments, using lists as planning references rather than Indigenous-identity definitions."
+      "note": "Own-source identity/history case and independently reviewed profile added. Institutional dates and purposes remain separate from current outcomes/access; source limits stay in dated batch. This is only one bounded case beyond recognition inventories, not completion of that inclusion lane; no federal/state crosswalk or recognition finding.",
+      "lease_until": null
     },
     {
       "task_id": "followup-tataviam-acknowledgment-chronology",
@@ -64860,6 +64904,69 @@
       "next_attempt_after": null,
       "lease_until": null,
       "note": "Read permissible constitution/government chronology separately; do not infer current membership, officeholders or powers from listed people. Camp1997milestone and2021heldForum do not establish currentaccess/registration. Brownfields role and language mission are not achieved remediation/language outcomes. WiderAlaska/APIA typed identities/inventories remain pending."
+    },
+    {
+      "task_id": "followup-cskt-primary-history-and-current-policy",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "CSKT primary treaty history and current policy stages",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "us-west-pacific",
+      "priority": 90,
+      "priority_reason": "source_chronology_current_authority_and_coverage_gaps",
+      "status": "pending",
+      "allowed_source_ids": [
+        "cskt-own-site-2026-12-09"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-09T19:50:58.226215+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "The own1855account is an attributed reservation milestone, not currenttitle/jurisdiction or treaty ratification evidence. Read primary records before legal-effect claims. December7notice includes proposed/current/future stages; verify operative policy separately without reproducing protectedlocations or accessdirections. Committee mission/formlink do not establish outcomes, eligibility or current agenda rules."
+    },
+    {
+      "task_id": "followup-us-outside-recognition-typed-sources-2026-12-09",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "Continue own-source communities beyond recognition inventories",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "tataviam-own-site-2026-11-24",
+        "muwekma-own-site-2026-12-09"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-09T19:50:58.226215+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Tataviam and Muwekma are bounded own-source cases, not a complete inventory. Continue distinct Tribes/communities/organizations with their own names and sources, including other Ohlone communities/partners; do not infer identity from government lists, similar names, shared language or institutional affiliation. Muwekma institutional2002/2004events and virtualtour collaboration do not establish legal status, currentprogramaccess or outcomes; fullerhistory needs separate permissibleprimary review."
     }
   ]
 }
