@@ -1,0 +1,217 @@
+{
+  "schema_version": 1,
+  "cleaned_at": "2026-12-10T20:58:30.718595+00:00",
+  "method": "Verified exact absolute paths stay immediately within the authorized checkout and only explicitly owned untracked non-reparse files; compared every23actual source body to its measured receipt before individual deletion. No recursive deletion or unrelated worktree touched.",
+  "removed_files": 34,
+  "source_bodies": 23,
+  "source_body_bytes": 5217123,
+  "local_duplicate_receipts": 9,
+  "local_helpers": 2,
+  "files": [
+    {
+      "path": "steward-local-chehalis-1210/about.body.html",
+      "body_bytes": 209540,
+      "sha256": "e88111c4c9644a8a8adc3a972dac1dfca9bf2e00f315af731379323e0631806d",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/culture.body.html",
+      "body_bytes": 241791,
+      "sha256": "24f1ad07721109168a25c3d8855141f83e6efb0e267c0cc3fc0c5c299da0044f",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/federal-robots.body.txt",
+      "body_bytes": 5092,
+      "sha256": "44c5698f1245cef059b8722b6108a87a128c61dbf4c25fbe11402952b805309c",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/federal.body.html",
+      "body_bytes": 27547,
+      "sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/government.body.html",
+      "body_bytes": 198169,
+      "sha256": "c27d07ab23115fc6d6ae9f49392095a08af93afebabe58aa06a0f58c9f314deb",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/history.body.html",
+      "body_bytes": 178836,
+      "sha256": "9583aef46d2522b0e22cf9db5406366efe49812e01540dd0a27d629c9af161a4",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/home.body.html",
+      "body_bytes": 222047,
+      "sha256": "62fc3c3062a82c8cfa415453cb0d33da2ea2979b53c0f7577a18ba56c7e85338",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/own-robots.body.txt",
+      "body_bytes": 179,
+      "sha256": "081372e8ce70ea31b5dde1c46f8b705718bfbc6c4bb024fe2181798642849ed1",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/privacy.body.html",
+      "body_bytes": 172140,
+      "sha256": "09670f283dc2dc9b2ca40e0892407145337cbd972376c34711daacc89330b53f",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/resources.body.html",
+      "body_bytes": 254078,
+      "sha256": "790afc9dd05082fb65e38c5951b0cf438bb02320eebfd5cc1897c9dee4684fa6",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-chehalis-1210/terms.body.html",
+      "body_bytes": 167040,
+      "sha256": "ea13421f5ba50e510b05b5435ebc027c03c5898df2528b45d51837175a16a975",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-hawaii-1210/about-hcdc.body.html",
+      "body_bytes": 123991,
+      "sha256": "02282aeb0f6560ff328b7a7e79c26e79bbe517dde5882b68af668e81c83391dd",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-hawaii-1210/about-schha.body.html",
+      "body_bytes": 106886,
+      "sha256": "c6935a2e76ca84ee2b10fb2062981a0d52371496966f4e2aa65773e95e4faea6",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-hawaii-1210/fetch.py",
+      "body_bytes": 2552,
+      "sha256": "334802001bb8b551d8232951793d215fde55f03b57441dab42f97c4e1bc929f4",
+      "kind": "owned-local-helper"
+    },
+    {
+      "path": "steward-local-hawaii-1210/pacing.json",
+      "body_bytes": 46,
+      "sha256": "64c6eb913daee2e37a83c90263d349f1b35ab5052c826ccc15a84c389f858a1e",
+      "kind": "owned-local-helper"
+    },
+    {
+      "path": "steward-local-hawaii-1210/robots.body.txt",
+      "body_bytes": 177,
+      "sha256": "4ae06fc6d2efcec6c8d4f0080f545b403c94058a9606d319448fb2471af8a5fd",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-hawaii-1210/schha.body.html",
+      "body_bytes": 102591,
+      "sha256": "e3151fd20c1ea045d69ac52059bd71a9386f055d8b61c8fd8fd4d1f0f15c2458",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/own-about.body.html",
+      "body_bytes": 155159,
+      "sha256": "7aca0a551bc8f08ad0c7df351b3aca25ed4161d9514d33ca45580bdc2a8d808f",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/own-about.receipt.json",
+      "body_bytes": 539,
+      "sha256": "31627f457f4708f22e47bcd18d61c4dd9df4510737ace2873abf1acf77dca714",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/own-film.body.html",
+      "body_bytes": 129893,
+      "sha256": "bf5710839fa526a6a12a59566ec4c6cca7e29c2612482291645b442de86776ec",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/own-film.receipt.json",
+      "body_bytes": 544,
+      "sha256": "1e3d54897c9c0d56f55be1f7a4319f758cf7158863f885f62179779ac375c66b",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/own-robots.body.txt",
+      "body_bytes": 1512,
+      "sha256": "b415c4a266f36c29c77692a6ea5b8f6d6f1c882af7d5754da78ffd0308cd779f",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/own-robots.receipt.json",
+      "body_bytes": 548,
+      "sha256": "04e0f38522feda859dee94564f5b04977009a0055abb67d56e77be3120806a33",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/thumbnail-head.receipt.json",
+      "body_bytes": 507,
+      "sha256": "80739c227417ffcdfc8b0e6fbd409a3847e5e0a3cb6da392cbe3db3184b1be38",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/thumbnail-robots.body.txt",
+      "body_bytes": 107,
+      "sha256": "cb9a002d6f08c0ac6ab70e3f27ff800e2df604f7a8b539115d559acd26e327a1",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/thumbnail-robots.receipt.json",
+      "body_bytes": 519,
+      "sha256": "f41e1332e3e44fd898dc326271cf1ca389176e22a8a3e2c4fc8ef590e544036c",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-oembed.body.json",
+      "body_bytes": 791,
+      "sha256": "5d53c88c6cc7a6853f7c00b7581490c499eeab3f7b5d6c662609c5de51c9cfc9",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-oembed.receipt.json",
+      "body_bytes": 668,
+      "sha256": "5081c079330d35db9d4d2ba86e5311c077d1fd990ac583619317cc27a8329566",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-own-channel.body.html",
+      "body_bytes": 1304401,
+      "sha256": "93e78b4723e77f577f50efadb5ebf7a4280e74a874f41253dd04522c478c7de4",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-own-channel.receipt.json",
+      "body_bytes": 565,
+      "sha256": "e5fd911a521cd7214b56c91cf753caf6901c4fcaaab06401b24df45c3adc780c",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-robots.body.txt",
+      "body_bytes": 792,
+      "sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-robots.receipt.json",
+      "body_bytes": 525,
+      "sha256": "7cd1ad364218c4974bbeafed6137e92011da0599ec822f5a5d6e439cc0462acf",
+      "kind": "local-duplicate-public-receipt"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-watch.body.html",
+      "body_bytes": 1614364,
+      "sha256": "3a7c63dfebf7c99fd799d62bacd058e27056a2ca49b6ab7c94af48e315a7d2f9",
+      "kind": "hash-checked-source-body"
+    },
+    {
+      "path": "steward-local-theater-1210/youtube-watch.receipt.json",
+      "body_bytes": 561,
+      "sha256": "cdba2aefed487b99a26c2b25179c0a30304777202a36f3894c91553f18122c85",
+      "kind": "local-duplicate-public-receipt"
+    }
+  ],
+  "publicly_retained": "Sanitized source/review receipts, short evidence anchors and original summaries only. No source HTML/player state/media downloaded or retained in public tree."
+}

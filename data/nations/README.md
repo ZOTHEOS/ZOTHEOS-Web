@@ -176,3 +176,11 @@ Explore This Record adds native links to Lands and Facts And Sources, plus Conte
 only when public context exists. Reading content stays available without JavaScript. Final browser,
 required release and deployment verification are separate gates. The existing Mattaponi and
 Patawomeck publisher-reuse reviews and backoff are unchanged; no permissions or approvals are invented.
+
+## December 10, 2026 bounded expansion and preparation tool
+
+The compiled registry adds one distinct Chehalis confederated government profile with four attributed own-source facts: 514 profiles and 1,542 raw facts, with the two prior publication holds preserved. Its exact federal-directory crosswalk is backed by a separate identity receipt; the federal source-count discrepancy and worldwide coverage gaps remain unresolved. All 513 prior profile objects and their source clocks are preserved.
+
+Paths To Action adds a browser preparation tool at `/nations/action-brief`, with optional explicit device save, plain-text download and printing. It neither submits nor verifies a reader’s brief. The ten pathway sheets remain available. A bounded Native Hawaiian institutional example distinguishes SCHHA’s coalition role from HCDC’s separately stated nonprofit mission; it is not a new Nation profile, an all-Hawaiian inventory or proof of a current benefit. Wider typed inventory work remains pending.
+
+The Theater candidate adds one authorized producer-linked complete Dakota 38 edition. The official channel, edition length, provider thumbnail and separate caption metadata are reviewed independently; audiovisual playback, caption quality and region/account/device availability remain unverified. Source-body captures were removed after measured independent review; sanitized receipts and short evidence anchors are retained. The dated publication review records final build, automated, browser and release checks separately.

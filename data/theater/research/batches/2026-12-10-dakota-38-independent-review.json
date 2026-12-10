@@ -1,0 +1,235 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-10",
+  "reviewed_at": "2026-12-10T20:57:16.560527+00:00",
+  "review_kind": "Independent AI own-publisher identity, exact edition, distribution, source-integrity, caption and respect review; not human or Nation approval",
+  "status": "pass-for-bounded-official-player-candidate; canonical, browser and publication checks pending",
+  "reviewer_station": "MELLO-MOOSE public website child researcher muwekma_1209",
+  "scope": "Read actual retained own-film, own-about, publisher-linked YouTube channel, selected watch, official oEmbed and three robots responses, all nine individual receipts and candidate. No network, source refetch, media or caption download, playback, shared record edit, build or publication performed.",
+  "public_source_pins": [
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38.json",
+      "body_bytes": 20750,
+      "sha256": "ab59a4068cc9f326141c825bcf4e09f8b4f4b9f1cab32c36aab24a04fe161d83"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-candidate.json",
+      "body_bytes": 3462,
+      "sha256": "40ecfecf876b2efaa543d79419d7c86b6ae12b176b18e2541a1a09297785b8fe"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-own-robots.receipt.json",
+      "body_bytes": 548,
+      "sha256": "04e0f38522feda859dee94564f5b04977009a0055abb67d56e77be3120806a33"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-thumbnail-robots.receipt.json",
+      "body_bytes": 519,
+      "sha256": "f41e1332e3e44fd898dc326271cf1ca389176e22a8a3e2c4fc8ef590e544036c"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-youtube-robots.receipt.json",
+      "body_bytes": 525,
+      "sha256": "7cd1ad364218c4974bbeafed6137e92011da0599ec822f5a5d6e439cc0462acf"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-own-about.receipt.json",
+      "body_bytes": 539,
+      "sha256": "31627f457f4708f22e47bcd18d61c4dd9df4510737ace2873abf1acf77dca714"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-own-film.receipt.json",
+      "body_bytes": 544,
+      "sha256": "1e3d54897c9c0d56f55be1f7a4319f758cf7158863f885f62179779ac375c66b"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-thumbnail-head.receipt.json",
+      "body_bytes": 507,
+      "sha256": "80739c227417ffcdfc8b0e6fbd409a3847e5e0a3cb6da392cbe3db3184b1be38"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-youtube-oembed.receipt.json",
+      "body_bytes": 668,
+      "sha256": "5081c079330d35db9d4d2ba86e5311c077d1fd990ac583619317cc27a8329566"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-youtube-own-channel.receipt.json",
+      "body_bytes": 565,
+      "sha256": "e5fd911a521cd7214b56c91cf753caf6901c4fcaaab06401b24df45c3adc780c"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-10-dakota-38-youtube-watch.receipt.json",
+      "body_bytes": 561,
+      "sha256": "cdba2aefed487b99a26c2b25179c0a30304777202a36f3894c91553f18122c85"
+    }
+  ],
+  "capture_checks": [
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-own-robots.receipt.json",
+      "url": "https://www.smoothfeather.com/robots.txt",
+      "retrieved_at_as_recorded": "2026-12-10T20:43:53.751846+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 1512,
+      "sha256": "b415c4a266f36c29c77692a6ea5b8f6d6f1c882af7d5754da78ffd0308cd779f",
+      "local_body_matches": true
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-thumbnail-robots.receipt.json",
+      "url": "https://i.ytimg.com/robots.txt",
+      "retrieved_at_as_recorded": "2026-12-10T20:45:53.756582+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 107,
+      "sha256": "cb9a002d6f08c0ac6ab70e3f27ff800e2df604f7a8b539115d559acd26e327a1",
+      "local_body_matches": true
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-youtube-robots.receipt.json",
+      "url": "https://www.youtube.com/robots.txt",
+      "retrieved_at_as_recorded": "2026-12-10T20:44:10.674350+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 792,
+      "sha256": "96f8640ca357626e7d9a894057fef8b5746eb838c29ed68fc176af58c9348c6f",
+      "local_body_matches": true
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-own-about.receipt.json",
+      "url": "https://www.smoothfeather.com/about",
+      "retrieved_at_as_recorded": "2026-12-10T20:46:29.769562+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 155159,
+      "sha256": "7aca0a551bc8f08ad0c7df351b3aca25ed4161d9514d33ca45580bdc2a8d808f",
+      "local_body_matches": true
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-own-film.receipt.json",
+      "url": "https://www.smoothfeather.com/dakota38",
+      "retrieved_at_as_recorded": "2026-12-10T20:44:10.077500+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 129893,
+      "sha256": "bf5710839fa526a6a12a59566ec4c6cca7e29c2612482291645b442de86776ec",
+      "local_body_matches": true
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-thumbnail-head.receipt.json",
+      "url": "https://i.ytimg.com/vi/1pX6FBSUyQI/maxresdefault.jpg",
+      "retrieved_at_as_recorded": "2026-12-10T20:46:29.479431+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes_read": 0,
+      "image_body_hash": null,
+      "image_quality_reviewed": false,
+      "content_type": "image/jpeg",
+      "declared_content_length": "132149"
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-youtube-oembed.receipt.json",
+      "url": "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1pX6FBSUyQI&format=json",
+      "retrieved_at_as_recorded": "2026-12-10T20:44:36.679480+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 791,
+      "sha256": "5d53c88c6cc7a6853f7c00b7581490c499eeab3f7b5d6c662609c5de51c9cfc9",
+      "local_body_matches": true
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-youtube-own-channel.receipt.json",
+      "url": "https://www.youtube.com/user/SmoothFeather",
+      "retrieved_at_as_recorded": "2026-12-10T20:45:52.978793+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 1304401,
+      "sha256": "93e78b4723e77f577f50efadb5ebf7a4280e74a874f41253dd04522c478c7de4",
+      "local_body_matches": true
+    },
+    {
+      "record": "data/theater/research/batches/2026-12-10-dakota-38-youtube-watch.receipt.json",
+      "url": "https://www.youtube.com/watch?v=1pX6FBSUyQI",
+      "retrieved_at_as_recorded": "2026-12-10T20:45:02.584313+00:00",
+      "http_status": 200,
+      "individual_and_nested_receipt_equal": true,
+      "body_bytes": 1614364,
+      "sha256": "3a7c63dfebf7c99fd799d62bacd058e27056a2ca49b6ab7c94af48e315a7d2f9",
+      "local_body_matches": true
+    }
+  ],
+  "capture_totals": {
+    "retained_hashed_response_bodies": 8,
+    "body_bytes": 3207019,
+    "head_only_requests": 1,
+    "head_image_body_bytes_read": 0
+  },
+  "findings": [
+    {
+      "topic": "Publisher identity and official distribution chain",
+      "result": "pass",
+      "detail": "The actual own film page links the SmoothFeather YouTube account. The retained public channel canonical URL and identifier both give UCbEi8D50WiAyKglJ6qqLLhg, matching the selected watch channel ID. The watch description links back to the exact own film page and repeats its gift-distribution intent. This establishes a publisher-associated complete edition rather than relying on a title match or successful oEmbed alone."
+    },
+    {
+      "topic": "Exact full edition, runtime and dates",
+      "result": "pass-with-metadata-limit",
+      "detail": "Selected ID 1pX6FBSUyQI is titled as the full movie, authored by SmoothFeather, with provider lengthSeconds 4690, displaying 78m 10s. Upload/publish metadata supplies July 19, 2012 at -07:00; this is not independently established production or premiere year. Candidate year remains null. Runtime and completeness classification are publisher/provider evidence, not a measured audiovisual viewing."
+    },
+    {
+      "topic": "Authorization scope",
+      "result": "pass-with-explicit-reuse-limit",
+      "detail": "The own publisher says it distributes this work as a gift. Combined with its linked official channel and exact platform metadata this supports proposing the official platform player/link. It establishes no blanket re-upload, extraction, reproduction of ceremonies/songs/prayers, public-screening license, download service or all-Nations representation. No alternate Vimeo/Drive/direct-film file was fetched or proposed."
+    },
+    {
+      "topic": "Caption observations",
+      "result": "pass-with-metadata-limit",
+      "detail": "All nine listed track records equal actual watch metadata. English without an ASR marker and a separate automatic English track both exist. Suggested supplied/en classification describes provider metadata only; it cannot establish human authorship, timing, accuracy, complete-film caption coverage, translation quality or actual subtitle playback. The candidate states these limits."
+    },
+    {
+      "topic": "Thumbnail provenance",
+      "result": "pass-with-head-only-limit",
+      "detail": "Exact maxresdefault URL is present in the actual selected watch thumbnail array and was not fabricated from a video ID. The matching HEAD receipt reports HTTP 200 and image/jpeg with declared length 132149, reading zero body bytes. No image-body hash, visual quality, actual pixel measurement, download or rehosting is claimed."
+    },
+    {
+      "topic": "Playback and access",
+      "result": "pass-with-unverified-access",
+      "detail": "Retained watch metadata reports status OK and playableInEmbed true, while official oEmbed supplies the exact title/author/player. These observations do not prove audiovisual playback, regional availability, account or physical-device access. Candidate availability expressly keeps those outcomes unverified."
+    },
+    {
+      "topic": "Synopsis, perspective and respect",
+      "result": "pass",
+      "detail": "Original copy summarizes the ride, route, executions remembrance and communities offering hospitality from the own synopsis, while attributing reconciliation framing and avoiding a demonstrated healing claim. It imports no spiritual dream, prayer/song, ceremony instruction, individual trauma narrative, superlative, creator Indigenous identity, unsupported director role or universal Dakota mandate. Content-note violence/trauma/substance-use scope is source-supported and complete audiovisual review remains pending."
+    },
+    {
+      "topic": "Existing preview contracts",
+      "result": "source-and-code-review-only",
+      "detail": "Current HOLD_TERMS and preview_state code retain hold-note for the candidate violence/trauma note; the complete film has no separately reviewed trailer. Source review supports Play-first behavior. Generated-card and mounted autoplay=0/playsinline=1 behavior, mobile/desktop layout and real playback still require root integration checks."
+    },
+    {
+      "topic": "Deduplication and proposed record",
+      "result": "pass",
+      "detail": "Independent title/ID/watch-video scan of 247 existing canonical records found no Dakota 38 or selected video-ID match at this review. Candidate object equals the packet record, proposing one work/one selected full edition rather than adding alternate providers or clips to counts."
+    }
+  ],
+  "robots_and_timing": {
+    "robots_bodies_read": true,
+    "robots_precede_requested_public_endpoints_in_retained_clocks": true,
+    "requested_paths_permitted_for_declared_agent_and_ChatGPT_User": true,
+    "applicable_longer_crawl_delay_found": false,
+    "minimum_retained_timestamp_gaps_seconds": {
+      "www.smoothfeather.com": 16.325654,
+      "i.ytimg.com": 35.722849,
+      "www.youtube.com": 25.904833
+    },
+    "request_start_timing": "Unverified: retained receipts contain one timestamp per response; no independent request-start/completion interval pairs survive. Pacing helper configuration is an author implementation report, not a measured elapsed-delay guarantee.",
+    "correction_reviewed": "Author corrected only timing labels in the packet; actual receipts and candidate stayed unchanged and no refetch was performed. Robots permission is not blanket distribution or cultural reuse permission."
+  },
+  "capture_retention": "Retain actual full response bodies in the assigned temporary local folder until root cleanup. Public pins comprise packet, candidate and nine receipts only. No raw HTML/player/session objects, media/caption/download URLs or source bodies are exported by this review.",
+  "ai_review_performed": true,
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "pending": [
+    "Canonical film and caption integration, final exact-delta/source-clock preservation checks, generated/player/security/accessibility contracts and full required gates.",
+    "Independent desktop/mobile real-page checks and exact live output after publication.",
+    "Actual audiovisual/caption quality review and regional/account/physical-device access remain unverified."
+  ]
+}

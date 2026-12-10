@@ -8,11 +8,11 @@
   "capabilities": {
     "now": [
       "Read the public Nations directory, source-linked histories and coverage gaps. Follow Nations’ own websites and official resources.",
-      "Use this guide and download its blank action brief. Explore official Theater recordings with their source and viewing notes."
+      "Use the Action Brief Builder to prepare a private browser draft with source notes, optional device save, TXT download and print. Blank pathway sheets and official Theater recordings remain available."
     ],
     "limits": [
       "This website does not file applications, represent a Nation, determine citizenship, provide legal or financial advice, negotiate land rights or guarantee an outcome.",
-      "The guide has no upload or submission form. It does not collect your planning answers. Linked services have their own privacy rules and requirements.",
+      "ZOTHEOS does not send this brief to a server. The builder has no submission form and does not verify your writing. Device save is explicit; browser, device and linked-service privacy rules still apply.",
       "ZOTHEOS is not yet advised by an Indigenous advisory circle. Inclusion and automated checks are not Nation endorsement or community consent.",
       "The planning steps and future workflows are ZOTHEOS proposals. The cited organizations have not endorsed them."
     ],
@@ -114,6 +114,20 @@
       "publisher": "Aleutian Pribilof Islands Association",
       "url": "https://www.apiai.org/cultural-heritage-programs/unangam-tunuu-program/",
       "reviewed": "2026-11-30"
+    },
+    {
+      "id": "schha-institution-roles",
+      "title": "About SCHHA",
+      "publisher": "Sovereign Council of Hawaiian Homestead Associations",
+      "url": "https://hawaiianhomesteads.org/about-schha/",
+      "reviewed": "2026-12-10"
+    },
+    {
+      "id": "hcdc-institution-roles",
+      "title": "About HCDC",
+      "publisher": "Homestead Community Development Corporation",
+      "url": "https://hawaiianhomesteads.org/about-hcdc/",
+      "reviewed": "2026-12-10"
     }
   ],
   "chapters": [
@@ -606,10 +620,12 @@
         },
         {
           "title": "Prepare A Realistic Project Brief",
-          "text": "Define a project chosen by the people involved: a business, language program, food initiative, community facility or another need. List the budget, skills, ongoing costs, intended beneficiaries and decision authority. Compare the provider’s current criteria, obligations, fees and repayment conditions with qualified advice where appropriate.",
+          "text": "Define a project chosen by the people involved: a business, language program, food initiative, community facility or another need. List the budget, skills, ongoing costs, intended beneficiaries and decision authority. Compare the provider’s current criteria, obligations, fees and repayment conditions with qualified advice where appropriate. For a Native Hawaiian institutional example, the Sovereign Council of Hawaiian Homestead Associations describes itself as a coalition of homestead beneficiary associations. The separately named Homestead Community Development Corporation describes a mission in housing, economic development and community capacity building. In your brief, distinguish the community, the association or coalition speaking, and the body responsible for a program decision. Record each stated role and source; mark funding, eligibility, opening dates and decision powers as unknown until current authoritative information establishes them. A mission or an old policy priority is not evidence of a current benefit or completed result.",
           "scope": "reader-controlled",
           "source_ids": [
-            "native-economies"
+            "native-economies",
+            "schha-institution-roles",
+            "hcdc-institution-roles"
           ]
         },
         {
@@ -638,7 +654,9 @@
       },
       "reflection": "Will the benefits, skills and decision-making stay with the people the project is meant to serve?",
       "source_ids": [
-        "native-economies"
+        "native-economies",
+        "schha-institution-roles",
+        "hcdc-institution-roles"
       ],
       "examples": [
         {

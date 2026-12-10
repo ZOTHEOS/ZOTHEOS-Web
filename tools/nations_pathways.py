@@ -1,4 +1,4 @@
-"""Source-linked practical reading. No browser code, submissions or external requests."""
+"""Source-linked practical reading. No browser code or submissions. Links include a separate private preparation editor."""
 from datetime import date, datetime, timezone
 from html import escape
 import json
@@ -184,6 +184,7 @@ def render(root, model):
          '<p class="eyebrow">Truth · Dignity · Sovereignty</p><h1 class="page-h">'+e(data['title'])+'</h1>']
     out.extend('<p class="pw-lede">'+e(p)+'</p>' for p in data['intro'])
     out+=['<div class="pw-entry"><a class="pill" href="#pw-chapters">Choose A Starting Point ↓</a>',
+          '<a class="pill" href="/nations/action-brief">Open The Action Brief Builder ↗</a>',
           '<a class="txt-link" id="pw-brief" href="/static/nations/action-brief.txt" download>Download The Action Brief ↗</a></div>',
           A.climb(METHOD,METHOD_LABEL,CLIMB_CAPTIONS[A.stepped()])+lane_key()+'</header>',
           '<section class="pw-capabilities" aria-label="What Is Available And What Is Proposed">']
@@ -220,7 +221,7 @@ def render(root, model):
         # The plate (original art, aria-hidden) draws the deliverable; the exact sentence follows it as its caption.
         made=(A.plate(c['plate'])+'<p class="pw-plate-caption">'+e(c['deliverable'])+'</p>') if 'plate' in c else '<p>'+e(c['deliverable'])+'</p>'
         note=DOWNLOAD_NOTE if 'plate' in c else 'Plain text. One pathway. Fill offline in a place you control.'
-        out+=['</div><div class="pw-result'+(' pw-with-plate' if 'plate' in c else '')+'"><h3 class="pw-section-title" id="pw-prepare-'+e(c['id'],quote=True)+'" tabindex="-1">Something You Can Prepare</h3>'+made+'<a class="pw-chapter-download" href="/static/nations/action-brief-'+e(c['id'],quote=True)+'.txt" download aria-label="'+e('Download The '+c['title']+' Brief',quote=True)+'">Download This Pathway Brief ↗</a><span class="pw-download-note">'+note+'</span><a class="pw-sheet" href="/nations/brief/'+e(c['id'],quote=True)+'" aria-label="'+e(SHEET_LINK+': '+c['title'],quote=True)+'">'+SHEET_LINK+'</a></div>',
+        out+=['</div><div class="pw-result'+(' pw-with-plate' if 'plate' in c else '')+'"><h3 class="pw-section-title" id="pw-prepare-'+e(c['id'],quote=True)+'" tabindex="-1">Something You Can Prepare</h3>'+made+'<a class="pw-sheet" href="/nations/action-brief?path='+e(c['id'],quote=True)+'" aria-label="'+e('Open The Action Brief Builder: '+c['title'],quote=True)+'">Open The Action Brief Builder ↗</a><a class="pw-chapter-download" href="/static/nations/action-brief-'+e(c['id'],quote=True)+'.txt" download aria-label="'+e('Download The '+c['title']+' Brief',quote=True)+'">Download This Pathway Brief ↗</a><span class="pw-download-note">'+note+'</span><a class="pw-sheet" href="/nations/brief/'+e(c['id'],quote=True)+'" aria-label="'+e(SHEET_LINK+': '+c['title'],quote=True)+'">'+SHEET_LINK+'</a></div>',
               '<div class="pw-verify"><h3>Who Decides And What To Verify</h3><ul>']
         out.extend('<li>'+e(p)+'</li>' for p in c['verify'])
         out+=['</ul></div><aside class="pw-reflection" aria-label="Reflection"><span class="eyebrow">Reflection</span><p>'+e(c['reflection'])+'</p></aside>']

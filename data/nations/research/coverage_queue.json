@@ -2713,9 +2713,10 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "chehalis-own-site-2026-12-10"
       ],
       "review": {
         "identity": "pending",
@@ -2731,9 +2732,29 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://www.chehalistribe.org/",
+          "final_url": "https://www.chehalistribe.org/",
+          "retrieved_at": "2026-12-10T20:44:06.174302+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "body_bytes": 222047,
+          "sha256": "62fc3c3062a82c8cfa415453cb0d33da2ea2979b53c0f7577a18ba56c7e85338",
+          "capture_retention": "Exact response bytes remain temporary local review files only, excluded from public publication. Public receipts retain measured metadata, short anchors and original summaries.",
+          "local_capture_at_review": {
+            "filename": "steward-local-chehalis-1210/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "chehalis-own-site-2026-12-10",
+          "evidence_receipt": "data/nations/research/receipts/2026-12-10-chehalis-home.receipt.json",
+          "receipt_id": "r-faa9881c4f3e91d1"
+        }
+      ],
+      "updated_at": "2026-12-10T20:55:24.818411+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Four attributed own-source facts assembled after independent source and respect review; exact confederated identity linked with explicit receipt. Full legal chronology and current services/powers remain pending; no human review or complete coverage claim."
     },
     {
       "task_id": "profile-us-fed-98ff36119baa",
@@ -64616,10 +64637,11 @@
       "region": "us-inclusion-special-scopes",
       "priority": 94,
       "priority_reason": "owner_priority_inclusive_us_coverage",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
         "hawaiian-council-institutions-2026-11-28",
-        "hawaiian-civic-clubs-2026-11-28"
+        "hawaiian-civic-clubs-2026-11-28",
+        "schha-own-institutions-2026-12-10"
       ],
       "review": {
         "identity": "pending",
@@ -64637,11 +64659,31 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": "2026-11-28T02:49:35.885262+00:00",
+      "receipts": [
+        {
+          "url": "https://hawaiianhomesteads.org/about-schha/",
+          "attempt_started_at": "2026-12-10T20:44:30.085312+00:00",
+          "retrieval_method": "http",
+          "capture_retention": "Full response is a temporary local review capture only; publication retains metadata, short evidence and original summaries.",
+          "final_url": "https://hawaiianhomesteads.org/about-schha/",
+          "http_status": 200,
+          "retrieved_at": "2026-12-10T20:44:31.323088+00:00",
+          "body_bytes": 106886,
+          "sha256": "c6935a2e76ca84ee2b10fb2062981a0d52371496966f4e2aa65773e95e4faea6",
+          "content_type": "text/html; charset=UTF-8",
+          "local_capture_at_review": {
+            "filename": "steward-local-hawaii-1210/about-schha.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "schha-own-institutions-2026-12-10",
+          "evidence_receipt": "data/nations/research/receipts/2026-12-10-hawaii-about-schha.receipt.json",
+          "receipt_id": "r-f7b90c7903ddca47"
+        }
+      ],
+      "updated_at": "2026-12-10T20:55:24.921520+00:00",
       "next_attempt_after": null,
       "lease_until": null,
-      "note": "Two own-published nonprofit/federation starting points, not a complete list or single governing body. Keep specific communities, chosen authorities, organizations, state agencies and diaspora categories distinct. No recognition, citizenship or universal mandate inferred."
+      "note": "Bounded SCHHA coalition/HCDC nonprofit institutional role case independently reviewed for private planning. No new Nation profile, complete NativeHawaiian inventory, whole-community mandate, current eligibility/benefit or achieved outcome inferred. Wider typed inventories remain a separate pending continuation."
     },
     {
       "task_id": "followup-chitimacha-constitutional-chronology",
@@ -64967,6 +65009,68 @@
       "next_attempt_after": null,
       "lease_until": null,
       "note": "Tataviam and Muwekma are bounded own-source cases, not a complete inventory. Continue distinct Tribes/communities/organizations with their own names and sources, including other Ohlone communities/partners; do not infer identity from government lists, similar names, shared language or institutional affiliation. Muwekma institutional2002/2004events and virtualtour collaboration do not establish legal status, currentprogramaccess or outcomes; fullerhistory needs separate permissibleprimary review."
+    },
+    {
+      "task_id": "followup-chehalis-primary-history-current-institutions",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Chehalis primary history, current government and public-access distinctions",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "us-west-pacific",
+      "priority": 90,
+      "priority_reason": "source_chronology_current_authority_and_coverage_gaps",
+      "status": "pending",
+      "allowed_source_ids": [
+        "chehalis-own-site-2026-12-10"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-10T20:55:24.546320+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Read original1855/1864records and later chronology before legal-effect/title/jurisdiction assertions. Resolve own government heading/biography inconsistencies and language classification separately; preserve cultural and access boundaries."
+    },
+    {
+      "task_id": "followup-native-hawaiian-typed-inventories-2026-12-10",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "Continue Native Hawaiian typed community, chosen-authority and diaspora inventories",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "schha-own-institutions-2026-12-10"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-10T20:55:24.546320+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "SCHHA/HCDC are only two distinct institutional source descriptions, not an inventory of all NativeHawaiian communities/chosen authorities/diaspora or one universal government. Continue own-source identities/relationships, verify current decision powers/benefits separately; historical advocacy is not present policy."
     }
   ]
 }
