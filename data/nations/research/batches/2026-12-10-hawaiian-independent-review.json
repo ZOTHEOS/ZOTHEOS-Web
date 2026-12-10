@@ -1,0 +1,201 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-10",
+  "reviewed_at": "2026-12-10T20:53:24.284983+00:00",
+  "review_kind": "Independent AI source-context, institutional-unit and proposed private-planning review by child researcher; not human or Nation approval",
+  "status": "pass-for-bounded-institutional-case-and-final-Paths-integration; publication pending",
+  "subject_task": "followup-native-hawaiian-typed-inventories",
+  "source_id": "schha-own-institutions-2026-12-10",
+  "reviewer_station": "MELLO-MOOSE public website research child muwekma_1209",
+  "scope": "Reviewed root-authored institutional packet and all four actual captured responses. Created only this review ledger; no source fetch, forms, contact, applications, media, PDF, canonical Nation, recognition finding, shared Paths edit, build or publication performed.",
+  "public_source_pins": [
+    {
+      "path": "data/nations/research/batches/2026-12-10-hawaiian-institutions.json",
+      "body_bytes": 8855,
+      "sha256": "4bbe7d327d474abf0247bd7e8a4db3939993d61550ab3383dba5480473ba4224"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-10-hawaii-robots.receipt.json",
+      "body_bytes": 710,
+      "sha256": "7752a3efc0fee5ba57e5b938cf8094c76b88192bf6faa4ec471fb7e042d8add9"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-10-hawaii-schha.receipt.json",
+      "body_bytes": 704,
+      "sha256": "80e8cf7c7d6f8a8d79523e52c3cdb7c2d77619174f617dac62685c3b9c5f9d99"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-10-hawaii-about-schha.receipt.json",
+      "body_bytes": 722,
+      "sha256": "5e71c37d6e96012f6cd37327503ecaa872d83bd0d68b36e278d8aab61c3be0b0"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-10-hawaii-about-hcdc.receipt.json",
+      "body_bytes": 719,
+      "sha256": "94de9f8ed0da4dcdf32c081c75034bf920f40938b2d8a7842e0ef7d06eee6e31"
+    },
+    {
+      "path": "data/nations/pathways.json",
+      "body_bytes": 62610,
+      "sha256": "3c00545dc6357328a1147d25a7e5cb54e5bbeeef38174247139b93e49c30be17"
+    },
+    {
+      "path": "data/nations/nations.json",
+      "body_bytes": 1422994,
+      "sha256": "4d489f3e433487d3120b01d98e7c82199de894838987e73c8c6291e010c8388d"
+    },
+    {
+      "path": "data/nations/research/directory_sources.json",
+      "body_bytes": 77813,
+      "sha256": "6c16d4c2b2d7aec4a7846d8ed6a91078806f9a79d15ee059ac919ca4debfb534"
+    },
+    {
+      "path": "data/nations/research/coverage_queue.json",
+      "body_bytes": 1771191,
+      "sha256": "4f774a3d35aa9fa0f621d537cbd784db9b3471b952e2e2995407a051d94faa8d"
+    }
+  ],
+  "capture_checks": [
+    {
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-robots.receipt.json",
+      "url": "https://hawaiianhomesteads.org/robots.txt",
+      "http_status": 200,
+      "body_bytes": 177,
+      "sha256": "4ae06fc6d2efcec6c8d4f0080f545b403c94058a9606d319448fb2471af8a5fd",
+      "actual_attempt_started_at": "2026-12-10T20:43:45.083671+00:00",
+      "actual_retrieved_at": "2026-12-10T20:43:45.889337+00:00",
+      "seconds_since_previous_completed_response": null,
+      "individual_and_nested_receipt_equal": true,
+      "local_body_matches_receipt": true
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-schha.receipt.json",
+      "url": "https://hawaiianhomesteads.org/schha/",
+      "http_status": 200,
+      "body_bytes": 102591,
+      "sha256": "e3151fd20c1ea045d69ac52059bd71a9386f055d8b61c8fd8fd4d1f0f15c2458",
+      "actual_attempt_started_at": "2026-12-10T20:43:59.368137+00:00",
+      "actual_retrieved_at": "2026-12-10T20:44:00.513624+00:00",
+      "seconds_since_previous_completed_response": 13.4788,
+      "individual_and_nested_receipt_equal": true,
+      "local_body_matches_receipt": true
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-about-schha.receipt.json",
+      "url": "https://hawaiianhomesteads.org/about-schha/",
+      "http_status": 200,
+      "body_bytes": 106886,
+      "sha256": "c6935a2e76ca84ee2b10fb2062981a0d52371496966f4e2aa65773e95e4faea6",
+      "actual_attempt_started_at": "2026-12-10T20:44:30.085312+00:00",
+      "actual_retrieved_at": "2026-12-10T20:44:31.323088+00:00",
+      "seconds_since_previous_completed_response": 29.571688,
+      "individual_and_nested_receipt_equal": true,
+      "local_body_matches_receipt": true
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-about-hcdc.receipt.json",
+      "url": "https://hawaiianhomesteads.org/about-hcdc/",
+      "http_status": 200,
+      "body_bytes": 123991,
+      "sha256": "02282aeb0f6560ff328b7a7e79c26e79bbe517dde5882b68af668e81c83391dd",
+      "actual_attempt_started_at": "2026-12-10T20:44:54.070899+00:00",
+      "actual_retrieved_at": "2026-12-10T20:44:55.442950+00:00",
+      "seconds_since_previous_completed_response": 22.747811,
+      "individual_and_nested_receipt_equal": true,
+      "local_body_matches_receipt": true
+    }
+  ],
+  "capture_totals": {
+    "http_200_responses": 4,
+    "body_bytes": 333645,
+    "full_bodies_publicly_retained": false
+  },
+  "policy_and_transport_review": {
+    "robots_body_read": true,
+    "robots_precedes_content": true,
+    "all_three_public_content_paths_allowed": true,
+    "robots_rule": "Public paths allowed; /wp-admin/ disallowed except admin-ajax.php. No applicable longer crawl delay is declared.",
+    "user_agent": "ZOTHEOSResearch/1.0 (+https://zotheos.org)",
+    "minimum_observed_same_origin_gap_seconds": 13.4788,
+    "helper_review": "Default urllib HTTPS verification, exact reviewed HTTPS hosts only, redirects disabled, response-size bound, and post-response 3.2-second per-host pacing inspected. Receipt clocks and body bytes, not helper intention alone, establish observed checks.",
+    "policy_limits": "No privacy/terms/copyright/legal link was found in the captured HTML anchor set. This is not evidence that no policy exists and does not establish a reuse license. Only limited role summaries and short exact evidence are proposed."
+  },
+  "findings": [
+    {
+      "topic": "SCHHA institutional unit",
+      "result": "pass",
+      "detail": "The current About SCHHA text calls SCHHA an all-volunteer Homestead Beneficiary Association and coalition, and describes advocacy, civic education and consultation initiatives. The older SCHHA page supplies the full Sovereign Council of Hawaiian Homestead Associations name and explicitly calls it a coalition of Hawaiian Homestead Associations. An association coalition is correctly kept distinct from all Native Hawaiian people, particular homestead communities, governments and public agencies. No universal mandate, legal sovereignty finding or recognition category is inferred."
+    },
+    {
+      "topic": "HCDC distinct named nonprofit",
+      "result": "pass",
+      "detail": "The older SCHHA page names Homestead Community Development Corporation as an autonomous nonprofit organization. About HCDC identifies HCDC as a nonprofit and states a mission in affordable housing, economic development and community capacity building. The proposal uses this attributed mission and a separately named institution; shared members or website do not collapse HCDC into SCHHA or make either a government."
+    },
+    {
+      "topic": "Historical clock limits",
+      "result": "pass",
+      "detail": "The old SCHHA page has dated policy proposals from 2001 onward and an endorsement for the 2018 Governor race, rather than evidence of current law or completed programs. Its 2010 incorporation account and HCDC About founded-in-2009 language describe differently worded milestones; the packet flags them and imports neither as an independently established legal incorporation date. No leadership, trust-acreage, eligibility, vacancy, funding or outcome claim is copied."
+    },
+    {
+      "topic": "Original private role-planning paragraph",
+      "result": "pass",
+      "detail": "The proposed community-economies addition is a hypothetical instruction to distinguish community, speaking association or coalition, and responsible program decision body; record sources; and leave eligibility, funding, opening dates and decision powers unknown pending current authoritative information. It makes no submission, current-service guarantee, legal advice, completed ZOTHEOS action or all-Hawaiian representation claim. Exactly two references are proposed, About SCHHA and About HCDC."
+    },
+    {
+      "topic": "Evidence and source identity",
+      "result": "pass-with-express-limits",
+      "detail": "Both brief exact evidence strings occur in their cited actual About body. The current About pages use acronyms rather than both expanded names; the older same-host SCHHA page supplies those expanded names. Attribution is appropriate. Mission statements are evidence of stated purpose, not independent proof of delivery, effectiveness, nonprofit registration or current access."
+    },
+    {
+      "topic": "Privacy and source restraint",
+      "result": "pass",
+      "detail": "Full local source context includes public member/leader names and contacts plus links to applications, resources and media. This packet exports none of those details and no such linked resource was fetched. No new canonical Nation, government, people count or exhaustive Native Hawaiian inventory follows from the two institutions."
+    }
+  ],
+  "proposed_paths_binding": {
+    "chapter": "community-economies",
+    "step_index": 1,
+    "append_source_ids": [
+      "schha-institution-roles",
+      "hcdc-institution-roles"
+    ],
+    "append_text_sha256_utf8": "a942e5b98ff762f7552985350f397f5df984f67f1bf7997825ec663cfe558c3c",
+    "shared_paths_applied_at_this_review": true,
+    "pending": "Feature functional/browser/full-suite and publication gates remain separate; final Paths object integration verified here.",
+    "final_paths_sha256": "3c00545dc6357328a1147d25a7e5cb54e5bbeeef38174247139b93e49c30be17",
+    "step_text_chars": 1056,
+    "chapter_source_references_appended": [
+      "schha-institution-roles",
+      "hcdc-institution-roles"
+    ],
+    "step_source_references_appended": [
+      "schha-institution-roles",
+      "hcdc-institution-roles"
+    ],
+    "all_old_chapters_steps_examples_sources_plates_deliverables_preserved": true
+  },
+  "capture_retention": "Actual full response bodies remain temporary local review files only. Public review pins only the institutional batch and four individual receipts, plus short evidence already in that batch. Parent controls later exact-folder cleanup.",
+  "ai_review_performed": true,
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "pending": [
+    "Feature functional/global build/security/accessibility tests, desktop/mobile review, reviewed pull request and exact live output remain separate publication gates.",
+    "Wider Native Hawaiian communities, associations, chosen-government and diaspora inventory remains open; this bounded case resolves no universal recognition or representation question."
+  ],
+  "integration_reviewed_at": "2026-12-10T21:04:38.537127+00:00",
+  "final_paths_integration": {
+    "base_commit": "1c09b2fd10cd65997c4004a3dadcf4df80e9bedd",
+    "role_paragraph_matches_reviewed_proposal_exactly": true,
+    "step_text_chars": 1056,
+    "exactly_two_current_sources_appended": true,
+    "old_source_rows_unchanged": true,
+    "all_old_ten_chapters_preserved_except_reviewed_step_text_and_reference_append": true,
+    "other_authorized_capability_locations": [
+      "/capabilities/now/1",
+      "/capabilities/limits/1"
+    ],
+    "capability_functionality_scope": "Builder capability implementation is reviewed and tested separately; this source review confirms the role-map wording and existing Paths preservation.",
+    "no_Hawaiian_institution_profile_created": true,
+    "actual_registry_profiles": 514
+  }
+}

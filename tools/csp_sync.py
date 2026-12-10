@@ -37,14 +37,16 @@ META_IGNORED = ("frame-ancestors", "report-uri", "sandbox")
 def groups(root):
     """The page groups, with their files resolved under root."""
     nat = sorted(os.path.relpath(p, root).replace(os.sep, "/")
-                 for p in glob.glob(os.path.join(root, "nations", "**", "*.html"), recursive=True))
+                 for p in glob.glob(os.path.join(root, "nations", "**", "*.html"), recursive=True)
+                 if os.path.relpath(p, root).replace(os.sep, "/") != "nations/action-brief.html")
     return [
         {"name": "index.html", "files": ["index.html"], "sources": ["/", "/index", "/index.html"], "strict": False},
         {"name": "download.html", "files": ["download.html"], "sources": ["/download", "/download.html"], "strict": False},
         {"name": "theater", "files": ["theater.html"], "sources": ["/theater", "/theater.html"], "strict": True},
         {"name": "game", "files": ["game/index.html"], "sources": ["/game", "/game/", "/game/index", "/game/index.html"], "strict": False, "meta": False, "styles": True},
         {"name": "nations hub", "files": ["nations.html"], "sources": ["/nations", "/nations.html"], "strict": True},
-        {"name": "nations pages", "files": nat, "sources": ["/nations/(.*)"], "strict": True},
+        {"name": "nations pages", "files": nat, "sources": ["/nations/(.*)", "/nations/((?!action-brief(?:\\.html)?$).*)"], "strict": True},
+        {"name": "action brief", "files": ["nations/action-brief.html"], "sources": ["/nations/action-brief", "/nations/action-brief.html"], "strict": True},
     ]
 
 

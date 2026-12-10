@@ -1,0 +1,964 @@
+{
+  "version": 1,
+  "kind": "independent-engineering-generated-page-and-visual-review",
+  "task": "Private Action Brief Builder",
+  "recorded_at": "2026-12-10T21:19:52.424442Z",
+  "branch": "codex/action-brief-nations-2026-12-10",
+  "route": "/nations/action-brief",
+  "status": "reviewed-no-remaining-blocker-root-release-checks-required",
+  "scope": {
+    "source_and_generated_sha256": {
+      "tools/nations_action_brief.py": "25963e8c0c69d365263b57369d00df7d2ec6e6af04b7476368c471b7613cec29",
+      "tools/nations/partials/action-brief.js": "a1c2f82e150f6715d01951c3a0d795c7871840bd2019bf66696f1d3f0d026098",
+      "tools/nations/partials/action-brief.css": "0df486d48a626b92db5544972fc10a8f2a117406cd7aaee545ce7590bef19781",
+      "tools/tests/test_action_brief_builder.py": "4598f9e76c5eb207fe4050ec4f4d028c8f0ef7a41b08968388e61c6b302586cc",
+      "tools/tests/test_theater_acceptance.py": "06192446e50c531e4d650284c3419fab2b42bc2c2b1ec7d58ef1daca5303307f",
+      "tools/nations_build.py": "bdbf9ee5149a8b74e6ed77cb06b6c43ac98e2e034858e457fba559a30071980a",
+      "tools/nations_lib.py": "03c3337d8d3206eda4197820a7acaba82a64fadc625871b50ca864d4bc146246",
+      "tools/nations_pathways.py": "49a2f884ce38ff5a9caf3944d0aa99e4d49b270a76a6d3aebee368af5776136a",
+      "tools/csp_sync.py": "18a7c63d7756d4eb64de2aeaf564ca7643b88f8e6b7776af61a2fb93c84d3bfb",
+      "data/nations/pathways.json": "3c00545dc6357328a1147d25a7e5cb54e5bbeeef38174247139b93e49c30be17",
+      "data/nations/research/batches/2026-12-10-action-brief-builder.json": "3e6d93fadc35961508fe21f1086b256b733c58bcceb7a98728ecb3b10e187e75",
+      "nations/action-brief.html": "94e5c2169e3c10703c4cd6930702c091bd10ac42d0c55407f59e83feef6462da",
+      "nations/paths-to-action.html": "f57c039831edaefdac858c6349da01edc9a980206bb21ba3d68ba7cad034fdfe",
+      "vercel.json": "41707c9a5102e041b12de602a3edd2735c2648c0b4b0a5d1762da3c88da3f5cc",
+      "static/nations/nations.e5b4c6f9.css": "e5b4c6f9060eb5b78952e73d59515d5972b6229f55c312457d2a94a6b57b8eb6"
+    },
+    "pin_scope": "Current final LF working-tree bytes and actual generated outputs after the print correction. Root must compare release staged blobs. The author implementation_snapshot_sha256 values are historical snapshots, not these current release pins.",
+    "reviewer": "Independent AI agent /root/theater_1209, separate from feature implementation. Root AI separately viewed the stated screenshots and final print samples.",
+    "human_review": false,
+    "nation_review": false,
+    "nation_endorsement": false,
+    "no_build_or_full_suite_run_by_this_reviewer": true,
+    "no_source_research_or_remote_network": true,
+    "no_publication_by_this_reviewer": true,
+    "inputs": "Fictional practice data and an explicit QA sentinel only; no real private, protected, personal or community-restricted records."
+  },
+  "static_engineering_review": [
+    "Reader writing reaches preview only through value/textContent/createElement. No innerHTML, eval or active reader-source destinations. Configuration JSON escapes markup-closing characters.",
+    "Source URLs remain inert plain text. HTTPS, credential, port, whitespace, markup, control-character and date/schema bounds are checked before save, download and Print Brief. The brief is not submitted or evidence-verified.",
+    "The one brief localStorage key is accessed only by explicit Save, Load and Clear handlers. No autosave or sensitive-field autoload. Strict supported schema is checked before transactional load; errors preserve live writing. Appearance preferences are separately disclosed.",
+    "TXT export uses a fixed filename, UTF-8 text Blob and an explicit reader gesture; no source fetching, server submission or clipboard automation. Print shows brief content while excluding editor/shared controls.",
+    "Dedicated exact action-brief and action-brief.html policies use hash-only scripts, connect-src none, form-action none and frame-src none. Generic Nations matcher excludes those exact routes. The Theater acceptance-test compatibility change preserves the original no-frame baseline across all three replacement routes.",
+    "Known public path query selects only a planning guide; no private values are accepted from URL or written to history. Hold-aware template rendering reuses only public guide fields.",
+    "Capability strings describe the implemented browser draft, explicit device save, TXT and print, while preserving no-submission/no-verification and shared-device limitations."
+  ],
+  "initial_phase": {
+    "started_at": "2026-12-10T21:11:48.848240Z",
+    "completed_at": "2026-12-10T21:11:59.097200Z",
+    "functional_checks_passed": 44,
+    "functional_checks_failed": 0,
+    "browser": "158.0.8127.108",
+    "source_and_generated_sha256": {
+      "tools/nations_action_brief.py": "25963e8c0c69d365263b57369d00df7d2ec6e6af04b7476368c471b7613cec29",
+      "tools/nations/partials/action-brief.js": "a1c2f82e150f6715d01951c3a0d795c7871840bd2019bf66696f1d3f0d026098",
+      "tools/nations/partials/action-brief.css": "440b043eeb957883877760b3c050a59414e88cd5a8e9a6a3655b006169238cc9",
+      "tools/tests/test_action_brief_builder.py": "f5ba4c47cc852dd6234a5d2e0e7bb4943d343ac9229f42bd1b3a84bc6f7b817a",
+      "tools/tests/test_theater_acceptance.py": "06192446e50c531e4d650284c3419fab2b42bc2c2b1ec7d58ef1daca5303307f",
+      "tools/nations_build.py": "bdbf9ee5149a8b74e6ed77cb06b6c43ac98e2e034858e457fba559a30071980a",
+      "tools/nations_lib.py": "03c3337d8d3206eda4197820a7acaba82a64fadc625871b50ca864d4bc146246",
+      "tools/nations_pathways.py": "49a2f884ce38ff5a9caf3944d0aa99e4d49b270a76a6d3aebee368af5776136a",
+      "tools/csp_sync.py": "18a7c63d7756d4eb64de2aeaf564ca7643b88f8e6b7776af61a2fb93c84d3bfb",
+      "data/nations/pathways.json": "3c00545dc6357328a1147d25a7e5cb54e5bbeeef38174247139b93e49c30be17",
+      "data/nations/research/batches/2026-12-10-action-brief-builder.json": "3f743e81debbb00240069da515f557e0bb5408156d94e3798cc127205986ad20",
+      "nations/action-brief.html": "920c492b03a8548e469f5b1027e096c5802b9139db00ce11ee24e931cec61aee",
+      "nations/paths-to-action.html": "f57c039831edaefdac858c6349da01edc9a980206bb21ba3d68ba7cad034fdfe",
+      "vercel.json": "41707c9a5102e041b12de602a3edd2735c2648c0b4b0a5d1762da3c88da3f5cc",
+      "static/nations/nations.e5b4c6f9.css": "e5b4c6f9060eb5b78952e73d59515d5972b6229f55c312457d2a94a6b57b8eb6"
+    },
+    "visual_finding": {
+      "id": "AB-PRINT-01",
+      "status": "corrected-by-feature-author-and-independently-rechecked",
+      "description": "Actual A4 and Letter PDFs with background graphics enabled had near-black page margins, although all text was complete on white content. Root confirmed the visual finding; it was not waived.",
+      "old_first_page_corner_rgb": {
+        "A4": [
+          18,
+          18,
+          18
+        ],
+        "Letter": [
+          18,
+          18,
+          18
+        ]
+      },
+      "old_pdfs": [
+        {
+          "path": "steward-local-brief-review-1210/action-brief-a4.pdf",
+          "pages": 2,
+          "bytes": 102154,
+          "sha256": "e61a07736dd453c103dc5ed41638126cbb963912b5a4edca8a154e34e3182fcc"
+        },
+        {
+          "path": "steward-local-brief-review-1210/action-brief-letter.pdf",
+          "pages": 2,
+          "bytes": 102520,
+          "sha256": "26b34fa0ec0169ade4456c653cbb5dbaa9cb2142ea35231331ebaf6d45807d5b"
+        }
+      ]
+    },
+    "harness_adjustments": "The reviewer corrected expectations for a selected-guide context link, callback evaluation, actual recovery wording, mobile nested Menu/Appearance controls and section-aligned screenshots. These were harness corrections, not product defects."
+  },
+  "final_phase": {
+    "started_at": "2026-12-10T21:18:36.580785Z",
+    "completed_at": "2026-12-10T21:18:46.956293Z",
+    "browser": "158.0.8127.108",
+    "checks_passed": 46,
+    "checks_failed": 0,
+    "method": "Actual root-generated nations/action-brief.html and checkout assets served through Playwright route fulfillment with the exact current Vercel headers; real Chrome, same-origin requests only, all offsite requests aborted; no server or production access. Reduced-motion contexts at 1440x900, 390x844 and 320x844 CSS pixels.",
+    "checks": [
+      {
+        "name": "Actual generated response has one exact dedicated CSP",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "CSP hash-only scripts and no connection, form submission or framing",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Editor ready with ten optional guide choices and five theme choices",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "No form, named input or reader source links",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "No automatic brief storage read or write on initial page load",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Unicode and markup remain literal preview text; nothing executes",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Typing does not save the brief",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Choosing a public planning guide preserves existing writing",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Selected guide adds its context link in keyboard order",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Keyboard order continues from context link to first writing field",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Enter in a source address does not navigate or submit",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Credentialed source address blocks saving and focuses the error",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Invalid source address blocks Print Brief",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Invalid source address is excluded from the printable preview",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Future source-read date blocks saving",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Explicit Save produces one bounded supported local record, with future recheck date allowed",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Subsequent editing does not overwrite the saved copy",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Reload loses unsaved editor text and does not automatically read saved copy",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Explicit Load restores the saved writing",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Unsupported saved schema does not partially replace live writing",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Clear Saved Copy removes only its key and preserves writing and unrelated key",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Actual TXT download has fixed filename and literal UTF-8 writing, source URL and warnings",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "TXT export does not save or submit the draft",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Explicit Print Brief invokes print exactly once",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Print media hides editor, export controls and shared header/footer",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Actual A4 PDF contains one complete normal brief without editor controls",
+        "passed": true,
+        "details": {
+          "pages": 2
+        }
+      },
+      {
+        "name": "A4 actual PDF has white page corners with background graphics enabled",
+        "passed": true,
+        "details": {
+          "all_page_corner_rgb": [
+            [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ],
+            [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "name": "Actual Letter PDF contains one complete normal brief without editor controls",
+        "passed": true,
+        "details": {
+          "pages": 2
+        }
+      },
+      {
+        "name": "Letter actual PDF has white page corners with background graphics enabled",
+        "passed": true,
+        "details": {
+          "all_page_corner_rgb": [
+            [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ],
+            [
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ],
+              [
+                255,
+                255,
+                255
+              ]
+            ]
+          ]
+        }
+      },
+      {
+        "name": "Preview jump gives native keyboard focus to preview",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "Return link gives native keyboard focus to editor",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "No CSP violation events during interactive journey",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "390px no horizontal document overflow",
+        "passed": true,
+        "details": {
+          "scroll": 390,
+          "viewport": 390
+        }
+      },
+      {
+        "name": "390px tool controls have at least 44px touch height",
+        "passed": true,
+        "details": {
+          "minimum_height": 44,
+          "controls": 30
+        }
+      },
+      {
+        "name": "codex actual appearance control applies named theme",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "codex 390px no horizontal overflow",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "calavera actual appearance control applies named theme",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "calavera 390px no horizontal overflow",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "390px no implicit brief storage operations while typing and theme changes",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "320px no horizontal document overflow",
+        "passed": true,
+        "details": {
+          "scroll": 320,
+          "viewport": 320
+        }
+      },
+      {
+        "name": "320px tool controls have at least 44px touch height",
+        "passed": true,
+        "details": {
+          "minimum_height": 44,
+          "controls": 30
+        }
+      },
+      {
+        "name": "320px no implicit brief storage operations while typing and theme changes",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "With JavaScript disabled editor stays hidden and all ten static sheets remain",
+        "passed": true,
+        "details": null
+      },
+      {
+        "name": "All observed page requests were same-origin GET without request body",
+        "passed": true,
+        "details": {
+          "requests": 61,
+          "offsite": [],
+          "missing": []
+        }
+      },
+      {
+        "name": "No exception or CSP console errors",
+        "passed": true,
+        "details": {
+          "page_errors": [],
+          "csp_errors": []
+        }
+      },
+      {
+        "name": "Reviewed final LF source and generated files remained unchanged during QA",
+        "passed": true,
+        "details": null
+      }
+    ],
+    "page_requests": 61,
+    "request_methods": [
+      "GET"
+    ],
+    "request_bodies": 0,
+    "offsite_requests": 0,
+    "missing_assets": 0,
+    "page_errors": [],
+    "csp_errors": [],
+    "applied_csp": "default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'sha256-Ty4+gUeWck6/EYR+NHzmTLeFo2c0DSkooh7fOiKfV5o=' 'sha256-zFpMYN3BWP1ZpFZg6PYReGBwMiNu6bl3nySMUXP7fRo=' 'sha256-ocL4LhUPZxXQGVHDoNeVx4cYQL0gGb9maW8dPw0CYJg=' 'sha256-vBzYvEYVoOi1hBqptxNqAjtqe4rfPx9agByqDyAjrrA=' 'sha256-dDx646XtBb65upYXzO1HzxV5lFj8X3MEZk4bnfFT0Mw='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'; frame-ancestors 'none'",
+    "download": {
+      "path": "steward-local-brief-review-1210/downloaded-zotheos-action-brief.txt",
+      "bytes": 1953,
+      "sha256": "0098c930191e7cf97542665df1ec5796254bf375c4f6453db25363cc791a78f7",
+      "suggested_filename": "zotheos-action-brief.txt"
+    },
+    "pdfs": [
+      {
+        "path": "steward-local-brief-review-1210/action-brief-a4.pdf",
+        "pages": 2,
+        "bytes": 102127,
+        "sha256": "ac559c8b276e25a76a6f8fa5423f4d28cb5b83fda33da9123a74e9f3e0161bc7",
+        "all_page_corner_rgb": [
+          [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ],
+          [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ]
+        ]
+      },
+      {
+        "path": "steward-local-brief-review-1210/action-brief-letter.pdf",
+        "pages": 2,
+        "bytes": 102495,
+        "sha256": "e9f7ac5c350aeacac8bd4ec1b405b570b763d1d361b54760bb91f74bcf4497c6",
+        "all_page_corner_rgb": [
+          [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ],
+          [
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ],
+            [
+              255,
+              255,
+              255
+            ]
+          ]
+        ]
+      }
+    ],
+    "print_regression": "All four page-corner pixels on each A4 and Letter page are white with background graphics enabled. The literal Unicode TXT download and real two-page PDFs preserve fictional writing, all three source notes, dates and limitations. Print Brief invocation was stub-counted separately from actual PDF rendering; no physical printer or human print-dialog operation is claimed.",
+    "source_stability": "Every listed current source/generated pin was checked unchanged across the final browser run and again before this ledger."
+  },
+  "visual_review": {
+    "viewport_screenshots": [
+      {
+        "path": "steward-local-brief-review-1210/1440-hero.png",
+        "width": 1440,
+        "height": 900,
+        "sha256": "5fd431aec7079610869c2918715b4a5dd0ca47f22867092a0686c735f0781de0",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/1440-editor.png",
+        "width": 1440,
+        "height": 900,
+        "sha256": "399a7941f7180ec5b3824593c427ed2df484e28255ef56c1b555044e221b9b36",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/1440-preview.png",
+        "width": 1440,
+        "height": 900,
+        "sha256": "dae54ee7dbfb0e30f8f7a7f3f4bb1d2c56d55a29d4e53090244a5eb5029e05d3",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-hero.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "6a493a0a5ccd5a229d26226a1d02b739434146124134f99df38f2e5baea2f95f",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-editor.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "a6cca6159d4aef19c4d610a4605adecbc6505ae7bd3fd2e7735f4712f3f08f1d",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-sources.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "e040ab1cdcae3400fb4ad7891a32b5acd4420475604fd930c2605dd10c242775",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-preview.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "715328d3b744a2f16e76a616051958eeaab2a0b9e16ed4afa0ff3a981dbeda45",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-codex-editor.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "1e0a58288d89feef04c88c917d2e2cee4aab2f618299422232bab5e4fffef1b5",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-codex-preview.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "ebe6e4e0e2e979697cf80a888049d957d68e84bdc0f8a57b258f3aeda0e3e642",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-calavera-editor.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "f07e73e8ec19ac65d6ad4156c707dbb5597184b93620f1c43c6e848b9ff199b8",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-calavera-preview.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "2a2176f761a3622b7a0d49a3c404cd91214b303b80291a4e1adf65e882f5198d",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-hero.png",
+        "width": 320,
+        "height": 844,
+        "sha256": "cd1e334d3a021be1dd86ed1b084dc3232dd579e4b2e0cf91c8ad517d61818a9f",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-editor.png",
+        "width": 320,
+        "height": 844,
+        "sha256": "7909c2c6d6a47e4cbc8ae6ac7ab034799df34626e43be62e9ce102734e69509b",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-sources.png",
+        "width": 320,
+        "height": 844,
+        "sha256": "b6dd288f4f6e6ca7e529dd6c9281e5a05532e15513d5c9b9dce49f4e322fea5f",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-preview.png",
+        "width": 320,
+        "height": 844,
+        "sha256": "f8112e1b9905383063698d48b28923ff863252f0ce76cfb71b4d5cf48662432d",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-no-js.png",
+        "width": 390,
+        "height": 844,
+        "sha256": "6a493a0a5ccd5a229d26226a1d02b739434146124134f99df38f2e5baea2f95f",
+        "reviewed_visually": true,
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      }
+    ],
+    "print_page_renders": [
+      {
+        "name": "print-a4-1.png",
+        "bytes": 83990,
+        "sha256": "4fd06c5af691226d38466da31909efb2e0d35560caf6a582fb2bd783dcaf75ea",
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "name": "print-a4-2.png",
+        "bytes": 11294,
+        "sha256": "d72ff02c56876804dbd264f0c78783bb451e6563f0b7e39f823cac00a5ab478c",
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "name": "print-letter-1.png",
+        "bytes": 76324,
+        "sha256": "b7606da783c897108453266670f423b488559a1a8534cb0dce6c2eb368424ee6",
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": false,
+        "human_review": false,
+        "retained_locally": false
+      },
+      {
+        "name": "print-letter-2.png",
+        "bytes": 19380,
+        "sha256": "ad9c0615cee040f45a078ac131bbc66a305ddd1dea1380398923a7bd5cc0dc7a",
+        "independent_ai_visual_review": true,
+        "root_ai_visual_review": true,
+        "human_review": false,
+        "retained_locally": false
+      }
+    ],
+    "independent_ai_viewed_viewport_images": 16,
+    "root_ai_viewed_viewport_images": 8,
+    "independent_ai_viewed_final_print_pages": 4,
+    "root_ai_viewed_final_print_pages": 2,
+    "findings": "Clear issue-to-evidence-to-review sequence, desktop two-column and mobile single-column workspace. Headings and form controls fit at 320px; inert addresses wrap in preview and remain single-line editable inputs. Codex paper controls and Calavera purple preview are legible in the inspected 390px views, with nonblocking decoration. All five appearance choices remain. Final print samples have white page margins, complete text and no clipped content. Viewport captures are scrolled crops, not complete-page or full Unicode-coverage claims.",
+    "remaining_blockers": []
+  },
+  "limits": [
+    "No physical mobile device, screen reader, assistive-technology user study, complete Unicode font coverage or universal accessibility certification.",
+    "Sample normal briefs print on two A4/Letter pages; arbitrary maximum-length drafts are not promised to fit two pages. Browser storage and exported/printed copies are not encrypted or securely deleted by this feature.",
+    "Independent browser checks do not replace root full-suite, staged-blob review, pull-request review, publication approval workflow or live Vercel verification.",
+    "The author implementation ledger preserves an initial historical 84 focused passes including 23 new cases, and its later print-fix addendum reports 25 feature-module passes including two actual PDF corner regressions. This reviewer did not rerun or relabel those counts as independent evidence."
+  ],
+  "capture_retention": "Fictional local screenshots, print artifacts, downloaded TXT and review harness/results were held in the owned local review folder until independent and root AI visual review, then removed. No image, PDF, raw source body or draft text is published by this ledger. Names, byte counts and SHA-256 below document the removed local files.",
+  "local_capture_cleanup": {
+    "directory": "steward-local-brief-review-1210",
+    "verified_absolute_target": "C:\\ZOTHEOS-Web\\steward-local-brief-review-1210",
+    "files": [
+      {
+        "path": "steward-local-brief-review-1210/1440-editor.png",
+        "bytes": 140825,
+        "sha256": "399a7941f7180ec5b3824593c427ed2df484e28255ef56c1b555044e221b9b36"
+      },
+      {
+        "path": "steward-local-brief-review-1210/1440-hero.png",
+        "bytes": 107603,
+        "sha256": "5fd431aec7079610869c2918715b4a5dd0ca47f22867092a0686c735f0781de0"
+      },
+      {
+        "path": "steward-local-brief-review-1210/1440-preview.png",
+        "bytes": 147875,
+        "sha256": "dae54ee7dbfb0e30f8f7a7f3f4bb1d2c56d55a29d4e53090244a5eb5029e05d3"
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-editor.png",
+        "bytes": 52126,
+        "sha256": "7909c2c6d6a47e4cbc8ae6ac7ab034799df34626e43be62e9ce102734e69509b"
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-hero.png",
+        "bytes": 54766,
+        "sha256": "cd1e334d3a021be1dd86ed1b084dc3232dd579e4b2e0cf91c8ad517d61818a9f"
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-preview.png",
+        "bytes": 52925,
+        "sha256": "f8112e1b9905383063698d48b28923ff863252f0ce76cfb71b4d5cf48662432d"
+      },
+      {
+        "path": "steward-local-brief-review-1210/320-sources.png",
+        "bytes": 42757,
+        "sha256": "b6dd288f4f6e6ca7e529dd6c9281e5a05532e15513d5c9b9dce49f4e322fea5f"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-calavera-editor.png",
+        "bytes": 196615,
+        "sha256": "f07e73e8ec19ac65d6ad4156c707dbb5597184b93620f1c43c6e848b9ff199b8"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-calavera-preview.png",
+        "bytes": 229523,
+        "sha256": "2a2176f761a3622b7a0d49a3c404cd91214b303b80291a4e1adf65e882f5198d"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-codex-editor.png",
+        "bytes": 60368,
+        "sha256": "1e0a58288d89feef04c88c917d2e2cee4aab2f618299422232bab5e4fffef1b5"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-codex-preview.png",
+        "bytes": 58132,
+        "sha256": "ebe6e4e0e2e979697cf80a888049d957d68e84bdc0f8a57b258f3aeda0e3e642"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-editor.png",
+        "bytes": 58527,
+        "sha256": "a6cca6159d4aef19c4d610a4605adecbc6505ae7bd3fd2e7735f4712f3f08f1d"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-hero.png",
+        "bytes": 65193,
+        "sha256": "6a493a0a5ccd5a229d26226a1d02b739434146124134f99df38f2e5baea2f95f"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-no-js.png",
+        "bytes": 65193,
+        "sha256": "6a493a0a5ccd5a229d26226a1d02b739434146124134f99df38f2e5baea2f95f"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-preview.png",
+        "bytes": 56666,
+        "sha256": "715328d3b744a2f16e76a616051958eeaab2a0b9e16ed4afa0ff3a981dbeda45"
+      },
+      {
+        "path": "steward-local-brief-review-1210/390-sources.png",
+        "bytes": 45596,
+        "sha256": "e040ab1cdcae3400fb4ad7891a32b5acd4420475604fd930c2605dd10c242775"
+      },
+      {
+        "path": "steward-local-brief-review-1210/action-brief-a4.pdf",
+        "bytes": 102127,
+        "sha256": "ac559c8b276e25a76a6f8fa5423f4d28cb5b83fda33da9123a74e9f3e0161bc7"
+      },
+      {
+        "path": "steward-local-brief-review-1210/action-brief-letter.pdf",
+        "bytes": 102495,
+        "sha256": "e9f7ac5c350aeacac8bd4ec1b405b570b763d1d361b54760bb91f74bcf4497c6"
+      },
+      {
+        "path": "steward-local-brief-review-1210/actual-generated-page-review.json",
+        "bytes": 25633,
+        "sha256": "f4654f5abc08650cdf3944d7e6b685f6aa58bf7381aa772a248feba150f29a28"
+      },
+      {
+        "path": "steward-local-brief-review-1210/downloaded-zotheos-action-brief.txt",
+        "bytes": 1953,
+        "sha256": "0098c930191e7cf97542665df1ec5796254bf375c4f6453db25363cc791a78f7"
+      },
+      {
+        "path": "steward-local-brief-review-1210/downloads/29256c6c-4078-40c4-a4cc-2b7892f9a50b",
+        "bytes": 1953,
+        "sha256": "0098c930191e7cf97542665df1ec5796254bf375c4f6453db25363cc791a78f7"
+      },
+      {
+        "path": "steward-local-brief-review-1210/finalize.py",
+        "bytes": 10123,
+        "sha256": "84780c94827f23d373569970d79ad73d06f41405e6fc4b0a3f566cdc5aabc45f"
+      },
+      {
+        "path": "steward-local-brief-review-1210/initial-phase-review.json",
+        "bytes": 23415,
+        "sha256": "7c4ade38e07f663161c0db4c7fa3daede24b8630f000240596d158b5da039a71"
+      },
+      {
+        "path": "steward-local-brief-review-1210/print-a4-1.png",
+        "bytes": 83990,
+        "sha256": "4fd06c5af691226d38466da31909efb2e0d35560caf6a582fb2bd783dcaf75ea"
+      },
+      {
+        "path": "steward-local-brief-review-1210/print-a4-2.png",
+        "bytes": 11294,
+        "sha256": "d72ff02c56876804dbd264f0c78783bb451e6563f0b7e39f823cac00a5ab478c"
+      },
+      {
+        "path": "steward-local-brief-review-1210/print-letter-1.png",
+        "bytes": 76324,
+        "sha256": "b7606da783c897108453266670f423b488559a1a8534cb0dce6c2eb368424ee6"
+      },
+      {
+        "path": "steward-local-brief-review-1210/print-letter-2.png",
+        "bytes": 19380,
+        "sha256": "ad9c0615cee040f45a078ac131bbc66a305ddd1dea1380398923a7bd5cc0dc7a"
+      },
+      {
+        "path": "steward-local-brief-review-1210/review.py",
+        "bytes": 18550,
+        "sha256": "e96cea6aeed27aadbb99e84a3808de57cbbed1105636334af0ee7837e02893de"
+      }
+    ],
+    "removed_file_count": 28,
+    "removed_bytes": 1911927,
+    "removed_directory_count": 2,
+    "completed_at": "2026-12-10T21:19:52.430923Z"
+  }
+}

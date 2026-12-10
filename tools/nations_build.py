@@ -40,6 +40,7 @@ import nations_lib as L  # noqa: E402
 import nations_directory as D  # noqa: E402
 from nations_context import Context  # noqa: E402
 import nations_pathways as P  # noqa: E402
+import nations_action_brief as AB  # noqa: E402
 import appearance_assets as AA  # noqa: E402
 from nations_fold import fold, js as fold_js  # noqa: E402
 
@@ -47,7 +48,7 @@ SITE = "https://zotheos.org"
 URL_OK = re.compile(r'^https://[^\s"<>]+$')
 KIND_LABEL = {"today": "Today", "language": "Language", "land": "Land", "governance": "Governance",
               "culture": "Culture", "population": "Population", "history": "History", "achievement": "Achievement"}
-SUPPORT = [("paths-to-action", "Paths To Action"), ("about", "How this is made"), ("sources", "Sources"), ("resources", "Resources"), ("directory", "Directory"), ("coverage", "Coverage And Gaps"), ("credits", "Credits"),
+SUPPORT = [("paths-to-action", "Paths To Action"), ("action-brief", "Action Brief Builder"), ("about", "How this is made"), ("sources", "Sources"), ("resources", "Resources"), ("directory", "Directory"), ("coverage", "Coverage And Gaps"), ("credits", "Credits"),
            ("verification", "Verification"), ("for-nations", "For nations"), ("changes", "Corrections and removals")]
 NAV = [("Theater", "/theater", None), ("Today", "/nations#today", "hub"), ("Find", "/nations#find", None), ("Regions", "/nations#regions", None),
        ("Coverage", "/nations/coverage", "coverage"), ("About", "/nations/about", "about"),
@@ -331,14 +332,14 @@ class Builder:
         return text + "\n"
 
     # ---- page frame
-    def frame(self, page_key, path, title, description, body, hub=False):
+    def frame(self, page_key, path, title, description, body, hub=False, policy=None):
         cur = lambda k: ' aria-current="page"' if k is not None and k == page_key else ""
         nav = "\n".join(f'      <a href="{esc(h)}"{cur(k)}>{esc(t)}</a>' for t, h, k in NAV)
         sheet = "\n".join(
             f'    <li><a href="{esc(h)}"{cur(k)}><span class="ns-num" aria-hidden="true">{maya(i + 1)}</span>'
             f'<span class="ns-name">{esc(t)}</span></a></li>' for i, (t, h, k) in enumerate(SHEET))
         header = render(self.part("header.html"), {"nav_links": nav, "sheet_links": sheet})
-        policy = self.hub_policy if hub else self.page_policy
+        policy = policy or (self.hub_policy if hub else self.page_policy)
         head = render(self.part("head.html"), {
             "csp": L_meta(policy), "title": title, "description": description, "canonical": SITE + path,
             "bootstrap": self.bootstrap, "fonts_brand": self.fonts_brand, "fonts_names": self.fonts_names,
@@ -348,8 +349,8 @@ class Builder:
         scripts = AA.scripts(self.root)
         return head, footer, scripts
 
-    def page(self, page_key, path, title, description, body):
-        head, footer, scripts = self.frame(page_key, path, title, description, body)
+    def page(self, page_key, path, title, description, body, policy=None):
+        head, footer, scripts = self.frame(page_key, path, title, description, body, policy=policy)
         return render(self.tpl("page"), {"head": head, "body": body, "footer": footer, "scripts": scripts})
 
     # ---- shared fragments
@@ -625,7 +626,7 @@ class Builder:
     # ---- support pages
     def support_pages(self):
         return {
-            "paths-to-action": self.pathways(), "about": self.about(), "sources": self.sources(), "resources": self.resources(), "directory": self.directory_page(), "coverage": self.coverage_page(),
+            "paths-to-action": self.pathways(), "action-brief": self.action_brief(), "about": self.about(), "sources": self.sources(), "resources": self.resources(), "directory": self.directory_page(), "coverage": self.coverage_page(),
             "credits": self.credits(), "verification": self.verification(), "for-nations": self.for_nations(),
             "changes": self.changes_page(), **self.brief_sheets()}
 
@@ -644,6 +645,14 @@ class Builder:
     def pathways(self):
         return self.sp("paths-to-action", P.render(self.root, self.m),
                        "Practical, source-linked pathways for Indigenous people and Nations: land, representation, language, evidence and reader-controlled next steps.")
+
+    def action_brief(self):
+        body, extra_scripts = AB.render(self.root, self.m)
+        hashes = [b64hash(self.bootstrap)] + [b64hash(s) for s in extra_scripts] + [b64hash(self.appearance), b64hash(rd(os.path.join(self.root, AA.EFFECTS)))]
+        self.action_brief_policy = POLICY.format(scripts=" ".join(dict.fromkeys(hashes)), connect="'none'")
+        return self.page("action-brief", AB.ROUTE, "Action Brief Builder | Indigenous nations today",
+                         "Prepare one decision with three source notes, open questions and a next review. A private browser draft with optional device save, TXT download and print.",
+                         body, policy=self.action_brief_policy)
 
     def about(self):
         g = self.m.universe["global"]
@@ -1094,7 +1103,9 @@ class Builder:
         ours = [
             {"source": "/nations", "headers": [{"key": "Content-Security-Policy", "value": self.hub_policy}]},
             {"source": "/nations.html", "headers": [{"key": "Content-Security-Policy", "value": self.hub_policy}]},
-            {"source": "/nations/(.*)", "headers": [{"key": "Content-Security-Policy", "value": self.page_policy}]},
+            {"source": "/nations/((?!action-brief(?:\\.html)?$).*)", "headers": [{"key": "Content-Security-Policy", "value": self.page_policy}]},
+            {"source": "/nations/action-brief", "headers": [{"key": "Content-Security-Policy", "value": self.action_brief_policy}]},
+            {"source": "/nations/action-brief.html", "headers": [{"key": "Content-Security-Policy", "value": self.action_brief_policy}]},
             {"source": "/static/nations/(.*)\\.([0-9a-f]{8})\\.(json|css)",
              "headers": [{"key": "Cache-Control", "value": "public, max-age=31536000, immutable"}]},
             {"source": "/static/nations/(index|status|coverage|news)\\.json",
@@ -1102,7 +1113,7 @@ class Builder:
             {"source": "/static/nations/search\\.json",
              "headers": [{"key": "Cache-Control", "value": "public, max-age=3600, must-revalidate"}]},
         ]
-        mine = {e["source"] for e in ours}
+        mine = {e["source"] for e in ours} | {"/nations/(.*)"}
         conf["headers"] = [e for e in conf.get("headers", []) if e.get("source") not in mine] + ours
         reds = [{"source": f"/nations/{old}", "destination": f"/nations/{new}", "permanent": True}
                 for old, new in sorted(self.m.redirects.items())]

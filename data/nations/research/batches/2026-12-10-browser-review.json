@@ -1,0 +1,1646 @@
+{
+  "version": 1,
+  "kind": "independent-generated-browser-review",
+  "station": "MELLO-MOOSE",
+  "reviewer": "AI child agent /root/cskt_1209",
+  "started_at": "2026-12-10T21:05:41.828179+00:00",
+  "finished_at": "2026-12-10T21:05:52.315729+00:00",
+  "branch": "codex/action-brief-nations-2026-12-10",
+  "browser": "Chrome 158.0.8127.108",
+  "status": "passed-root-ai-visual-review-complete",
+  "method": "Actual generated local bytes at zotheos.org URLs with actual vercel.json headers. All offsite requests aborted. No audiovisual playback, provider startup, remote artwork rendering or caption synchronization was reviewed.",
+  "matrix": {
+    "pages": 5,
+    "widths": [
+      1440,
+      390,
+      320
+    ],
+    "heights": {
+      "1440": 900,
+      "390": 844,
+      "320": 844
+    },
+    "cases": 15,
+    "device_scale_factor": 1,
+    "reduced_motion": true
+  },
+  "results": [
+    {
+      "page": "hub",
+      "path": "/nations",
+      "width": 1440,
+      "height": 900,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Native Nations search available",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Search finds new own-named Chehalis profile",
+          "passed": true,
+          "actual": "Confederated Tribes of the Chehalis Reservation\nUS West and Pacific Northwest · Chehalis Reservation near Oakville, southwestern Washington, United States"
+        },
+        {
+          "check": "Search keyboard ArrowDown reaches profile",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Search profile link has 44px target",
+          "passed": true,
+          "actual": {
+            "count": 1,
+            "minimum_height": 85.0625,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 1440,
+            "viewport": 1440,
+            "body": 1440,
+            "header": 73
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "directory",
+      "path": "/nations/directory",
+      "width": 1440,
+      "height": 900,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Exact federal-directory name is retained",
+          "passed": true,
+          "actual": "Confederated Tribes of the Chehalis Reservation"
+        },
+        {
+          "check": "Directory crosswalk opens researched Chehalis profile",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Own website destination retained",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Directory researched-profile link accepts keyboard focus",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Filtered directory reading/source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 2,
+            "minimum_height": 70.78125,
+            "under_44": []
+          }
+        },
+        {
+          "check": "Read First Matching Name focuses the matching name heading",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 1440,
+            "viewport": 1440,
+            "body": 1440,
+            "header": 73
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "chehalis",
+      "path": "/nations/confederated-tribes-chehalis-reservation-us-wa",
+      "width": 1440,
+      "height": 900,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Own profile full name matches canonical record",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Chehalis Tribe alias remains distinct from full government name",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four exact approved facts are visible",
+          "passed": true,
+          "actual": [
+            "The Tribe’s overview dates the reservation’s establishment by executive order to July 1864.",
+            "The Tribe’s timeline records the 1855 Chehalis River Treaty Council ending without an agreement.",
+            "The Tribe’s overview describes a confederacy of smaller bands and villages.",
+            "The Historic Preservation Office describes language promotion, archive management and historical learning for Tribal members."
+          ]
+        },
+        {
+          "check": "All four actual source-check dates remain December 10",
+          "passed": true,
+          "actual": [
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10"
+          ]
+        },
+        {
+          "check": "Source links retain both distinct About Us facts",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Historical event years are separate from current check dates",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Native facts navigation focuses the section heading",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four fact-source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 4,
+            "minimum_height": 44,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 1440,
+            "viewport": 1440,
+            "body": 1440,
+            "header": 73
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "paths",
+      "path": "/nations/paths-to-action",
+      "width": 1440,
+      "height": 900,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Guide hero links to the working builder route",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All ten pathway entries select only a known public guide",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Approved Native Hawaiian institutional-role paragraph is present",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Generated Hawaiian paragraph is exact canonical text",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "SCHHA coalition, HCDC mission and unverified program powers remain distinct",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Community-economies own sources are linked",
+          "passed": true,
+          "actual": [
+            "schha-institution-roles",
+            "hcdc-institution-roles"
+          ]
+        },
+        {
+          "check": "Prepare A Brief anchor transfers keyboard focus",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Hawaiian sources and builder/print links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 9,
+            "minimum_height": 44,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 1440,
+            "viewport": 1440,
+            "body": 1440,
+            "header": 73
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "dakota",
+      "path": "/theater",
+      "width": 1440,
+      "height": 900,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Featured screening remains Yanuni at entry",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Theater has 248 distinct records",
+          "passed": true,
+          "actual": 248
+        },
+        {
+          "check": "35 records are complete films",
+          "passed": true,
+          "actual": 35
+        },
+        {
+          "check": "All 247 prior player/caption/preview hold attributes are unchanged",
+          "passed": true,
+          "actual": {
+            "old_records": 247,
+            "changed": []
+          }
+        },
+        {
+          "check": "New complete film retains difficult-content preview hold",
+          "passed": true,
+          "actual": "hold-note"
+        },
+        {
+          "check": "Selected complete edition ID/classification are exact",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Upload year is not presented as original production year",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Selected story shows complete-film type and edition-specific 78m10s runtime",
+          "passed": true,
+          "actual": {
+            "kind": "Full Film",
+            "runtime": "78m 10s · YouTube Edition"
+          }
+        },
+        {
+          "check": "Selected original production year is hidden when unknown",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Selected story separates July 2012 upload from unknown original year",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Executions/violence/trauma/substance-use warning is shown before watching",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Caption-track metadata remains qualified; no verified authorship, playback or access claim",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Mounted selected player uses the exact edition and autoplay=0",
+          "passed": true,
+          "actual": [
+            "https://www.youtube-nocookie.com/embed/1pX6FBSUyQI?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1&cc_lang_pref=en"
+          ]
+        },
+        {
+          "check": "Official viewing link preserves authorized publisher edition",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Native Sources And Checks opens with the keyboard",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four exact new source destinations are visible",
+          "passed": true,
+          "actual": [
+            "https://www.smoothfeather.com/dakota38",
+            "https://www.youtube.com/user/SmoothFeather",
+            "https://www.youtube.com/watch?v=1pX6FBSUyQI",
+            "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1pX6FBSUyQI&format=json"
+          ]
+        },
+        {
+          "check": "All four new source checks retain actual December 10 dates",
+          "passed": true,
+          "actual": [
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10"
+          ]
+        },
+        {
+          "check": "Selected film source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 4,
+            "minimum_height": 44,
+            "under_44": []
+          }
+        },
+        {
+          "check": "Inhabitants remains its official Vimeo trailer",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Private Inhabitants YouTube ID is never mounted",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 1440,
+            "viewport": 1440,
+            "body": 1440,
+            "header": 73
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "hub",
+      "path": "/nations",
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Native Nations search available",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Search finds new own-named Chehalis profile",
+          "passed": true,
+          "actual": "Confederated Tribes of the Chehalis Reservation\nUS West and Pacific Northwest · Chehalis Reservation near Oakville, southwestern Washington, United States"
+        },
+        {
+          "check": "Search keyboard ArrowDown reaches profile",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Search profile link has 44px target",
+          "passed": true,
+          "actual": {
+            "count": 1,
+            "minimum_height": 102.65625,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 390,
+            "viewport": 390,
+            "body": 390,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "directory",
+      "path": "/nations/directory",
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Exact federal-directory name is retained",
+          "passed": true,
+          "actual": "Confederated Tribes of the Chehalis Reservation"
+        },
+        {
+          "check": "Directory crosswalk opens researched Chehalis profile",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Own website destination retained",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Directory researched-profile link accepts keyboard focus",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Filtered directory reading/source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 2,
+            "minimum_height": 48.390625,
+            "under_44": []
+          }
+        },
+        {
+          "check": "Read First Matching Name focuses the matching name heading",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 390,
+            "viewport": 390,
+            "body": 390,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "chehalis",
+      "path": "/nations/confederated-tribes-chehalis-reservation-us-wa",
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Own profile full name matches canonical record",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Chehalis Tribe alias remains distinct from full government name",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four exact approved facts are visible",
+          "passed": true,
+          "actual": [
+            "The Tribe’s overview dates the reservation’s establishment by executive order to July 1864.",
+            "The Tribe’s timeline records the 1855 Chehalis River Treaty Council ending without an agreement.",
+            "The Tribe’s overview describes a confederacy of smaller bands and villages.",
+            "The Historic Preservation Office describes language promotion, archive management and historical learning for Tribal members."
+          ]
+        },
+        {
+          "check": "All four actual source-check dates remain December 10",
+          "passed": true,
+          "actual": [
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10"
+          ]
+        },
+        {
+          "check": "Source links retain both distinct About Us facts",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Historical event years are separate from current check dates",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Native facts navigation focuses the section heading",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four fact-source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 4,
+            "minimum_height": 64.1875,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 390,
+            "viewport": 390,
+            "body": 390,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "paths",
+      "path": "/nations/paths-to-action",
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Guide hero links to the working builder route",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All ten pathway entries select only a known public guide",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Approved Native Hawaiian institutional-role paragraph is present",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Generated Hawaiian paragraph is exact canonical text",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "SCHHA coalition, HCDC mission and unverified program powers remain distinct",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Community-economies own sources are linked",
+          "passed": true,
+          "actual": [
+            "schha-institution-roles",
+            "hcdc-institution-roles"
+          ]
+        },
+        {
+          "check": "Prepare A Brief anchor transfers keyboard focus",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Hawaiian sources and builder/print links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 9,
+            "minimum_height": 44,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 390,
+            "viewport": 390,
+            "body": 390,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "dakota",
+      "path": "/theater",
+      "width": 390,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Featured screening remains Yanuni at entry",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Theater has 248 distinct records",
+          "passed": true,
+          "actual": 248
+        },
+        {
+          "check": "35 records are complete films",
+          "passed": true,
+          "actual": 35
+        },
+        {
+          "check": "All 247 prior player/caption/preview hold attributes are unchanged",
+          "passed": true,
+          "actual": {
+            "old_records": 247,
+            "changed": []
+          }
+        },
+        {
+          "check": "New complete film retains difficult-content preview hold",
+          "passed": true,
+          "actual": "hold-note"
+        },
+        {
+          "check": "Selected complete edition ID/classification are exact",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Upload year is not presented as original production year",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Selected story shows complete-film type and edition-specific 78m10s runtime",
+          "passed": true,
+          "actual": {
+            "kind": "Full Film",
+            "runtime": "78m 10s · YouTube Edition"
+          }
+        },
+        {
+          "check": "Selected original production year is hidden when unknown",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Selected story separates July 2012 upload from unknown original year",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Executions/violence/trauma/substance-use warning is shown before watching",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Caption-track metadata remains qualified; no verified authorship, playback or access claim",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Mounted selected player uses the exact edition and autoplay=0",
+          "passed": true,
+          "actual": [
+            "https://www.youtube-nocookie.com/embed/1pX6FBSUyQI?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1&cc_lang_pref=en"
+          ]
+        },
+        {
+          "check": "Official viewing link preserves authorized publisher edition",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Native Sources And Checks opens with the keyboard",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four exact new source destinations are visible",
+          "passed": true,
+          "actual": [
+            "https://www.smoothfeather.com/dakota38",
+            "https://www.youtube.com/user/SmoothFeather",
+            "https://www.youtube.com/watch?v=1pX6FBSUyQI",
+            "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1pX6FBSUyQI&format=json"
+          ]
+        },
+        {
+          "check": "All four new source checks retain actual December 10 dates",
+          "passed": true,
+          "actual": [
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10"
+          ]
+        },
+        {
+          "check": "Selected film source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 4,
+            "minimum_height": 44,
+            "under_44": []
+          }
+        },
+        {
+          "check": "Inhabitants remains its official Vimeo trailer",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Private Inhabitants YouTube ID is never mounted",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 390,
+            "viewport": 390,
+            "body": 390,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "hub",
+      "path": "/nations",
+      "width": 320,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Native Nations search available",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Search finds new own-named Chehalis profile",
+          "passed": true,
+          "actual": "Confederated Tribes of the Chehalis Reservation\nUS West and Pacific Northwest · Chehalis Reservation near Oakville, southwestern Washington, United States"
+        },
+        {
+          "check": "Search keyboard ArrowDown reaches profile",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Search profile link has 44px target",
+          "passed": true,
+          "actual": {
+            "count": 1,
+            "minimum_height": 125.53125,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 320,
+            "viewport": 320,
+            "body": 320,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "directory",
+      "path": "/nations/directory",
+      "width": 320,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Exact federal-directory name is retained",
+          "passed": true,
+          "actual": "Confederated Tribes of the Chehalis Reservation"
+        },
+        {
+          "check": "Directory crosswalk opens researched Chehalis profile",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Own website destination retained",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Directory researched-profile link accepts keyboard focus",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Filtered directory reading/source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 2,
+            "minimum_height": 48.390625,
+            "under_44": []
+          }
+        },
+        {
+          "check": "Read First Matching Name focuses the matching name heading",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 320,
+            "viewport": 320,
+            "body": 320,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "chehalis",
+      "path": "/nations/confederated-tribes-chehalis-reservation-us-wa",
+      "width": 320,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Own profile full name matches canonical record",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Chehalis Tribe alias remains distinct from full government name",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four exact approved facts are visible",
+          "passed": true,
+          "actual": [
+            "The Tribe’s overview dates the reservation’s establishment by executive order to July 1864.",
+            "The Tribe’s timeline records the 1855 Chehalis River Treaty Council ending without an agreement.",
+            "The Tribe’s overview describes a confederacy of smaller bands and villages.",
+            "The Historic Preservation Office describes language promotion, archive management and historical learning for Tribal members."
+          ]
+        },
+        {
+          "check": "All four actual source-check dates remain December 10",
+          "passed": true,
+          "actual": [
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10"
+          ]
+        },
+        {
+          "check": "Source links retain both distinct About Us facts",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Historical event years are separate from current check dates",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Native facts navigation focuses the section heading",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four fact-source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 4,
+            "minimum_height": 64.1875,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 320,
+            "viewport": 320,
+            "body": 320,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "paths",
+      "path": "/nations/paths-to-action",
+      "width": 320,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Guide hero links to the working builder route",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All ten pathway entries select only a known public guide",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Approved Native Hawaiian institutional-role paragraph is present",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Generated Hawaiian paragraph is exact canonical text",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "SCHHA coalition, HCDC mission and unverified program powers remain distinct",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Community-economies own sources are linked",
+          "passed": true,
+          "actual": [
+            "schha-institution-roles",
+            "hcdc-institution-roles"
+          ]
+        },
+        {
+          "check": "Prepare A Brief anchor transfers keyboard focus",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Hawaiian sources and builder/print links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 9,
+            "minimum_height": 44,
+            "under_44": []
+          }
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 320,
+            "viewport": 320,
+            "body": 320,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    },
+    {
+      "page": "dakota",
+      "path": "/theater",
+      "width": 320,
+      "height": 844,
+      "checks": [
+        {
+          "check": "Generated route responds with actual local page",
+          "passed": true,
+          "actual": 200
+        },
+        {
+          "check": "Featured screening remains Yanuni at entry",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Theater has 248 distinct records",
+          "passed": true,
+          "actual": 248
+        },
+        {
+          "check": "35 records are complete films",
+          "passed": true,
+          "actual": 35
+        },
+        {
+          "check": "All 247 prior player/caption/preview hold attributes are unchanged",
+          "passed": true,
+          "actual": {
+            "old_records": 247,
+            "changed": []
+          }
+        },
+        {
+          "check": "New complete film retains difficult-content preview hold",
+          "passed": true,
+          "actual": "hold-note"
+        },
+        {
+          "check": "Selected complete edition ID/classification are exact",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Upload year is not presented as original production year",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Selected story shows complete-film type and edition-specific 78m10s runtime",
+          "passed": true,
+          "actual": {
+            "kind": "Full Film",
+            "runtime": "78m 10s · YouTube Edition"
+          }
+        },
+        {
+          "check": "Selected original production year is hidden when unknown",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Selected story separates July 2012 upload from unknown original year",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Executions/violence/trauma/substance-use warning is shown before watching",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Caption-track metadata remains qualified; no verified authorship, playback or access claim",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Mounted selected player uses the exact edition and autoplay=0",
+          "passed": true,
+          "actual": [
+            "https://www.youtube-nocookie.com/embed/1pX6FBSUyQI?autoplay=0&playsinline=1&rel=0&enablejsapi=1&origin=https%3A%2F%2Fzotheos.org&cc_load_policy=1&cc_lang_pref=en"
+          ]
+        },
+        {
+          "check": "Official viewing link preserves authorized publisher edition",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Native Sources And Checks opens with the keyboard",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "All four exact new source destinations are visible",
+          "passed": true,
+          "actual": [
+            "https://www.smoothfeather.com/dakota38",
+            "https://www.youtube.com/user/SmoothFeather",
+            "https://www.youtube.com/watch?v=1pX6FBSUyQI",
+            "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3D1pX6FBSUyQI&format=json"
+          ]
+        },
+        {
+          "check": "All four new source checks retain actual December 10 dates",
+          "passed": true,
+          "actual": [
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10",
+            "2026-12-10"
+          ]
+        },
+        {
+          "check": "Selected film source links have 44px targets",
+          "passed": true,
+          "actual": {
+            "count": 4,
+            "minimum_height": 44,
+            "under_44": []
+          }
+        },
+        {
+          "check": "Inhabitants remains its official Vimeo trailer",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "Private Inhabitants YouTube ID is never mounted",
+          "passed": true,
+          "actual": null
+        },
+        {
+          "check": "No horizontal document overflow",
+          "passed": true,
+          "actual": {
+            "document": 320,
+            "viewport": 320,
+            "body": 320,
+            "header": 65
+          }
+        },
+        {
+          "check": "Actual generated Vercel CSP header is applied",
+          "passed": true,
+          "actual": null
+        }
+      ],
+      "failures": [],
+      "status": "passed"
+    }
+  ],
+  "checks": {
+    "total": 183,
+    "failed": 0,
+    "javascript_exceptions": [],
+    "csp_messages": [],
+    "missing_same_origin_resources": [],
+    "same_origin_get_requests": 207,
+    "offsite_aborted": 32,
+    "offsite_hosts": [
+      "assets.nfbcdn.ca",
+      "i.ytimg.com",
+      "www.youtube-nocookie.com"
+    ],
+    "offsite_abort_console_errors": 26,
+    "other_console_errors": [],
+    "navigations": [
+      "https://zotheos.org/nations",
+      "https://zotheos.org/nations/directory",
+      "https://zotheos.org/nations/confederated-tribes-chehalis-reservation-us-wa",
+      "https://zotheos.org/nations/paths-to-action",
+      "https://zotheos.org/theater",
+      "https://zotheos.org/nations",
+      "https://zotheos.org/nations/directory",
+      "https://zotheos.org/nations/confederated-tribes-chehalis-reservation-us-wa",
+      "https://zotheos.org/nations/paths-to-action",
+      "https://zotheos.org/theater",
+      "https://zotheos.org/nations",
+      "https://zotheos.org/nations/directory",
+      "https://zotheos.org/nations/confederated-tribes-chehalis-reservation-us-wa",
+      "https://zotheos.org/nations/paths-to-action",
+      "https://zotheos.org/theater"
+    ]
+  },
+  "prior_player_hold_regression": {
+    "prior_records": 247,
+    "changed_prior_records": [],
+    "featured_before": "yanuni",
+    "featured_after": "yanuni",
+    "attributes_checked": [
+      "data-preview",
+      "data-provider",
+      "data-video-id",
+      "data-viewing",
+      "data-captions",
+      "data-cap-lang",
+      "data-trailer-id",
+      "data-trailer-captions",
+      "data-trailer-cap-lang"
+    ],
+    "supplementary_check": "Compared all original rendered records, including the actual data-trailer-id/caption attributes, against the generated HTML. No player, preview, caption or selected-edition change was found."
+  },
+  "screenshots": [
+    {
+      "file": "steward-local-browser-1210/hub-chehalis-search-1440.png",
+      "sha256": "36693274eb5d7e7d45f588ca79b33cf1832d348b651a23fcb42ad7bcc1946092",
+      "bytes": 120434,
+      "viewport_width": 1440,
+      "subject": "hub-chehalis-search",
+      "visually_reviewed": true,
+      "visual_reviewer": "Root AI integrator",
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/directory-chehalis-result-1440.png",
+      "sha256": "cf46df83cf06ff202be886f31975276bc0b22657858b5c85b9aaa0d44dc3ae64",
+      "bytes": 97108,
+      "viewport_width": 1440,
+      "subject": "directory-chehalis-result",
+      "visually_reviewed": false,
+      "visual_reviewer": null,
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/chehalis-profile-1440.png",
+      "sha256": "8d0aa88f9fe6fb1009871889bc626a7beb00ed9d4d59cb928d926979cb12fedf",
+      "bytes": 150200,
+      "viewport_width": 1440,
+      "subject": "chehalis-profile",
+      "visually_reviewed": false,
+      "visual_reviewer": null,
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/paths-hawaii-institutional-roles-1440.png",
+      "sha256": "680cbe3fd9fde52efd7997aff2ad6a3273287b79b91831c969f98f86847baf4e",
+      "bytes": 76186,
+      "viewport_width": 1440,
+      "subject": "paths-hawaii-institutional-roles",
+      "visually_reviewed": false,
+      "visual_reviewer": null,
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/theater-dakota-selected-1440.png",
+      "sha256": "a0f9a181fce4584e9afe2ec1aec347a23a1651676f79d9d0671d94438fe24f7f",
+      "bytes": 216432,
+      "viewport_width": 1440,
+      "subject": "theater-dakota-selected",
+      "visually_reviewed": true,
+      "visual_reviewer": "Root AI integrator",
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/hub-chehalis-search-390.png",
+      "sha256": "fe25e89c19670211ecf40fd112e4dca6e133888c181340e2e7c902ba98cb9c28",
+      "bytes": 67112,
+      "viewport_width": 390,
+      "subject": "hub-chehalis-search",
+      "visually_reviewed": false,
+      "visual_reviewer": null,
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/directory-chehalis-result-390.png",
+      "sha256": "baaf2ad725d6f70c70e3757c42663e6750e86d86537fa9752ae23ab084127deb",
+      "bytes": 61478,
+      "viewport_width": 390,
+      "subject": "directory-chehalis-result",
+      "visually_reviewed": false,
+      "visual_reviewer": null,
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/chehalis-profile-390.png",
+      "sha256": "451a7e088e777e1f7b042f9b81517c109643521b072a035039bbe8b24d2ae7ea",
+      "bytes": 130458,
+      "viewport_width": 390,
+      "subject": "chehalis-profile",
+      "visually_reviewed": true,
+      "visual_reviewer": "Root AI integrator",
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/paths-hawaii-institutional-roles-390.png",
+      "sha256": "24ee71510b2e743e20288fefc6760d45e1fe6da8e9f68b7029f6ab46c2ee06d7",
+      "bytes": 72360,
+      "viewport_width": 390,
+      "subject": "paths-hawaii-institutional-roles",
+      "visually_reviewed": true,
+      "visual_reviewer": "Root AI integrator",
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/theater-dakota-selected-390.png",
+      "sha256": "297449f1d84b3f410f5a4af4b81c0d30ce37b430a391769a6d41ad7cea223731",
+      "bytes": 171483,
+      "viewport_width": 390,
+      "subject": "theater-dakota-selected",
+      "visually_reviewed": false,
+      "visual_reviewer": null,
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/chehalis-facts-viewport-390.png",
+      "sha256": "30c45bb309271ce83c8cc49444ef03e050f97d756562eb9ed2aeb2a0919b152d",
+      "bytes": 55523,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "subject": "chehalis-facts-viewport",
+      "viewport_only": true,
+      "visually_reviewed": true,
+      "visual_reviewer": "Root AI integrator",
+      "hash_verified_before_cleanup": true
+    },
+    {
+      "file": "steward-local-browser-1210/dakota-selection-viewport-390.png",
+      "sha256": "cd1c17305e7b19790417364276884cba19e3f5b0738c048650f57db9cf87af9a",
+      "bytes": 51749,
+      "viewport_width": 390,
+      "viewport_height": 844,
+      "subject": "dakota-selection-viewport",
+      "viewport_only": true,
+      "visually_reviewed": true,
+      "visual_reviewer": "Root AI integrator",
+      "hash_verified_before_cleanup": true
+    }
+  ],
+  "source_sha256": {
+    "nations.html": "b5d0c658c027b98f6159a27cb57b096a0e589a9f73df005689fd8f306dd71c22",
+    "nations/directory.html": "6f42d12c714703c453d1e178392db40de8853a03e0695c6f1854f8d7c81799d7",
+    "nations/confederated-tribes-chehalis-reservation-us-wa.html": "0c6b52b70c425276346e61e8fa23c1c80d0527c0935c548181c4f36609698cb1",
+    "nations/paths-to-action.html": "f57c039831edaefdac858c6349da01edc9a980206bb21ba3d68ba7cad034fdfe",
+    "theater.html": "85c13b2d549f76595eaf2d01ac9830a9d566613a92a5f5fdfdb75c3dfe665d6c",
+    "vercel.json": "41707c9a5102e041b12de602a3edd2735c2648c0b4b0a5d1762da3c88da3f5cc",
+    "data/nations/nations.json": "4d489f3e433487d3120b01d98e7c82199de894838987e73c8c6291e010c8388d",
+    "data/nations/pathways.json": "3c00545dc6357328a1147d25a7e5cb54e5bbeeef38174247139b93e49c30be17",
+    "data/theater/films.json": "33cac2004af7878ad21c5ade446870ddb71fc78b39e37ebceb864ddb4ead3327",
+    "data/theater/caption_tracks.json": "dd1eca05bbf517e5300a4abff99e7db57f5dde904b772f43c46132f3571bcc0c",
+    "data/theater/preview_policy.json": "d1f098a8f69e125c4176c71ee18610b11d648c7d559f0625459a38d0eb2f3592",
+    "static/theater/theater.js": "1bb31dc4dff6b61dcd401d2494d2b1085baf8eba6b5e44833cefdf0879198d92",
+    "static/theater/theater.css": "2bf03972ef921f699d2537d268be6a6ac7b9f29fddf8682fdf0b5cb802cd47d9"
+  },
+  "pins_unchanged_after_review": true,
+  "temporary_retention": "All 12 screenshot hashes and byte counts retained here. Root reviewed six named captures; the other six are explicitly unreviewed. Owned screenshots/helper approved for deletion after hash verification; no image publication requested.",
+  "limits": [
+    "No physical device or screen-reader user test.",
+    "Screenshots show aborted external artwork/player placeholders; they do not establish media availability or successful playback.",
+    "Source facts were checked for exact generated presentation against approved canonical records, not newly researched here.",
+    "Caption metadata and reader-facing uncertainty copy were inspected; caption accuracy, authorship and synchronization remain unverified.",
+    "The separate Action Brief Builder was excluded from this independent page review because this agent implemented it.",
+    "Human review and Nation endorsement are not claimed."
+  ],
+  "human_review": false,
+  "nation_endorsement": false,
+  "harness_corrections": {
+    "initial_run": {
+      "cases": 15,
+      "false_checks": 9,
+      "product_edits": 0,
+      "source_pins_unchanged": true,
+      "observation": "Three failed expectation types repeated at all three widths; no JavaScript exceptions, CSP violations or missing same-origin resources were observed."
+    },
+    "diagnosis": [
+      {
+        "check": "Directory Read First focus",
+        "initial_assumption": "The matched list item should be document.activeElement.",
+        "actual_contract": "The established readFirstMatch function focuses the .directory-name heading inside the matched list item and adds tabindex=-1.",
+        "correction": "Check the actual name heading for focus. Existing keyboard behavior was retained."
+      },
+      {
+        "check": "Hawaiian own-source links",
+        "initial_assumption": "The two new source identifiers contain the word hawaii.",
+        "actual_contract": "Canonical source identifiers are schha-institution-roles and hcdc-institution-roles; both exact official source URLs are present in the community-economies chapter.",
+        "correction": "Read those actual canonical IDs and check their URLs in the correct chapter."
+      },
+      {
+        "check": "Selected Full Film runtime",
+        "initial_assumption": "Styled innerText equals title-case data-kind and unstyled runtime.",
+        "actual_contract": "The existing Theater typography transforms display casing. textContent retains the exact Full Film and 78m 10s · YouTube Edition semantic values.",
+        "correction": "Check semantic textContent against the canonical edition and inspect the existing rendered casing through screenshots."
+      }
+    ],
+    "final_run": {
+      "cases": 15,
+      "failed_checks": 0,
+      "all_checks_reexecuted_in_actual_browser": true,
+      "no_expectations_waived": true
+    }
+  },
+  "supplementary_viewport_review": {
+    "checked_at": "2026-12-10T21:07:20.435638+00:00",
+    "reason": "A tall element capture taken while scrolled can stitch the sticky header into the image. These unstitched viewport captures record the actual header and focus result.",
+    "observations": [
+      {
+        "subject": "chehalis-facts-viewport",
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 65
+          },
+          "target": {
+            "x": 16,
+            "y": 199.8125,
+            "width": 358,
+            "height": 30.796875
+          },
+          "focused_id": "nFacts",
+          "scroll_width": 390
+        },
+        "target_below_header": true,
+        "no_horizontal_overflow": true
+      },
+      {
+        "subject": "dakota-selection-viewport",
+        "geometry": {
+          "header": {
+            "x": 0,
+            "y": 0,
+            "width": 390,
+            "height": 65
+          },
+          "target": {
+            "x": 16,
+            "y": 183.90625,
+            "width": 358,
+            "height": 33.25
+          },
+          "focused_id": "theaterTitle",
+          "scroll_width": 390
+        },
+        "target_below_header": true,
+        "no_horizontal_overflow": true
+      }
+    ],
+    "javascript_exceptions": [],
+    "offsite_requests_aborted": 10,
+    "product_edits": 0
+  },
+  "pins_unchanged_after_supplementary_review": true,
+  "root_visual_critique": {
+    "reviewer": "Root AI integrator",
+    "recorded_at": "2026-12-10T21:08:31.024048+00:00",
+    "human_review": false,
+    "reviewed_count": 6,
+    "reviewed_files": [
+      "steward-local-browser-1210/hub-chehalis-search-1440.png",
+      "steward-local-browser-1210/theater-dakota-selected-1440.png",
+      "steward-local-browser-1210/chehalis-profile-390.png",
+      "steward-local-browser-1210/paths-hawaii-institutional-roles-390.png",
+      "steward-local-browser-1210/chehalis-facts-viewport-390.png",
+      "steward-local-browser-1210/dakota-selection-viewport-390.png"
+    ],
+    "unreviewed_count": 6,
+    "observations": [
+      "Chehalis own government name and four facts are readable, with attribution, historical years and December 10 check dates distinguished.",
+      "The Native Hawaiian institutional-role paragraph wraps readably and preserves distinctions among coalition, separately named corporation and unverified program powers or benefits.",
+      "Dakota 38 shows Full Film classification, 78m 10s YouTube edition runtime, difficult-content warning and Play-first behavior.",
+      "The two unstitched 390px viewport captures confirm the 65px sticky header and focused headings below it, with no obscuring or horizontal overflow.",
+      "The desktop Nations search displays the exact researched Chehalis name and profile result.",
+      "Tall element captures taken while scrolled can stitch a sticky header into the image. The supplementary viewport captures establish the actual visible header behavior.",
+      "External provider images and player content are blank because network requests were deliberately aborted; artwork, audiovisual playback and caption quality were not verified."
+    ],
+    "physical_device_test": false,
+    "other_six_screenshots_visually_reviewed": false
+  },
+  "local_cleanup": {
+    "completed": true,
+    "checked_at": "2026-12-10T21:08:31.100051+00:00",
+    "path": "steward-local-browser-1210",
+    "scope": "Only the verified owned browser fixture folder. Public ledger retains screenshot hashes, observations and exact review limits."
+  }
+}

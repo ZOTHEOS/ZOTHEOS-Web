@@ -1,0 +1,142 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-10",
+  "prepared_at": "2026-12-10T20:48:48.093902+00:00",
+  "status": "candidate-for-independent-review",
+  "review_kind": "AI-assisted bounded Native Hawaiian institutional-unit and source-stage research, not Nation/recognition enumeration",
+  "subject_task": "followup-native-hawaiian-typed-inventories",
+  "source_id": "schha-own-institutions-2026-12-10",
+  "typed_cases": [
+    {
+      "name": "Sovereign Council of Hawaiian Homestead Associations",
+      "abbreviation": "SCHHA",
+      "unit": "association_coalition",
+      "own_source": "https://hawaiianhomesteads.org/about-schha/",
+      "short_exact_evidence": "all-volunteer Homestead Beneficiary Association",
+      "scope": "Own page describes an association/coalition and advocacy, civic education and consultation initiatives. No universal Native Hawaiian mandate, recognition, citizenship or legal decision power inferred."
+    },
+    {
+      "name": "Homestead Community Development Corporation",
+      "abbreviation": "HCDC",
+      "unit": "nonprofit_organization_own_description",
+      "own_source": "https://hawaiianhomesteads.org/about-hcdc/",
+      "short_exact_evidence": "HCDC is dedicated to affordable housing",
+      "scope": "Own page describes a separately named nonprofit with a housing, economic-development and capacity-building mission. Not independently checked incorporation status, actual vacancy, available funding or measured outcomes."
+    }
+  ],
+  "receipts": [
+    {
+      "url": "https://hawaiianhomesteads.org/robots.txt",
+      "attempt_started_at": "2026-12-10T20:43:45.083671+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response is a temporary local review capture only; publication retains metadata, short evidence and original summaries.",
+      "final_url": "https://hawaiianhomesteads.org/robots.txt",
+      "http_status": 200,
+      "retrieved_at": "2026-12-10T20:43:45.889337+00:00",
+      "body_bytes": 177,
+      "sha256": "4ae06fc6d2efcec6c8d4f0080f545b403c94058a9606d319448fb2471af8a5fd",
+      "content_type": "text/plain; charset=utf-8",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaii-1210/robots.body.txt",
+        "publicly_retained": false
+      },
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-robots.receipt.json"
+    },
+    {
+      "url": "https://hawaiianhomesteads.org/schha/",
+      "attempt_started_at": "2026-12-10T20:43:59.368137+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response is a temporary local review capture only; publication retains metadata, short evidence and original summaries.",
+      "final_url": "https://hawaiianhomesteads.org/schha/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-10T20:44:00.513624+00:00",
+      "body_bytes": 102591,
+      "sha256": "e3151fd20c1ea045d69ac52059bd71a9386f055d8b61c8fd8fd4d1f0f15c2458",
+      "content_type": "text/html; charset=UTF-8",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaii-1210/schha.body.html",
+        "publicly_retained": false
+      },
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-schha.receipt.json"
+    },
+    {
+      "url": "https://hawaiianhomesteads.org/about-schha/",
+      "attempt_started_at": "2026-12-10T20:44:30.085312+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response is a temporary local review capture only; publication retains metadata, short evidence and original summaries.",
+      "final_url": "https://hawaiianhomesteads.org/about-schha/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-10T20:44:31.323088+00:00",
+      "body_bytes": 106886,
+      "sha256": "c6935a2e76ca84ee2b10fb2062981a0d52371496966f4e2aa65773e95e4faea6",
+      "content_type": "text/html; charset=UTF-8",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaii-1210/about-schha.body.html",
+        "publicly_retained": false
+      },
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-about-schha.receipt.json"
+    },
+    {
+      "url": "https://hawaiianhomesteads.org/about-hcdc/",
+      "attempt_started_at": "2026-12-10T20:44:54.070899+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response is a temporary local review capture only; publication retains metadata, short evidence and original summaries.",
+      "final_url": "https://hawaiianhomesteads.org/about-hcdc/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-10T20:44:55.442950+00:00",
+      "body_bytes": 123991,
+      "sha256": "02282aeb0f6560ff328b7a7e79c26e79bbe517dde5882b68af668e81c83391dd",
+      "content_type": "text/html; charset=UTF-8",
+      "local_capture_at_review": {
+        "filename": "steward-local-hawaii-1210/about-hcdc.body.html",
+        "publicly_retained": false
+      },
+      "record": "data/nations/research/receipts/2026-12-10-hawaii-about-hcdc.receipt.json"
+    }
+  ],
+  "source_limits": [
+    "SCHHA/associations, specific homestead communities, HCDC and state/federal agencies remain distinct units. This is one bounded institutional case, not a complete Hawaiian inventory or a single governing body. No new canonical Nation or people count.",
+    "The older SCHHA page lists policy proposals dated2001to2018 and a2010incorporation account; HCDC About says founded2009. These labels are not silently harmonized or used as current enacted law, legal incorporation date or program availability.",
+    "The current About page labels2023to2027leadership and shows2026conference registration with2025highlights. No current officeholder, open event, enrollment/ancestry rule, member/contact dataset, application, rental vacancy, loan, budget or trust-acreage claim is imported.",
+    "No linked membership/application/enrollment system, staff biography, document/PDF, donation, social page, image/media or contact was opened. Full HTML includes public names/contact text but none is imported into the public typed cases or Paths proposal.",
+    "Measured robots permit public paths; no longer delay declared. Four source response/attempt clocks are actual and helper enforces at least3.2seconds after completed same-origin responses. No substantive reuse policy was linked in captured navigation/footer; robots permission is not blanket rights approval. Only original limited factual role summaries proposed."
+  ],
+  "proposed_paths_change": {
+    "chapter": "community-economies",
+    "step_index": 1,
+    "append_text": " For a Native Hawaiian institutional example, the Sovereign Council of Hawaiian Homestead Associations describes itself as a coalition of homestead beneficiary associations. The separately named Homestead Community Development Corporation describes a mission in housing, economic development and community capacity building. In your brief, distinguish the community, the association or coalition speaking, and the body responsible for a program decision. Record each stated role and source; mark funding, eligibility, opening dates and decision powers as unknown until current authoritative information establishes them. A mission or an old policy priority is not evidence of a current benefit or completed result.",
+    "append_source_ids": [
+      "schha-institution-roles",
+      "hcdc-institution-roles"
+    ],
+    "new_sources": [
+      {
+        "id": "schha-institution-roles",
+        "title": "About SCHHA",
+        "publisher": "Sovereign Council of Hawaiian Homestead Associations",
+        "url": "https://hawaiianhomesteads.org/about-schha/",
+        "reviewed": "2026-12-10"
+      },
+      {
+        "id": "hcdc-institution-roles",
+        "title": "About HCDC",
+        "publisher": "Homestead Community Development Corporation",
+        "url": "https://hawaiianhomesteads.org/about-hcdc/",
+        "reviewed": "2026-12-10"
+      }
+    ],
+    "scope": "Only append this sourced private role-planning paragraph and references after feature writer returns pathways.json ownership. Do not modify other chapters/steps/examples/plates/deliverables, infer eligibility or submit anything."
+  },
+  "crawl_policy": {
+    "user_agent": "ZOTHEOSResearch/1.0 (+https://zotheos.org)",
+    "robots_read_first": true,
+    "minimum_same_origin_after_response_seconds": 3.2
+  },
+  "capture_retention": "Full bodies stay temporary local review files only; public receipts/short anchors/original summaries remain. Parent removes exact owned captures after independent review.",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "pending": [
+    "Independent source/meaning/unit review and actual publication gates.",
+    "A separate wider Native Hawaiian communities/associations/chosen-government/diaspora inventory remains pending; no entity relationships or legal category inferred from this case."
+  ]
+}

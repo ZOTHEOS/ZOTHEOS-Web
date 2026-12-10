@@ -42,10 +42,18 @@ LANDING_FRAMES = ['https://www.youtube-nocookie.com']
 def test_non_theater_frame_permissions_preserved():
     baseline = json.loads((ART / 'theater-baseline-security.json').read_text(encoding='utf-8'))
     current = v1.header_policies()
+    # The private brief separates its exact routes from the shared Nations policy.
+    # All three replacement policies must retain the original no-frame permission;
+    # keep the measured historical baseline unchanged.
+    nations_routes = [r'/nations/((?!action-brief(?:\.html)?$).*)',
+                      '/nations/action-brief', '/nations/action-brief.html']
+    assert '/nations/(.*)' not in current
     for route, expected in baseline['frame_directives'].items():
-        assert route in current
+        replacements = nations_routes if route == '/nations/(.*)' else [route]
         want = LANDING_FRAMES if route in LANDING_ROUTES else expected
-        assert v1.directives(current[route]).get('frame-src', []) == want, route
+        for actual in replacements:
+            assert actual in current
+            assert v1.directives(current[actual]).get('frame-src', []) == want, actual
 
 
 def test_exact_reviewed_image_and_frame_hosts_apply_only_to_theater():

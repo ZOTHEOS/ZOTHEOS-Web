@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; object-src 'none'; script-src 'sha256-Ty4+gUeWck6/EYR+NHzmTLeFo2c0DSkooh7fOiKfV5o=' 'sha256-zFpMYN3BWP1ZpFZg6PYReGBwMiNu6bl3nySMUXP7fRo=' 'sha256-ocL4LhUPZxXQGVHDoNeVx4cYQL0gGb9maW8dPw0CYJg=' 'sha256-vBzYvEYVoOi1hBqptxNqAjtqe4rfPx9agByqDyAjrrA=' 'sha256-dDx646XtBb65upYXzO1HzxV5lFj8X3MEZk4bnfFT0Mw='; script-src-attr 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'none'; form-action 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'none'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Action Brief Builder | Indigenous nations today</title>
+  <meta name="description" content="Prepare one decision with three source notes, open questions and a next review. A private browser draft with optional device save, TXT download and print.">
+  <link rel="canonical" href="https://zotheos.org/nations/action-brief">
+  <meta property="og:title" content="Action Brief Builder | Indigenous nations today">
+  <meta property="og:description" content="Prepare one decision with three source notes, open questions and a next review. A private browser draft with optional device save, TXT download and print.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://zotheos.org/nations/action-brief">
+  <meta property="og:image" content="https://zotheos.org/static/og.png">
+  <meta name="theme-color" content="#000000" id="themeColorMeta">
+  <link rel="icon" href="/zotheos_icon.ico?v=3">
+  <script>
+    /* Theme before first paint: a saved named theme is applied here, so those visitors never see the mono default
+       flash first. Fluid motion (registered custom properties) is switched on only where @property exists.
+       W2-03: the visitor's Motion choice (Living / Calm / Still) is set here too, so Still never shows a moving
+       first frame. The OS reduced-motion setting is a floor: it always reads as Still. */
+    (function () {
+      var d = document.documentElement;
+      var m = 'living';
+      try {
+        var t = localStorage.getItem('zotheos_landing_theme');
+        if (t === 'maya' || t === 'codex' || t === 'skeleton' || t === 'calavera') d.setAttribute('data-theme', t);
+        var s = localStorage.getItem('zotheos_motion');
+        if (s === 'living' || s === 'calm' || s === 'still') m = s;
+        else if (localStorage.getItem('zotheos_fx') === 'off') m = 'still';
+      } catch (e) {}
+      try { if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) m = 'still'; } catch (e) {}
+      d.setAttribute('data-motion', m);
+      if (window.CSS && CSS.registerProperty) d.classList.add('zm-fluid');
+    })();
+  </script>
+  <!-- Fonts are self-hosted (SIL Open Font License, static/fonts/OFL.txt). zth-fonts is the landing's block, byte for
+       byte; zth-fonts-names holds the faces for letters the brand faces lack. tools/fonts_check.py keeps both in step. -->
+  <link rel="preload" as="font" type="font/woff2" href="/static/fonts/instrument-serif-latin.woff2" crossorigin>
+  <style id="zth-fonts">
+    @font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap;
+      src: url(/static/fonts/instrument-serif-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Instrument Serif'; font-style: normal; font-weight: 400; font-display: swap;
+      src: url(/static/fonts/instrument-serif-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'Instrument Serif'; font-style: italic; font-weight: 400; font-display: swap;
+      src: url(/static/fonts/instrument-serif-italic-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'Instrument Serif'; font-style: italic; font-weight: 400; font-display: swap;
+      src: url(/static/fonts/instrument-serif-italic-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300 700; font-display: swap;
+      src: url(/static/fonts/dm-sans-var-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300 700; font-display: swap;
+      src: url(/static/fonts/dm-sans-var-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'DM Sans'; font-style: italic; font-weight: 300 700; font-display: swap;
+      src: url(/static/fonts/dm-sans-italic-var-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'DM Sans'; font-style: italic; font-weight: 300 700; font-display: swap;
+      src: url(/static/fonts/dm-sans-italic-var-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 600; font-display: swap;
+      src: url(/static/fonts/jetbrains-mono-var-latin.woff2) format('woff2');
+      unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+    @font-face { font-family: 'JetBrains Mono'; font-style: normal; font-weight: 400 600; font-display: swap;
+      src: url(/static/fonts/jetbrains-mono-var-latin-ext.woff2) format('woff2');
+      unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+  </style>
+  <style id="zth-fonts-names">
+    @font-face { font-family: 'ZN Serif'; font-style: normal; font-weight: 400; font-display: block; size-adjust: 111.1%;
+      src: url(/static/fonts/zn-serif.ee66476c.woff2) format('woff2');
+      unicode-range: U+0020-007E, U+00A0-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-04FF, U+1E00-1EFF, U+2018-201F, U+207F, U+2C61; }
+    @font-face { font-family: 'ZN Sans'; font-style: normal; font-weight: 400; font-display: block; size-adjust: 98.1%;
+      src: url(/static/fonts/zn-sans.2bfa7ad3.woff2) format('woff2');
+      unicode-range: U+0020-007E, U+00A0-0377, U+037A-037F, U+0384-038A, U+038C, U+038E-03A1, U+03A3-03E1, U+03F0-04FF, U+1E00-1EFF, U+2013, U+2018-201F, U+207F, U+2C61; }
+    @font-face { font-family: 'ZN Mono'; font-style: normal; font-weight: 400; font-display: block; size-adjust: 104.1%;
+      src: url(/static/fonts/zn-mono.a9a7fdeb.woff2) format('woff2');
+      unicode-range: U+023D, U+0294, U+02BB, U+0313, U+0331, U+2C61; }
+    @font-face { font-family: 'ZN Cherokee'; font-style: normal; font-weight: 400; font-display: block; size-adjust: 98.3%;
+      src: url(/static/fonts/zn-cherokee.4a768fc6.woff2) format('woff2');
+      unicode-range: U+13A0-13F5, U+13F8-13FD, U+AB70-ABBF; }
+    @font-face { font-family: 'ZN Syllabics'; font-style: normal; font-weight: 400; font-display: block; size-adjust: 105.2%;
+      src: url(/static/fonts/zn-syllabics.841c0d05.woff2) format('woff2');
+      unicode-range: U+1400-167F, U+18B0-18F5; }
+    @font-face { font-family: 'ZN Devanagari'; font-style: normal; font-weight: 400; font-display: block; size-adjust: 98.1%;
+      src: url(/static/fonts/zn-devanagari.82b61ca2.woff2) format('woff2');
+      unicode-range: U+0900-097F, U+200C-200D, U+25CC, U+A8E0-A8FF; }
+    @font-face { font-family: 'ZN Tifinagh'; font-style: normal; font-weight: 400; font-display: block; size-adjust: 98.1%;
+      src: url(/static/fonts/zn-tifinagh.42be22c3.woff2) format('woff2');
+      unicode-range: U+2D30-2D67, U+2D6F-2D70, U+2D7F; }
+  </style>
+  <link rel="stylesheet" href="/static/nations/nations.e5b4c6f9.css">
+  <link rel="stylesheet" href="/static/appearance/calavera.css?v=aa497196e488">
+  <noscript><style>.appearance-btn, .ns-appearance, .hr-btn, .hr-ring, #hrStatus { display: none !important; }</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nh" id="header">
+  <div class="nh-in">
+    <div class="nh-left">
+      <button class="appearance-btn pill" id="appearanceBtn" type="button" popovertarget="appearancePop"><span class="ab-dot" aria-hidden="true"></span><span class="ab-label">Appearance</span><span class="ab-caret" aria-hidden="true"></span></button>
+    </div>
+    <a class="nh-mark" href="/" aria-label="ZOTHEOS home"><img src="/static/zotheos_logo.png" alt="" width="143" height="30"></a>
+    <nav class="nh-nav" aria-label="Nations">
+      <a href="/theater">Theater</a>
+      <a href="/nations#today">Today</a>
+      <a href="/nations#find">Find</a>
+      <a href="/nations#regions">Regions</a>
+      <a href="/nations/coverage">Coverage</a>
+      <a href="/nations/about">About</a>
+      <a href="/nations/for-nations">For nations</a>
+      <button class="nav-menu-btn pill" id="navMenuBtn" type="button" popovertarget="navSheet"><span class="nm-bars" aria-hidden="true"></span><span class="nm-label">Menu</span></button>
+    </nav>
+  </div>
+</header>
+<!-- The Theme and Motion rows are copied from index.html; tools/nations_lint.py fails when they drift. -->
+<div class="appearance-pop" id="appearancePop" popover role="group" aria-label="Appearance">
+  <div class="ap-row">
+    <span class="ap-label" id="apThemeLabel">Theme</span>
+    <p class="ap-note ap-theme-description" id="apThemeDescription">Silver structure, a foundation for your own judgment.</p>
+    <div class="ap-themes">
+      <div class="theme-picker" role="radiogroup" aria-labelledby="apThemeLabel" aria-describedby="apThemeDescription">
+        <button class="theme-swatch" type="button" role="radio" data-set="" aria-checked="true" tabindex="0" aria-label="Sovereign Skeleton" title="Sovereign Skeleton: Silver structure, a foundation for your own judgment."></button>
+        <button class="theme-swatch" type="button" role="radio" data-set="maya" aria-checked="false" tabindex="-1" aria-label="Maya Radiance" title="Maya Radiance: Deep Maya blue with moving gold light."></button>
+        <button class="theme-swatch" type="button" role="radio" data-set="codex" aria-checked="false" tabindex="-1" aria-label="Living Codex" title="Living Codex: Warm paper for memory that keeps growing."></button>
+        <button class="theme-swatch" type="button" role="radio" data-set="skeleton" aria-checked="false" tabindex="-1" aria-label="Obsidian Ember" title="Obsidian Ember: Dark obsidian with a deep crimson ember."></button>
+        <button class="theme-swatch" type="button" role="radio" data-set="calavera" aria-checked="false" tabindex="-1" aria-label="Calavera Nocturne" title="Calavera Nocturne: Midnight violet, jade and gold. Calaveras in living light."></button>
+      </div>
+      <span class="ap-theme-name" id="apThemeName" aria-hidden="true">Sovereign Skeleton</span>
+    </div>
+  </div>
+  <div class="ap-row" id="apMotionRow">
+    <span class="ap-label" id="apMotionLabel">Motion</span>
+    <div class="ap-seg" id="motionGroup" role="radiogroup" aria-labelledby="apMotionLabel">
+      <button class="ap-opt" type="button" role="radio" data-mode="living" aria-checked="true" tabindex="0" title="Every effect moves">Living</button>
+      <button class="ap-opt" type="button" role="radio" data-mode="calm" aria-checked="false" tabindex="-1" title="Background effects rest; the page still moves">Calm</button>
+      <button class="ap-opt" type="button" role="radio" data-mode="still" aria-checked="false" tabindex="-1" title="Nothing moves">Still</button>
+    </div>
+    <p class="ap-note" id="apMotionNote" hidden>Your system asks for reduced motion</p>
+  </div>
+</div>
+<nav class="nav-sheet" id="navSheet" popover aria-label="Sections">
+  <div class="ns-top">
+    <span class="ap-label">Indigenous nations today</span>
+    <button class="ns-close pill" type="button" popovertarget="navSheet" popovertargetaction="hide">Close</button>
+  </div>
+  <ul class="ns-list">
+    <li><a href="/theater"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="d"></span></span></span><span class="ns-name">Theater</span></a></li>
+    <li><a href="/nations#today"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Today</span></a></li>
+    <li><a href="/nations#find"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="d"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Find</span></a></li>
+    <li><a href="/nations#regions"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Regions</span></a></li>
+    <li><a href="/nations/coverage"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span></span></span><span class="ns-name">Coverage</span></a></li>
+    <li><a href="/nations/about"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="d"></span></span></span><span class="ns-name">About</span></a></li>
+    <li><a href="/nations/for-nations"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">For nations</span></a></li>
+    <li><a href="/nations/paths-to-action"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="d"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Paths To Action</span></a></li>
+    <li><a href="/nations/directory"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Directory</span></a></li>
+    <li><a href="/nations/resources"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="b"></span></span></span><span class="ns-name">Resources</span></a></li>
+    <li><a href="/nations/sources"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="b"></span><span class="d"></span></span></span><span class="ns-name">Sources</span></a></li>
+    <li><a href="/nations/credits"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="b"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Credits</span></a></li>
+    <li><a href="/nations/verification"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="b"></span><span class="d"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Verification</span></a></li>
+    <li><a href="/nations/changes"><span class="ns-num" aria-hidden="true"><span class="maya-num"><span class="b"></span><span class="b"></span><span class="d"></span><span class="d"></span><span class="d"></span><span class="d"></span></span></span><span class="ns-name">Changes</span></a></li>
+  </ul>
+  <div class="ns-foot">
+    <a class="pill" href="/">ZOTHEOS home</a>
+    <button class="pill ns-appearance" type="button" popovertarget="appearancePop"><span class="ab-dot" aria-hidden="true"></span><span class="ab-label">Appearance</span></button>
+  </div>
+</nav>
+
+
+<main id="main">
+<style>/* The brief inherits all five site themes and self-hosted reading faces. No motion or fixed controls. */
+.ab-page { max-width:1280px;margin:0 auto;padding:60px 24px 96px;overflow-wrap:anywhere; }
+.ab-hero { max-width:1000px; }
+.ab-hero .page-h { margin:20px 0 24px;font-size:clamp(46px,6.8vw,90px);line-height:1.02;max-width:16ch; }
+.ab-lede { font-size:clamp(18px,1.8vw,23px);line-height:1.65;color:var(--ink-2);max-width:65ch; }
+.ab-route { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:36px;max-width:780px; }
+.ab-route li { border-top:2px solid var(--ink);padding-top:12px;font-size:14px;line-height:1.6; }
+.ab-route span { display:block;margin-bottom:8px;font:500 11px/1.5 var(--zn-mono);letter-spacing:.12em;color:var(--ink-3); }
+.ab-back { display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;margin-top:24px;font-size:13px;color:var(--ink-2); }
+.ab-back a,.ab-jump a,.ab-preview-return a,.ab-template-context a,.ab-fallback a { display:inline-flex;align-items:center;min-height:44px; }
+.ab-privacy { display:grid;grid-template-columns:.7fr 1.3fr;gap:16px 32px;border-block:1px solid var(--line);margin-top:32px;padding:24px 0; }
+.ab-privacy h2 { font:400 28px/1.2 var(--serif);grid-row:span 2;max-width:16ch; }
+.ab-privacy p { color:var(--ink-2);font-size:14px;line-height:1.8;max-width:75ch; }
+.ab-jump { display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;margin:24px 0 40px;font-size:13px; }
+.ab-jump span { margin-left:auto;color:var(--ink-3);font:400 11px/1.8 var(--zn-mono); }
+.ab-layout { display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:start; }
+.ab-editor,.ab-preview-column { min-width:0; }
+.ab-section-heading { margin-bottom:28px; }
+.ab-section-heading h2 { margin:12px 0;font:400 34px/1.15 var(--serif); }
+.ab-section-heading>p:last-child { color:var(--ink-2);font-size:14px;line-height:1.8;max-width:62ch; }
+.ab-fieldset { border:0;padding:0;margin:28px 0 0;min-width:0; }
+.ab-fieldset>legend { display:block;border-top:1px solid var(--line);padding:18px 0 4px;width:100%;font:500 11px/1.7 var(--zn-mono);letter-spacing:.1em;text-transform:uppercase; }
+.ab-field { margin-top:22px;min-width:0; }
+.ab-page label { display:block;font-size:15px;font-weight:500;line-height:1.5;margin:0 0 8px; }
+.ab-help { margin:4px 0 10px;color:var(--ink-2);font-size:13px;line-height:1.8; }
+.ab-page input,.ab-page textarea,.ab-page select { display:block;width:100%;min-width:0;max-width:100%;min-height:48px;padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--page-bg);color:var(--ink);font:400 16px/1.6 var(--zn-read); }
+.ab-page textarea { resize:vertical; }
+.ab-page select { padding-right:32px;text-overflow:ellipsis; }
+.ab-page input[type=date] { min-height:48px; }
+.ab-page input:focus-visible,.ab-page textarea:focus-visible,.ab-page select:focus-visible { outline:2px solid var(--ink);outline-offset:3px; }
+.ab-page [aria-invalid=true] { border-width:2px; }
+.ab-error { font-size:13px;line-height:1.7;border-left:3px solid var(--ink);padding-left:10px;margin-top:8px; }
+.ab-template-context { padding:18px;border:1px solid var(--line);margin-top:18px; }
+.ab-template-context h3 { font-size:14px;font-weight:500;line-height:1.6; }
+.ab-template-context p,.ab-template-context li { color:var(--ink-2);font-size:13px;line-height:1.8;margin-top:10px; }
+.ab-template-context ul { list-style:disc;padding-left:18px;margin-block:12px 4px; }
+.ab-template-context a { font-size:13px; }
+.ab-source { min-width:0;border:1px solid var(--line);border-radius:4px;padding:8px 18px 18px;margin-top:20px; }
+.ab-source legend { padding:0 8px;font:500 11px/1.8 var(--zn-mono);letter-spacing:.1em;text-transform:uppercase; }
+.ab-source label { margin-top:14px;font-size:14px; }
+.ab-storage { border-top:1px solid var(--line);padding-top:24px;margin-top:32px; }
+.ab-storage h3 { font:400 25px/1.3 var(--serif);margin-bottom:12px; }
+.ab-storage>p:not(.ab-help) { font-size:13px;line-height:1.8;color:var(--ink-2); }
+.ab-buttons { display:flex;flex-wrap:wrap;gap:10px;margin-block:18px 12px; }
+.ab-buttons button { border:1px solid var(--line);border-radius:28px;min-height:48px;padding:10px 18px;max-width:100%;background:var(--page-bg);color:var(--ink);font:500 13px/1.6 var(--zn-read);cursor:pointer; }
+.ab-buttons button:hover { border-color:var(--ink);background:var(--surface); }
+.ab-export { margin-bottom:24px; }
+.ab-export .ab-buttons { margin-top:0; }
+.ab-preview { border:1px solid var(--line);padding:32px;box-shadow:8px 8px 0 var(--surface);scroll-margin-top:96px; }
+.ab-preview-head { padding-bottom:24px;border-bottom:2px solid var(--ink); }
+.ab-preview-head h2 { margin:18px 0;font:400 36px/1.12 var(--serif);max-width:16ch; }
+.ab-preview-head>p:last-child { font-size:12px;line-height:1.8;color:var(--ink-2); }
+.ab-preview-template { margin-top:20px;color:var(--ink-2);font-size:13px;line-height:1.8; }
+.ab-preview-section { padding-top:20px; }
+.ab-preview-section h3 { margin:0 0 8px;font:500 11px/1.8 var(--zn-mono);letter-spacing:.06em;text-transform:uppercase; }
+.ab-preview-section p { white-space:pre-wrap;font-size:14px;line-height:1.8;color:var(--ink-2); }
+.ab-preview-evidence ol { counter-reset:none; }
+.ab-preview-evidence li { border-top:1px solid var(--rule);padding-top:14px;margin-top:16px; }
+.ab-preview-evidence h4 { margin:0 0 6px;font-size:14px;line-height:1.8;font-weight:500; }
+.ab-preview-evidence p+p { margin-top:6px; }
+.ab-preview-address { overflow-wrap:anywhere; }
+.ab-preview-foot { margin-top:28px;padding-top:18px;border-top:1px solid var(--line); }
+.ab-preview-foot p { font-size:12px;line-height:1.8;color:var(--ink-2); }
+.ab-preview-foot p+p { margin-top:8px; }
+.ab-preview-return { margin-top:16px;font-size:13px; }
+.ab-feedback { font-size:13px;line-height:1.8; }.ab-feedback:not(:empty) { margin-block:10px;padding-left:12px;border-left:2px solid var(--ink); }
+.ab-status { padding:18px;border:1px solid var(--line);margin-top:32px;min-height:60px;font-size:14px;line-height:1.8; }
+.ab-fallback { margin-top:40px;border-top:1px solid var(--line);padding-top:20px;max-width:800px; }
+.ab-fallback summary { cursor:pointer;min-height:48px;font-size:16px;padding-block:10px; }
+.ab-fallback p { color:var(--ink-2);font-size:14px;line-height:1.8;margin-top:12px; }
+.ab-fallback ul { margin:14px 0; }
+.ab-fallback a { font-size:14px;line-height:1.7;padding-block:8px; }
+.ab-nojs { margin-top:24px; }
+#ab-editor { scroll-margin-top:96px; }
+@media(max-width:1000px) { .ab-layout { gap:32px; }.ab-preview { padding:24px; } }
+@media(max-width:760px) {
+ .ab-page { padding:32px 20px 64px; }.ab-hero .page-h { font-size:46px; }.ab-route { gap:12px; }.ab-route li { font-size:12px; }
+ .ab-privacy { grid-template-columns:1fr;gap:14px; }.ab-privacy h2 { grid-row:auto;max-width:none; }
+ .ab-jump { gap:8px 24px;margin-bottom:28px; }.ab-jump span { flex-basis:100%;margin-left:0; }
+ .ab-layout { grid-template-columns:minmax(0,1fr);gap:44px; }.ab-section-heading h2 { font-size:30px; }
+ .ab-preview { padding:22px;box-shadow:5px 5px 0 var(--surface); }.ab-preview-head h2 { font-size:32px; }
+ .ab-source { padding-inline:14px; }.ab-buttons button { flex:1 1 auto; }.ab-storage .ab-buttons button { flex-basis:100%; }
+ .ab-fallback summary { line-height:1.6; }
+}
+@media(max-width:359px) { .ab-page { padding-inline:16px; }.ab-hero .page-h { font-size:42px; }.ab-preview { padding:18px; }.ab-source { padding-inline:10px; } }
+@media print {
+ @page { margin:16mm;background:#fff; }
+ #ab-workspace[hidden] { display:none!important; }
+ html,body { color-scheme:light!important;background:#fff!important;color:#000!important; }
+ body>*:not(main),main>.ab-page>.ab-hero,main>.ab-page>.ab-privacy,.ab-jump,.ab-editor,.ab-preview-column>.ab-section-heading,.ab-export,.ab-preview-return,.ab-status,.ab-fallback,.ab-nojs { display:none!important; }
+ main,.ab-page,.ab-workspace,.ab-layout,.ab-preview-column { display:block!important;max-width:none!important;margin:0!important;padding:0!important;background:#fff!important; }
+ .ab-preview { --ink:#000;--ink-2:#111;--ink-3:#111;--line:#999;--rule:#aaa;display:block!important;border:0;padding:0;box-shadow:none;background:#fff;color:#000; }
+ .ab-preview-head { padding-bottom:10pt; }.ab-preview-head h2 { font-size:24pt;line-height:1.1;margin:8pt 0;max-width:none; }
+ .ab-preview-head .eyebrow { font-size:8pt; }.ab-preview-head>p:last-child,.ab-preview-template { font-size:9pt;line-height:1.4; }
+ .ab-preview-template { margin-top:10pt; }.ab-preview-section { padding-top:10pt; }.ab-preview-section h3 { font-size:8pt;line-height:1.4;margin-bottom:4pt;break-after:avoid; }
+ .ab-preview-section p,.ab-preview-evidence h4 { font-size:10pt;line-height:1.45;orphans:3;widows:3; }
+ .ab-preview-evidence li { padding-top:6pt;margin-top:8pt;break-inside:avoid; }.ab-preview-evidence h4 { margin-bottom:3pt; }
+ .ab-preview-foot { margin-top:14pt;padding-top:8pt; }.ab-preview-foot p { font-size:8pt;line-height:1.4; }
+ #ab-preview a { color:#000; }
+}
+</style>
+<div class="ab-page">
+<header class="ab-hero"><p class="eyebrow">Paths To Action · Private preparation</p>
+<h1 class="page-h">Action Brief Builder</h1>
+<p class="ab-lede">Turn one issue into a clear ask. Keep the evidence beside it, make the unknowns visible, and choose a next step you control.</p>
+<ol class="ab-route" aria-label="A preparation sequence"><li><span>01</span> Name the decision</li><li><span>02</span> Keep the evidence</li><li><span>03</span> Choose the review</li></ol>
+<p class="ab-back"><a href="/nations/paths-to-action">Read Paths To Action</a><span>Prepare here. Decide with the people and institutions concerned.</span></p></header>
+<aside class="ab-privacy" aria-labelledby="ab-privacy-title"><h2 id="ab-privacy-title">Your draft, your choice</h2>
+<p>ZOTHEOS does not send this brief to a server. Typing stays in this tab; it is not saved by this tool unless you choose Save On This Device. The site separately stores appearance preferences. Your browser or shared device may keep its own records.</p>
+<p>Keep confidential, protected, personal and community-restricted material out of public or shared briefs. Check current authority, eligibility, deadlines and permission with the relevant body. This tool does not submit an application, represent a Nation, verify your evidence or guarantee an outcome.</p></aside>
+<div id="ab-workspace" class="ab-workspace" hidden>
+<nav class="ab-jump" aria-label="Brief workspace"><a href="#ab-editor">Go To Editor</a><a href="#ab-preview">Go To Preview</a><span>Session draft · No autosave</span></nav>
+<div class="ab-layout"><section id="ab-editor" class="ab-editor" aria-labelledby="ab-editor-title" tabindex="-1">
+<div class="ab-section-heading"><p class="eyebrow">01 / Prepare</p><h2 id="ab-editor-title">Make the question specific.</h2><p>All fields are optional. Empty fields remain visible as questions to resolve. No personal identity or demographic information is required.</p></div>
+<div class="ab-template"><label for="ab-template">Optional planning guide</label>
+<select id="ab-template"><option value="">Start without a template</option>
+<option value="land-and-water">Land, Water And Restoration</option>
+<option value="representation-and-power">Representation With Decision-Making Power</option>
+<option value="evidence-and-records">Recover Records And Keep The Context</option>
+<option value="language-and-culture">Language And Culture Under Community Direction</option>
+<option value="data-sovereignty">Control Over Data And Digital Work</option>
+<option value="children-and-families">Children, Families And Community Connections</option>
+<option value="community-economies">Resources For Community-Chosen Futures</option>
+<option value="education-and-public-truth">Education That Keeps Evidence And Dignity Together</option>
+<option value="worldwide-and-cross-border">Worldwide Rights, Local Routes</option>
+<option value="repair-and-accountability">Make Repair Specific And Accountable</option>
+</select><p class="ab-help">Selecting a guide changes the prompts below, never your writing.</p>
+<div id="ab-template-context" class="ab-template-context" hidden><h3 id="ab-template-title"></h3><p id="ab-template-deliverable"></p><ul id="ab-template-verify"></ul><a id="ab-template-link" href="/nations/paths-to-action">Read This Pathway</a></div></div>
+<fieldset class="ab-fieldset"><legend>The issue and who can act</legend>
+<div class="ab-field"><label for="ab-issue">One issue or question</label><p class="ab-help" id="ab-issue-help">What needs attention? Keep this to one issue.</p><textarea id="ab-issue" rows="3" maxlength="600" aria-describedby="ab-issue-help" autocomplete="off"></textarea></div>
+<div class="ab-field"><label for="ab-decision">The decision you want</label><p class="ab-help" id="ab-decision-help">Describe one concrete decision or change to discuss.</p><textarea id="ab-decision" rows="3" maxlength="600" aria-describedby="ab-decision-help" autocomplete="off"></textarea></div>
+<div class="ab-field"><label for="ab-body">Responsible body or institution</label><p class="ab-help" id="ab-body-help">Who might be able to decide? An unknown is useful to record.</p><textarea id="ab-body" rows="3" maxlength="300" aria-describedby="ab-body-help" autocomplete="off"></textarea></div>
+<div class="ab-field"><label for="ab-authority">Authority and its evidence</label><p class="ab-help" id="ab-authority-help">Which current rule, published process or source establishes that role? Separate evidence from your assumptions.</p><textarea id="ab-authority" rows="4" maxlength="900" aria-describedby="ab-authority-help" autocomplete="off"></textarea></div>
+</fieldset><fieldset class="ab-fieldset"><legend>Three source notes</legend>
+<p class="ab-help">Record an exact reference and the date you read it. An address is optional. Addresses are plain text here: this tool does not open or check them. Use HTTPS without sign-in credentials.</p>
+<fieldset class="ab-source"><legend>Source 1</legend>
+<label for="ab-source-1-title">Title or exact reference</label>
+<input id="ab-source-1-title" type="text" maxlength="200" autocomplete="off" spellcheck="false">
+<label for="ab-source-1-url">HTTPS address (optional)</label>
+<input id="ab-source-1-url" type="url" maxlength="1200" inputmode="url" autocomplete="off" spellcheck="false" aria-describedby="ab-source-1-error">
+<p class="ab-error" id="ab-source-1-error" hidden></p>
+<label for="ab-source-1-date">Date you read it</label>
+<input id="ab-source-1-date" type="date" autocomplete="off">
+<label for="ab-source-1-note">What it supports, and its limits</label>
+<textarea id="ab-source-1-note" rows="3" maxlength="450" autocomplete="off"></textarea></fieldset>
+<fieldset class="ab-source"><legend>Source 2</legend>
+<label for="ab-source-2-title">Title or exact reference</label>
+<input id="ab-source-2-title" type="text" maxlength="200" autocomplete="off" spellcheck="false">
+<label for="ab-source-2-url">HTTPS address (optional)</label>
+<input id="ab-source-2-url" type="url" maxlength="1200" inputmode="url" autocomplete="off" spellcheck="false" aria-describedby="ab-source-2-error">
+<p class="ab-error" id="ab-source-2-error" hidden></p>
+<label for="ab-source-2-date">Date you read it</label>
+<input id="ab-source-2-date" type="date" autocomplete="off">
+<label for="ab-source-2-note">What it supports, and its limits</label>
+<textarea id="ab-source-2-note" rows="3" maxlength="450" autocomplete="off"></textarea></fieldset>
+<fieldset class="ab-source"><legend>Source 3</legend>
+<label for="ab-source-3-title">Title or exact reference</label>
+<input id="ab-source-3-title" type="text" maxlength="200" autocomplete="off" spellcheck="false">
+<label for="ab-source-3-url">HTTPS address (optional)</label>
+<input id="ab-source-3-url" type="url" maxlength="1200" inputmode="url" autocomplete="off" spellcheck="false" aria-describedby="ab-source-3-error">
+<p class="ab-error" id="ab-source-3-error" hidden></p>
+<label for="ab-source-3-date">Date you read it</label>
+<input id="ab-source-3-date" type="date" autocomplete="off">
+<label for="ab-source-3-note">What it supports, and its limits</label>
+<textarea id="ab-source-3-note" rows="3" maxlength="450" autocomplete="off"></textarea></fieldset>
+</fieldset><fieldset class="ab-fieldset"><legend>A next step and its boundaries</legend>
+<div class="ab-field"><label for="ab-nextstep">One next step you choose</label><p class="ab-help" id="ab-nextstep-help">Name a bounded preparation step and what would let you take it.</p><textarea id="ab-nextstep" rows="3" maxlength="600" aria-describedby="ab-nextstep-help" autocomplete="off"></textarea></div>
+<div class="ab-field"><label for="ab-unknowns">What remains unknown or disputed</label><p class="ab-help" id="ab-unknowns-help">Include eligibility, deadlines, resources or claims that still need checking.</p><textarea id="ab-unknowns" rows="4" maxlength="900" aria-describedby="ab-unknowns-help" autocomplete="off"></textarea></div>
+<div class="ab-field"><label for="ab-reviewer">The review you need</label><p class="ab-help" id="ab-reviewer-help">Name a role or kind of qualified reviewer. A person&#x27;s identity is not required.</p><textarea id="ab-reviewer" rows="3" maxlength="250" aria-describedby="ab-reviewer-help" autocomplete="off"></textarea></div>
+<div class="ab-field"><label for="ab-permissions">Permission and privacy questions</label><p class="ab-help" id="ab-permissions-help">Who needs to authorize the work? What must stay out of any shared copy?</p><textarea id="ab-permissions" rows="4" maxlength="700" aria-describedby="ab-permissions-help" autocomplete="off"></textarea></div>
+<div class="ab-field"><label for="ab-verifydate">Next date to verify requirements</label>
+<p class="ab-help" id="ab-verifydate-help">A date you choose to re-check, not a verified official deadline.</p>
+<input id="ab-verifydate" type="date" aria-describedby="ab-verifydate-help" autocomplete="off"></div></fieldset>
+<div class="ab-storage"><h3>Keep a copy only when you choose.</h3><p>A saved copy is readable by someone with access to this browser. Downloaded and printed copies have their own storage and sharing risks.</p>
+<div class="ab-buttons"><button type="button" id="ab-save">Save On This Device</button><button type="button" id="ab-load">Load Saved Copy</button><button type="button" id="ab-remove">Clear Saved Copy</button></div>
+<p class="ab-feedback" id="ab-device-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+<p class="ab-help">Load replaces the editor after checking the saved format. Clear Saved Copy removes only this tool’s saved copy; it keeps your current writing. Closing or reloading this tab loses unsaved writing.</p></div></section>
+<div class="ab-preview-column"><div class="ab-section-heading"><p class="eyebrow">02 / Review</p><h2>A brief you can read back.</h2><p>The preview follows your writing. It is a draft for review, not a completed action.</p></div>
+<div class="ab-export"><div class="ab-buttons"><button type="button" id="ab-download">Download TXT</button><button type="button" id="ab-print">Print Brief</button></div>
+<p class="ab-feedback" id="ab-export-feedback" role="status" aria-live="polite" aria-atomic="true"></p>
+<p class="ab-help">Plain text or print. Read every field and decide what can be shared before using either copy.</p></div>
+<article class="ab-preview" id="ab-preview" aria-labelledby="ab-preview-title" tabindex="-1">
+<header class="ab-preview-head"><p class="eyebrow">ZOTHEOS / Reader-prepared draft</p><h2 id="ab-preview-title">One decision. Evidence beside it.</h2>
+<p>Private preparation · Not submitted · Evidence not automatically verified</p></header>
+<p class="ab-preview-template" id="ab-preview-template">No template selected</p><div id="ab-preview-content"></div>
+<footer class="ab-preview-foot"><p>Check current authority, eligibility, deadlines and permission. Exclude confidential or protected material from shared copies. This brief is not legal advice, representation, community consent or a submitted application.</p>
+<p>Preparation tool: zotheos.org/nations/action-brief</p></footer></article>
+<p class="ab-preview-return"><a href="#ab-editor">Back To Editor</a></p></div></div>
+<p class="ab-status" id="ab-status" role="status" aria-live="polite" aria-atomic="true">Ready. Typing is not saved automatically.</p></div>
+<noscript><p class="ab-nojs">JavaScript is off. The interactive editor needs it to keep your draft in this browser. Use a blank printable sheet below and fill it offline.</p></noscript>
+<details class="ab-fallback"><summary>Prefer a blank printable sheet?</summary><p>Each sheet opens without JavaScript. Fill it offline in a place you control.</p><ul>
+<li><a href="/nations/brief/land-and-water">Land, Water And Restoration</a></li>
+<li><a href="/nations/brief/representation-and-power">Representation With Decision-Making Power</a></li>
+<li><a href="/nations/brief/evidence-and-records">Recover Records And Keep The Context</a></li>
+<li><a href="/nations/brief/language-and-culture">Language And Culture Under Community Direction</a></li>
+<li><a href="/nations/brief/data-sovereignty">Control Over Data And Digital Work</a></li>
+<li><a href="/nations/brief/children-and-families">Children, Families And Community Connections</a></li>
+<li><a href="/nations/brief/community-economies">Resources For Community-Chosen Futures</a></li>
+<li><a href="/nations/brief/education-and-public-truth">Education That Keeps Evidence And Dignity Together</a></li>
+<li><a href="/nations/brief/worldwide-and-cross-border">Worldwide Rights, Local Routes</a></li>
+<li><a href="/nations/brief/repair-and-accountability">Make Repair Specific And Accountable</a></li>
+</ul><a href="/static/nations/action-brief.txt" download>Download The Blank General Brief</a></details>
+<script id="ab-config" type="application/json">{"version":1,"templates":[{"id":"land-and-water","title":"Land, Water And Restoration","deliverable":"A source-linked land-and-water brief with one requested decision, its decision-maker, evidence gaps and a verified next date.","verify":["Confirm land status, jurisdiction, who can speak for the rights holders and the current procedural rules with qualified local support.","Keep sensitive places and restricted knowledge out of a public brief. A website summary cannot give consent, settle title or predict a court outcome."]},{"id":"representation-and-power","title":"Representation With Decision-Making Power","deliverable":"A decision map connecting one issue to the institution that can act, the participation route, a verified date and a public accountability question.","verify":["National representation does not replace a Nation’s own authority or consent. Who represents a Nation is for its own procedures, not ZOTHEOS, to decide.","Check current election and participation requirements. This guide is nonpartisan public information, not campaign or legal representation.","AFN’s membership account is not a complete inventory of Alaska Native peoples or governments. Verify the relevant Nation’s own account and the specific institution’s public rules before assigning decision-making authority."]},{"id":"evidence-and-records","title":"Recover Records And Keep The Context","deliverable":"An evidence ledger that separates sourced statements, interpretations, disputed accounts and unanswered questions.","verify":["Archives may contain colonial language, omissions and harmful classifications. Explain their context instead of adopting those labels as fact.","Preserve original files and record corrections. Historical rolls, ancestry research and a search result do not determine present-day citizenship or membership."]},{"id":"language-and-culture","title":"Language And Culture Under Community Direction","deliverable":"A community-approved learning plan describing the audience, permitted materials, speaker review and access rules.","verify":["Ask which materials may be public, shared within a community or kept restricted. Do not infer a common rule across Nations.","Keep speaker expertise central and compensate work appropriately. A fluent-sounding model output may still be wrong.","APIA’s page combines a 2019 grant account, later photos and a committee list explicitly marked as of 2019. These do not establish current officeholders, an open certification route, class schedules or achievement of its target. Check current information without copying voices or lessons."]},{"id":"data-sovereignty","title":"Control Over Data And Digital Work","deliverable":"A data-use agreement checklist with decision authority, purpose, access, retention, permitted reuse and an exit plan.","verify":["Assess the actual system, contracts and data flows before adding sensitive material. A product description is not a security audit.","This guide has no upload or submission form. Keep the downloaded planning brief in a location you choose; do not put private records into it for publication."]},{"id":"children-and-families","title":"Children, Families And Community Connections","deliverable":"A private question list and document index for a qualified adviser, with verified dates and identifying information kept out of public material.","verify":["Current deadlines and court instructions require qualified case-specific advice. Check local law; do not export US ICWA assumptions to another jurisdiction.","A family’s dignity includes control over its story. Obtain appropriate authority before sharing any record or account involving a child."]},{"id":"community-economies","title":"Resources For Community-Chosen Futures","deliverable":"A project brief with a checked budget, responsibilities, ongoing costs, provider questions and an honest list of missing information.","verify":["Confirm all eligibility, cost, repayment, ownership and deadline details with the actual provider. This guide is not financial advice.","Ask who owns the result and carries the risk. A project should build community capacity rather than transfer control through unclear terms."]},{"id":"education-and-public-truth","title":"Education That Keeps Evidence And Dignity Together","deliverable":"A learning plan with one question, direct source links, viewing notes, an explanation of uncertainty and a correction route.","verify":["A public link is not a licence to rehost a film, imitate a voice or copy restricted knowledge. Check the publisher and community conditions.","Sources have limits and can change. When an account is disputed, attribute it and show what evidence remains unresolved."]},{"id":"worldwide-and-cross-border","title":"Worldwide Rights, Local Routes","deliverable":"A jurisdiction-and-process map with the community’s chosen objective, applicable sources, adviser questions and a verified next step.","verify":["Confirm the current rules and the authority of any representative or intermediary. This page does not submit complaints or conduct outreach.","Check translation and local terminology with people qualified to interpret them. Recognition categories do not exhaust the world’s Indigenous identities.","Use ICC’s own linked offices as a starting point for institutional research. This example establishes no border-crossing entitlement, complaint eligibility, universal community mandate or current office availability. Keep missing answers marked unknown."]},{"id":"repair-and-accountability","title":"Make Repair Specific And Accountable","deliverable":"A community-directed commitment record: requested change, authorized decision-maker, resources, evidence, review date and a way to correct or stop.","verify":["Agree on what would count as progress and what would trigger revision or stopping. Record actual observations and uncertainty; do not invent participation, consent or outcomes.","For allies and institutions: ask what support is wanted, resource the work fairly and accept refusal. The guide is not a mandate to initiate a project in someone else’s name.","This Native Hawaiian civic example describes one organization’s published process, not authority to speak for every Native Hawaiian person or community. Check the specific resolution and the responsible institution’s own dated records before claiming a response or outcome."]}]}</script>
+<script>/* Action Brief: reader text is never markup, a URL destination or a network payload.
+   Storage is touched only by the three explicit device-copy buttons. */
+(function () {
+  'use strict';
+  const root = document.getElementById('ab-workspace');
+  if (!root) return;
+  const byId = id => document.getElementById(id);
+  const KEY = 'zotheos_action_brief_v1';
+  const MAX_STORED = 24000;
+  const limits = {issue:600, decision:600, body:300, authority:900, nextstep:600, unknowns:900, reviewer:250, permissions:700, verifydate:10};
+  const labels = {issue:'One issue or question', decision:'The decision you want', body:'Responsible body or institution', authority:'Authority and its evidence', nextstep:'One next step you choose', unknowns:'What remains unknown or disputed', reviewer:'The review you need', permissions:'Permission and privacy questions', verifydate:'Next date to verify requirements'};
+  const sourceLimits = {title:200, url:1200, date:10, note:450};
+  let templates;
+  try {
+    const config = JSON.parse(byId('ab-config').textContent);
+    if (config.version !== 1 || !Array.isArray(config.templates)) return;
+    templates = new Map(config.templates.map(t => [t.id, t]));
+  } catch (_) { return; }
+  const fields = Object.fromEntries(Object.keys(limits).map(key => [key, byId('ab-' + key)]));
+  const sources = [1,2,3].map(number => Object.fromEntries(Object.keys(sourceLimits).map(key => [key, byId('ab-source-' + number + '-' + key)])));
+  const template = byId('ab-template');
+  const status = message => {
+    const active = document.activeElement;
+    const target = active && active.closest('.ab-storage') ? 'ab-device-feedback' : active && active.closest('.ab-export') ? 'ab-export-feedback' : 'ab-status';
+    byId(target).textContent = message;
+  };
+  const cleanString = (value, limit) => typeof value === 'string' && value.length <= limit && !/[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/.test(value);
+  const exactKeys = (object, keys) => object !== null && typeof object === 'object' && !Array.isArray(object) && Object.keys(object).sort().join('|') === [...keys].sort().join('|');
+  const validDate = value => {
+    if (!value) return true;
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || value.slice(0,4) === '0000') return false;
+    const parsed = new Date(value + 'T00:00:00Z');
+    return Number.isFinite(parsed.getTime()) && parsed.toISOString().slice(0,10) === value;
+  };
+  const validURL = value => {
+    if (!value) return true;
+    if (!/^https:\/\//i.test(value) || /[\s\\<>"'\u0000-\u001f\u007f]/.test(value)) return false;
+    try {
+      const address = new URL(value);
+      return address.protocol === 'https:' && !!address.hostname && !address.username && !address.password && (!address.port || address.port === '443') && !/^https:\/\/[^/?#]*@/i.test(value);
+    } catch (_) { return false; }
+  };
+  const today = () => new Date().toISOString().slice(0,10);
+  const validReadDate = value => validDate(value) && (!value || value <= today());
+  sources.forEach(row => { row.date.max = today(); });
+
+  function read() {
+    return {version:1, template:template.value, fields:Object.fromEntries(Object.entries(fields).map(([key, el]) => [key, el.value])), sources:sources.map(row => Object.fromEntries(Object.entries(row).map(([key, el]) => [key, el.value])))};
+  }
+  function validRecord(record) {
+    if (!exactKeys(record, ['version','template','fields','sources']) || record.version !== 1 || typeof record.template !== 'string' || (record.template !== '' && !templates.has(record.template))) return false;
+    if (!exactKeys(record.fields, Object.keys(limits)) || !Object.entries(limits).every(([key, limit]) => cleanString(record.fields[key], limit))) return false;
+    if (!validDate(record.fields.verifydate) || !Array.isArray(record.sources) || record.sources.length !== 3) return false;
+    return record.sources.every(row => exactKeys(row, Object.keys(sourceLimits)) && Object.entries(sourceLimits).every(([key, limit]) => cleanString(row[key], limit)) && validURL(row.url) && validReadDate(row.date));
+  }
+  function node(tag, text, cls) {
+    const el = document.createElement(tag);
+    if (cls) el.className = cls;
+    el.textContent = text;
+    return el;
+  }
+  const shown = value => value.trim() || 'Not yet recorded';
+  function dateText(value) { return value ? value + ' (YYYY-MM-DD)' : 'Not yet recorded'; }
+
+  function validation() {
+    let first = null;
+    Object.entries(fields).forEach(([key, el]) => {
+      const okay = cleanString(el.value, limits[key]) && (key !== 'verifydate' || (validDate(el.value) && !el.validity.badInput));
+      el.setCustomValidity(okay ? '' : 'Check this field and its length or date.');
+      if (okay) el.removeAttribute('aria-invalid'); else { el.setAttribute('aria-invalid','true'); first = first || el; }
+    });
+    sources.forEach((row, index) => {
+      Object.entries(row).forEach(([key, el]) => {
+        const okay = cleanString(el.value, sourceLimits[key]) && (key !== 'url' || validURL(el.value)) && (key !== 'date' || (validReadDate(el.value) && !el.validity.badInput));
+        const message = key === 'url' ? 'Use a complete HTTPS address without credentials, spaces or an alternate port. It will stay plain text.' : key === 'date' ? 'Use a real date you read the source, no later than today.' : 'This field is too long or contains unsupported control characters.';
+        el.setCustomValidity(okay ? '' : message);
+        if (okay) el.removeAttribute('aria-invalid'); else { el.setAttribute('aria-invalid','true'); first = first || el; }
+        if (key === 'url') {
+          const error = byId('ab-source-' + (index+1) + '-error');
+          error.textContent = okay ? '' : message;
+          error.hidden = okay;
+        }
+      });
+    });
+    return first;
+  }
+  function updateContext() {
+    const guide = templates.get(template.value);
+    byId('ab-template-context').hidden = !guide;
+    const list = byId('ab-template-verify');
+    list.replaceChildren();
+    if (guide) {
+      byId('ab-template-title').textContent = 'Something you can prepare';
+      byId('ab-template-deliverable').textContent = guide.deliverable;
+      guide.verify.forEach(text => list.append(node('li', text)));
+      // Only a build-validated public chapter ID ever becomes a link.
+      byId('ab-template-link').setAttribute('href', '/nations/paths-to-action#pw-' + guide.id);
+    }
+  }
+  function updatePreview() {
+    validation();
+    const record = read();
+    const guide = templates.get(record.template);
+    byId('ab-preview-template').textContent = guide ? 'Planning guide: ' + guide.title : 'No template selected';
+    const content = byId('ab-preview-content');
+    content.replaceChildren();
+    function section(title, value) {
+      const el = node('section','', 'ab-preview-section');
+      el.append(node('h3', title), node('p', value));
+      content.append(el);
+    }
+    ['issue','decision','body','authority'].forEach(key => section(labels[key], shown(record.fields[key])));
+    const evidence = node('section','', 'ab-preview-section ab-preview-evidence');
+    evidence.append(node('h3', 'Sources and their limits'));
+    const list = document.createElement('ol');
+    record.sources.forEach((row, index) => {
+      const item = document.createElement('li');
+      item.append(node('h4', 'Source ' + (index+1) + ': ' + shown(row.title)));
+      item.append(node('p', 'Address: ' + (validURL(row.url) ? shown(row.url) : '[Needs correction; excluded from exports]'), 'ab-preview-address'));
+      item.append(node('p', 'Date read: ' + (validReadDate(row.date) ? dateText(row.date) : '[Needs correction]')));
+      item.append(node('p', 'Supports and limits: ' + shown(row.note)));
+      list.append(item);
+    });
+    evidence.append(list); content.append(evidence);
+    ['nextstep','unknowns','reviewer','permissions'].forEach(key => section(labels[key], shown(record.fields[key])));
+    section(labels.verifydate, validDate(record.fields.verifydate) ? dateText(record.fields.verifydate) : '[Needs correction]');
+  }
+  function permitted() {
+    const first = validation();
+    if (first || !validRecord(read())) {
+      status('Check the marked field before saving, downloading or printing. Your writing is still in the editor.');
+      if (first) { first.focus(); first.reportValidity(); }
+      return false;
+    }
+    return true;
+  }
+  function plainText(record) {
+    const guide = templates.get(record.template);
+    const lines = ['ZOTHEOS | ACTION BRIEF', 'Reader-prepared draft. Private preparation. Not submitted.', 'Evidence not automatically verified.', '', 'Planning guide: ' + (guide ? guide.title : 'None selected'), ''];
+    ['issue','decision','body','authority'].forEach(key => { lines.push(labels[key].toUpperCase(), shown(record.fields[key]), ''); });
+    lines.push('SOURCES AND THEIR LIMITS');
+    record.sources.forEach((row,index) => lines.push('Source ' + (index+1) + ': ' + shown(row.title), 'Address: ' + shown(row.url), 'Date read: ' + dateText(row.date), 'Supports and limits: ' + shown(row.note), ''));
+    ['nextstep','unknowns','reviewer','permissions','verifydate'].forEach(key => lines.push(labels[key].toUpperCase(), key === 'verifydate' ? dateText(record.fields[key]) : shown(record.fields[key]), ''));
+    lines.push('Check current authority, eligibility, deadlines and permission. Exclude confidential or protected material from shared copies.', 'This brief is not legal advice, representation, community consent or a submitted application.', 'Preparation tool: https://zotheos.org/nations/action-brief', '');
+    return lines.join('\n');
+  }
+  root.addEventListener('input', event => {
+    if (event.target.matches('input, textarea')) updatePreview();
+  });
+  template.addEventListener('change', () => { updateContext(); updatePreview(); status('Planning guide changed. Your writing is unchanged and is not saved automatically.'); });
+  byId('ab-save').addEventListener('click', () => {
+    if (!permitted()) return;
+    try {
+      const serialized = JSON.stringify(read());
+      if (serialized.length > MAX_STORED) throw new Error('length');
+      localStorage.setItem(KEY, serialized);
+      status('A copy was saved on this device. Later typing is not saved automatically.');
+    } catch (_) { status('This browser could not save the copy. Your writing remains here. You can download TXT instead.'); }
+  });
+  byId('ab-load').addEventListener('click', () => {
+    let saved;
+    try { saved = localStorage.getItem(KEY); }
+    catch (_) { status('This browser does not allow access to a saved copy. Your current writing is unchanged.'); return; }
+    if (saved === null) { status('No saved copy was found on this device. Your current writing is unchanged.'); return; }
+    let record;
+    try {
+      if (saved.length > MAX_STORED) throw new Error('length');
+      record = JSON.parse(saved);
+      if (!validRecord(record)) throw new Error('format');
+    } catch (_) { status('The saved copy has an unsupported, damaged or oversized format. Your current writing is unchanged. Clear Saved Copy removes that copy.'); return; }
+    template.value = record.template;
+    Object.entries(fields).forEach(([key, el]) => { el.value = record.fields[key]; });
+    sources.forEach((row, index) => Object.entries(row).forEach(([key, el]) => { el.value = record.sources[index][key]; }));
+    updateContext(); updatePreview();
+    status('Saved copy loaded into this tab. Changes from now on are not saved automatically.');
+  });
+  byId('ab-remove').addEventListener('click', () => {
+    try { localStorage.removeItem(KEY); status('The saved copy was removed from this browser. Your current writing is unchanged. Downloaded and printed copies are separate.'); }
+    catch (_) { status('This browser could not clear the saved copy. Your current writing is unchanged.'); }
+  });
+  byId('ab-download').addEventListener('click', () => {
+    if (!permitted()) return;
+    let address;
+    try {
+      address = URL.createObjectURL(new Blob([plainText(read())], {type:'text/plain;charset=utf-8'}));
+      const link = document.createElement('a');
+      link.href = address; link.download = 'zotheos-action-brief.txt'; link.hidden = true;
+      document.body.append(link); link.click(); link.remove();
+      setTimeout(() => URL.revokeObjectURL(address), 1000);
+      status('TXT copy prepared. Check its contents and where your browser saved it before sharing.');
+    } catch (_) { if (address) URL.revokeObjectURL(address); status('This browser could not create the TXT copy. Your writing remains here; Print Brief is another option.'); }
+  });
+  byId('ab-print').addEventListener('click', () => {
+    if (!permitted()) return;
+    updatePreview();
+    status('Opening print options for the brief only. Choose your destination and check the preview before printing.');
+    try { window.print(); } catch (_) { status('Print options could not open. Your writing remains here; Download TXT is another option.'); }
+  });
+  // Only a known public chapter identifier is read. No other parameter or hash fills private fields.
+  try {
+    const requested = new URLSearchParams(window.location.search).get('path');
+    if (requested && templates.has(requested)) template.value = requested;
+  } catch (_) { /* The unselected editor still works when location parsing is unavailable. */ }
+  updateContext(); updatePreview();
+  root.hidden = false;
+}());
+</script>
+</div>
+</main>
+<footer class="ft">
+  <div class="ft-in">
+    <div class="ft-top">
+      <div>
+        <a class="ft-brand" href="/" aria-label="ZOTHEOS home"><img src="/static/zotheos_logo.png" alt="" width="133" height="28"></a>
+        <p class="ft-tag">Offline ethical intelligence. Private by default. Built by David Garcia.</p>
+        <p class="ft-founder">Founded by <strong>David Garcia</strong><br>United States Marine Corps Veteran<br>ZOTHEOS LLC &middot; Established March 2025<br>In development since January 2024</p>
+      </div>
+      <nav class="ft-links" aria-label="Footer">
+        <div class="ft-col" role="group" aria-labelledby="fcol-council">
+          <span class="ft-col-l" id="fcol-council">Council</span>
+          <a href="/#council-story">The council</a>
+          <a href="/#features">Architecture</a>
+          <a href="/#workspace">Workspace</a>
+          <a href="/#console">Console</a>
+          <a href="/#memory">Memory</a>
+        </div>
+        <div class="ft-col" role="group" aria-labelledby="fcol-proof">
+          <span class="ft-col-l" id="fcol-proof">Proof</span>
+          <a href="/#proof">Proof</a>
+          <a href="/#compare">Comparison</a>
+          <a href="/#devices">Hardware</a>
+          <a href="/#model-choice">Model choice</a>
+          <a href="/#site-privacy">Website privacy</a>
+        </div>
+        <div class="ft-col" role="group" aria-labelledby="fcol-release">
+          <span class="ft-col-l" id="fcol-release">Release</span>
+          <a href="/download">Download status</a>
+          <a href="/#waitlist">Early access</a>
+          <a href="/#faq">FAQ</a>
+          <a href="/#founder">Founder</a>
+          <a href="/#mission">Mission</a>
+          <a href="/#support">Support</a>
+        </div>
+        <div class="ft-col" role="group" aria-labelledby="fcol-explore">
+          <span class="ft-col-l" id="fcol-explore">Explore</span>
+          <a href="/theater">Theater</a>
+          <a href="/nations/directory">Nations directory</a>
+          <a href="/nations">Indigenous nations today</a>
+          <a href="/nations/resources">Histories and resources</a>
+          <a href="/nations/paths-to-action">Paths To Action</a>
+          <a href="/game">Play Ollamaliztli</a>
+        </div>
+      </nav>
+      <p class="ft-meta">&copy; 2026 ZOTHEOS LLC<br>All rights reserved.<br><br>Sovereign OS<br>Offline &middot; Private &middot; Independent</p>
+    </div>
+    <div class="ft-block" id="site-privacy">
+      <p class="lbl">Website privacy</p>
+      <div>
+        <p>On this device: these pages save your theme and motion choice in browser storage, and the nations page keeps a random key and its place in the walk there, so you meet new nations. None of it leaves your device.</p>
+        <p>Connections: Nations pages load their resources from zotheos.org. Sources and nations' own sites open when you follow a link. The separate <a href="/theater">Theater</a> automatically loads publisher thumbnails and the selected ready player on opening the page. Their providers receive your IP address and request information under their own privacy policies. Eligible previews may start muted when in view; other stories wait for Play. A correction is written by your own mail client to <a href="mailto:contact@zotheos.org">contact@zotheos.org</a>.</p>
+      </div>
+    </div>
+    <div class="ft-block" id="roots">
+      <p class="lbl"><svg class="fret" viewBox="0 0 10 10" aria-hidden="true" focusable="false"><use href="#fret-mini"/></svg>Roots and gratitude</p>
+      <div>
+        <p class="roots">ZOTHEOS draws its visual language from ancient Mesoamerica: the stepped fret, the fine black line of the painted codices, the count of days. It honors the Indigenous peoples of the Americas: the Nahua, Maya, Zapotec and many other peoples of Mexico and Central America, and the Native nations further north. They are distinct peoples with connected roots that are still living, and many Mexican and Mexican American families carry those roots too. As the project grows, it intends to work with Indigenous scholars and community members, so that every symbol here is used accurately and with permission. Any wider work with the traditions of other peoples is meant to follow the same rule: their guidance, their permission. That work has a first page: <a href="/nations">Indigenous nations today</a>, their own names first, every fact with its source and the date it was checked.</p>
+        <p><a href="/#roots">Sources and orthography, on the landing page</a></p>
+      </div>
+    </div>
+    <div class="ft-block" id="nations-credit">
+      <p class="lbl">Nations</p>
+      <div>
+        <p>Nations: names, lands and facts as each nation publishes them, and from the public sources named on every card. Full list at <a href="/nations/sources">zotheos.org/nations/sources</a>.</p>
+        <p>Published by ZOTHEOS from cited sources. Automated checks match evidence phrases; source and meaning reviews are recorded separately. A person check is claimed only when a dated person-check receipt exists. Corrections and removal requests from any nation are honored.</p>
+        <p>Fonts: Instrument Serif, DM Sans and JetBrains Mono, with Tinos, Noto Sans, Cousine, Noto Sans Cherokee, Noto Sans Canadian Aboriginal, Noto Sans Devanagari and Noto Sans Tifinagh for letters the brand faces lack. All self-hosted under the SIL Open Font License. No letter in a name is ever changed to fit a font.</p>
+        <p>Nations pages do not embed third-party media. Source links open when followed; optional video providers are explained on the separate Theater page.</p>
+        <p>Researched profiles: Compiled 10 Dec 2026</p>
+      </div>
+    </div>
+    <div class="ft-epi">
+      <p class="nah"><span lang="nah">in xochitl, in cuicatl</span> <small>flower and song, poetry</small></p>
+      <p class="ver">ZTHS &middot; 026</p>
+    </div>
+  </div>
+</footer>
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false"><symbol id="fret-mini" viewBox="0 0 10 10"><path d="M0.75 9.25V6.6h2.7V3.95h2.7V1.3h3.1v3.8H7.3" fill="none" stroke="currentColor" stroke-width="1.25" vector-effect="non-scaling-stroke" stroke-linecap="square" stroke-linejoin="miter"/></symbol></svg>
+
+<script src="/static/appearance/controls.js?v=bc1cd8bc4615" integrity="sha256-vBzYvEYVoOi1hBqptxNqAjtqe4rfPx9agByqDyAjrrA=" crossorigin="anonymous"></script><script defer src="/static/appearance/calavera.js?v=743c7ae3a5ed" integrity="sha256-dDx646XtBb65upYXzO1HzxV5lFj8X3MEZk4bnfFT0Mw=" crossorigin="anonymous"></script>
+</body>
+</html>

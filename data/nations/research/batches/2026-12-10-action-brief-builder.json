@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "kind": "implementation-and-focused-acceptance",
+  "task": "Private Action Brief Builder",
+  "recorded_at": "2026-12-10T20:59:19.816152Z",
+  "branch": "codex/action-brief-nations-2026-12-10",
+  "base_commit": "1c09b2fd10cd65997c4004a3dadcf4df80e9bedd",
+  "route": "/nations/action-brief",
+  "status": "source-ready-for-independent-root-review-and-canonical-build",
+  "scope": {
+    "source_files": [
+      "tools/nations_action_brief.py",
+      "tools/nations/partials/action-brief.js",
+      "tools/nations/partials/action-brief.css",
+      "tools/nations_build.py",
+      "tools/nations_pathways.py",
+      "tools/nations_lib.py",
+      "tools/csp_sync.py",
+      "data/nations/pathways.json",
+      "tools/tests/test_action_brief_builder.py"
+    ],
+    "generated_public_files_written": false,
+    "global_build_run": false,
+    "full_test_suite_run": false,
+    "new_source_research": false,
+    "paid_console_runs": 0,
+    "published": false
+  },
+  "features": [
+    "A hold-aware optional guide from the ten public pathways, with no replacement of typed writing.",
+    "Session draft and live safe-text preview for one issue, one decision, responsible body, authority evidence, three source rows, next step, unknowns, reviewer role, permission questions and next date to verify.",
+    "Reader-triggered UTF-8 TXT Blob download and brief-only print layout.",
+    "Explicit Save On This Device, manual Load Saved Copy, and Clear Saved Copy affecting only zotheos_action_brief_v1. No autosave or sensitive-field autoload.",
+    "No-JavaScript links to all ten existing printable sheets and the general blank TXT.",
+    "Existing five themes, self-hosted fonts and shared frame."
+  ],
+  "privacy_security": {
+    "network": "The feature makes no fetch, XHR, beacon, remote-resource or backend request. Typed source addresses stay plain text and never become destinations. Browser acceptance aborts all offsite requests.",
+    "csp": "Dedicated exact action-brief and action-brief.html page group. Generic Nations matcher excludes exactly these routes. Script authorization is byte-pinned hashes only; connect-src none, form-action none, frame-src none. Existing policy directives and other Nations page behavior retained.",
+    "storage_key": "zotheos_action_brief_v1",
+    "saved_format_version": 1,
+    "max_saved_characters": 24000,
+    "validation": "Exact supported schema, bounded fields and exactly three bounded source rows. Dates must be real ISO dates; source-read dates cannot be in the future. Optional source URLs require HTTPS, host, no credentials, no alternate port, no whitespace/control/backslash/markup characters. Invalid inputs block save, TXT export and Print Brief. Unsupported/corrupt/oversized saved copies do not partially replace the editor.",
+    "rendering": "All reader text is assigned with textContent. Public configuration JSON escapes raw script-closing markup. URL query reads only a known public path ID and never populates private fields. No form or implicit GET submission exists.",
+    "privacy_copy": "ZOTHEOS does not send this brief to a server. Copy qualifies separate appearance preferences and browser/shared-device records rather than claiming absolute system privacy.",
+    "limitations": [
+      "The website still loads its existing self-hosted assets; the feature does not install an offline service worker or promise offline availability before the page has loaded.",
+      "Browser storage and downloaded/printed copies can be read by people with device access; no encryption, secure deletion or cross-device synchronization is claimed.",
+      "No automatic source truth, eligibility, legal authority, deadline, permission, representation, consent, submission or outcome is established.",
+      "No physical mobile device, assistive-technology user study, full Unicode font coverage, production deployment or live Vercel verification is claimed."
+    ]
+  },
+  "acceptance": {
+    "browser": "Chrome 158.0.8127.108",
+    "method": "Real renderer and shared frame, two isolated fixture pages, exact generated route headers, same-origin assets from the existing checkout, Playwright Chrome contexts with all offsite requests aborted. No full website build.",
+    "command": "py -3 -m pytest tools/tests/test_action_brief_builder.py tools/tests/test_indigenous_pathways.py tools/tests/test_brief_sheets.py -q --basetemp=C:\\ZOTHEOS-Web\\steward-local-builder-1210\\pytest -p no:cacheprovider --tb=short",
+    "result": {
+      "passed": 84,
+      "failed": 0,
+      "skipped": 0,
+      "pytest_seconds": 7.07
+    },
+    "new_feature_cases": 23,
+    "directly_affected_regression_cases": 61,
+    "observed": [
+      "Live editing and literal malicious-looking/Unicode text remain text.",
+      "Known query chooses only a public guide; unknown guide and private parameter do not fill fields. Reload does not restore an unsaved draft.",
+      "No automatic brief storage; manual save/load/remove works and leaves unrelated/theme keys intact.",
+      "Storage denial/quota exceptions and corrupt, oversized, wrong-version, overlength, invalid date/URL/template/source-count records are recoverable without replacing current writing.",
+      "Seven unsafe address variants are rejected; entered source addresses never create links or media.",
+      "Actual TXT download decodes as UTF-8 and retains Unicode, exact plain source text and dates without saving the draft.",
+      "Keyboard order, native anchor focus and >=44px controls pass at 1440, 390 and 320 CSS-pixel widths with 844px height; default context is 1440x900. No horizontal document overflow.",
+      "Representative sample prints as one or two pages each for A4 and Letter with editor/shared header/footer absent; the test checks rendered PDF text.",
+      "No-JavaScript editor stays hidden and all ten blank printable-sheet links remain available.",
+      "Dedicated CSP parser/check, sitemap presence, exact route separation and generic Nations header regression pass.",
+      "All chapters, sources, intro, title and version in pathways.json are structurally unchanged; only two capability strings changed."
+    ],
+    "corrections_during_development": [
+      "Created the isolated pytest parent directory after initial fixture setup could not create its child.",
+      "Aligned extra script hash ordering with the canonical CSP parser.",
+      "Corrected the print-call stub harness to avoid evaluating the assigned function as a callable expression.",
+      "Placed the new per-chapter builder link before the existing blank download/note/print-sheet sequence to preserve its established contract."
+    ],
+    "visual_review": "No visual screenshot critique claimed by this implementation ledger; root owns independent global build and visual review."
+  },
+  "independent_review": {
+    "root_review_required": true,
+    "human_review": false,
+    "nation_endorsement": false
+  },
+  "handoff": "Source ownership is returned to root after this packet. Root may add the approved Hawaii paragraph to pathways.json, run the canonical build/full suite/visual review, and publish only after review. vercel.json public generated headers have not been manually written; the canonical builder generates the dedicated entries.",
+  "implementation_snapshot_sha256": {
+    "tools/nations_action_brief.py": "3df4ebcd589bf16411bdb9118d8cb5570a36ab349ed1116ef82eac6fadc5039d",
+    "tools/nations/partials/action-brief.js": "fff76398b67a51345cb26b055fb2a618b6e9b03b230bdc0e38e487b79acd914b",
+    "tools/nations/partials/action-brief.css": "a7caf39246e3c469051b437282492cf89ca92d9889ed97c37b09d6478cb93581",
+    "tools/nations_build.py": "fc26ebc6f10bb6912a174791e28231570c474bc5b57282c78e8ad439efc8751b",
+    "tools/nations_pathways.py": "c21630f12e5e14be92048452302b6e127d649738feb4d385462f80d45e9b6d8d",
+    "tools/nations_lib.py": "016e5cecefae69cba652840aaf8ac859a9ea5560c72ba622f4f8530acd24d052",
+    "tools/csp_sync.py": "794ade5750bb87addbdae5d58141b7cd1d7f65f31e962e7c9c51a6df5a654419",
+    "data/nations/pathways.json": "d3b4c3b91762aa0496e5c98b581729e2d7485f8bb5f712000db4d1e84f721a02",
+    "tools/tests/test_action_brief_builder.py": "04d5d3e343e11791aa8b1e7576f34c82aec525a7ca3cb5118b8d86da1f9aed1b"
+  },
+  "snapshot_scope": "Historical implementation-time source bytes before root appended the independently reviewed Hawaiian paragraph and normalized source CRLF to LF. These are not current-release pins. Final independent engineering/integration review pins control publication.",
+  "addenda": [
+    {
+      "kind": "print-margin-regression-fix",
+      "recorded_at": "2026-12-10T21:16:30.231494+00:00",
+      "trigger": "Independent review found dark PDF corners/margins when Chrome print backgrounds are enabled, despite white brief content.",
+      "scope": [
+        "tools/nations/partials/action-brief.css",
+        "tools/tests/test_action_brief_builder.py"
+      ],
+      "diagnosis": "The page inherited the dark screen color scheme into print, allowing Chrome to paint dark page margins.",
+      "change": "The print media rules force color-scheme:light on html and body and set an explicit white @page background. Screen themes are unchanged.",
+      "regression": {
+        "method": "Real Chrome PDFs with print_background=True, a dark Maya screen theme and actual PyMuPDF RGB rasterization of every page corner. A4 and Letter each check all pixels of four 12-point square corner regions, rather than text or CSS tokens alone.",
+        "before": {
+          "cases": 2,
+          "failed": 2,
+          "observed_first_page_top_left_rgb": {
+            "A4": [
+              18,
+              18,
+              18
+            ],
+            "Letter": [
+              18,
+              18,
+              18
+            ]
+          },
+          "pytest_seconds": 1.3
+        },
+        "after": {
+          "focused_module_cases": 25,
+          "passed": 25,
+          "failed": 0,
+          "skipped": 0,
+          "pytest_seconds": 7.07,
+          "required_corner_rgb": [
+            255,
+            255,
+            255
+          ],
+          "original_background_false_pdf_text_and_page_count_checks": "Preserved and passed."
+        },
+        "command": "py -3 -m pytest tools/tests/test_action_brief_builder.py -q --basetemp=C:\\ZOTHEOS-Web\\steward-local-builder-1210\\pytest -p no:cacheprovider --tb=short"
+      },
+      "source_sha256": {
+        "tools/nations/partials/action-brief.css": "0df486d48a626b92db5544972fc10a8f2a117406cd7aaee545ce7590bef19781",
+        "tools/tests/test_action_brief_builder.py": "4598f9e76c5eb207fe4050ec4f4d028c8f0ef7a41b08968388e61c6b302586cc"
+      },
+      "source_line_endings": "LF",
+      "global_build_run": false,
+      "generated_public_files_written": false,
+      "independent_final_render": "Root will run the canonical rebuild; the independent reviewer will render final generated print output for root critique.",
+      "historical_snapshot": "The original implementation source hashes and earlier 84-test report above remain unchanged as historical observations. This addendum records only the later print correction."
+    }
+  ]
+}

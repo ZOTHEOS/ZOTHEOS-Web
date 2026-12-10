@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "generated": "2026-12-09",
-  "count": 513,
-  "facts": 1538,
+  "generated": "2026-12-10",
+  "count": 514,
+  "facts": 1542,
   "regions": {
     "africa": 41,
     "alaska-hawaii-pacific-us": 23,
@@ -18,7 +18,7 @@
     "oceania": 46,
     "us-east-southeast": 44,
     "us-plains-midwest": 44,
-    "us-west-pacific": 55
+    "us-west-pacific": 56
   },
   "nations": [
     {
@@ -33817,6 +33817,87 @@
           "status": "verified",
           "checked": "2026-12-09",
           "last_verified": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "confederated-tribes-chehalis-reservation-us-wa",
+      "region": "us-west-pacific",
+      "name": "Confederated Tribes of the Chehalis Reservation",
+      "also": [
+        "Chehalis Tribe"
+      ],
+      "pronounce": null,
+      "lands": "Chehalis Reservation near Oakville, southwestern Washington, United States",
+      "countries": [
+        "US"
+      ],
+      "official_url": "https://www.chehalistribe.org/",
+      "name_source_url": "https://www.chehalistribe.org/",
+      "facts": [
+        {
+          "id": "confederated-tribes-chehalis-reservation-us-wa-3100abfb",
+          "text": "The Tribe’s overview describes a confederacy of smaller bands and villages.",
+          "kind": "governance",
+          "as_of": null,
+          "source": {
+            "title": "About Us",
+            "publisher": "Confederated Tribes of the Chehalis Reservation",
+            "url": "https://www.chehalistribe.org/about/",
+            "accessed": "2026-12-10"
+          },
+          "evidence": "are comprised of many smaller bands and villages",
+          "status": "verified",
+          "checked": "2026-12-10",
+          "last_verified": "2026-12-10"
+        },
+        {
+          "id": "confederated-tribes-chehalis-reservation-us-wa-603f77af",
+          "text": "The Tribe’s timeline records the 1855 Chehalis River Treaty Council ending without an agreement.",
+          "kind": "history",
+          "as_of": "1855",
+          "source": {
+            "title": "History Archive",
+            "publisher": "Confederated Tribes of the Chehalis Reservation",
+            "url": "https://www.chehalistribe.org/history/",
+            "accessed": "2026-12-10"
+          },
+          "evidence": "Negotiations concluded without an agreement",
+          "status": "verified",
+          "checked": "2026-12-10",
+          "last_verified": "2026-12-10"
+        },
+        {
+          "id": "confederated-tribes-chehalis-reservation-us-wa-b2abb61b",
+          "text": "The Tribe’s overview dates the reservation’s establishment by executive order to July 1864.",
+          "kind": "history",
+          "as_of": "1864",
+          "source": {
+            "title": "About Us",
+            "publisher": "Confederated Tribes of the Chehalis Reservation",
+            "url": "https://www.chehalistribe.org/about/",
+            "accessed": "2026-12-10"
+          },
+          "evidence": "In July 1864 the United States",
+          "status": "verified",
+          "checked": "2026-12-10",
+          "last_verified": "2026-12-10"
+        },
+        {
+          "id": "confederated-tribes-chehalis-reservation-us-wa-596ca238",
+          "text": "The Historic Preservation Office describes language promotion, archive management and historical learning for Tribal members.",
+          "kind": "culture",
+          "as_of": null,
+          "source": {
+            "title": "Community & Culture: Historic Preservation Office",
+            "publisher": "Confederated Tribes of the Chehalis Reservation",
+            "url": "https://www.chehalistribe.org/department/community-culture/",
+            "accessed": "2026-12-10"
+          },
+          "evidence": "managing the Tribal archives room and providing opportunities",
+          "status": "verified",
+          "checked": "2026-12-10",
+          "last_verified": "2026-12-10"
         }
       ]
     }
