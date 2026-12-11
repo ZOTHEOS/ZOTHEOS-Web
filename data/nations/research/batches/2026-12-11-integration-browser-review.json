@@ -1,0 +1,1336 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-11",
+  "reviewed_at": "2026-12-11T21:17:36.515126+00:00",
+  "review_kind": "Independent AI mechanical integration/preservation audit and actual offline Chrome behavior/layout review; source meaning reviews remain separately assigned",
+  "status": "pass for final working-tree candidate; staging, full-suite completion and publication remain root gates",
+  "base_commit": "f1b7f44c1c22a6bb60e3c5e9813d04a81ae581e1",
+  "committed_head_at_review": "f1b7f44c1c22a6bb60e3c5e9813d04a81ae581e1",
+  "candidate_branch": "codex/nations-theater-2026-12-11",
+  "head_scope": "Base/committed-head identifiers describe the verified prior PR66 snapshot. Current_file_pins below bind actual final candidate working-tree bytes, including the corrected Awake release wording. They are not a new live deployment or an earlier provisional generation.",
+  "source_review_separation": {
+    "qagan_packet_author_is_this_reviewer": true,
+    "qagan_fact_meaning_independently_reviewed_here": false,
+    "qagan_independent_review": "data/nations/research/batches/2026-12-11-qagan-and-ui-independent-review.json",
+    "colville_independent_review": "data/nations/research/batches/2026-12-11-colville-independent-review.json",
+    "film_independent_reviews": [
+      "data/theater/research/batches/2026-12-11-awake-independent-review.json",
+      "data/theater/research/batches/2026-12-11-waya-independent-review.json"
+    ],
+    "scope": "This ledger compares approved source packet bytes to rendered/canonical data and preserves previous records; it does not substitute a self-review for Qagan source truth, legal/category review or Nation permission."
+  },
+  "preservation_audit": {
+    "checks_passed": 24,
+    "checks": [
+      {
+        "check": "All 514 previous canonical profiles, facts, IDs, source metadata, clocks and order preserved",
+        "passed": true,
+        "details": {
+          "changed_old_ids": [],
+          "base_profiles": 514
+        }
+      },
+      {
+        "check": "Only the two independently source-reviewed governments add nine raw facts",
+        "passed": true,
+        "details": {
+          "new_ids": [
+            "qagan-tayagungin-tribe-sand-point-us-ak",
+            "confederated-tribes-colville-reservation-us-wa"
+          ],
+          "profiles": 516,
+          "raw_facts": 1551,
+          "meaning_review_limit": "Qagan source author performs only mechanical integration/render checks here. Its independent meaning review is separately pinned."
+        }
+      },
+      {
+        "check": "Canonical compact copy and geographic totals match the two additions",
+        "passed": true,
+        "details": {
+          "region_counts": {
+            "africa": 41,
+            "alaska-hawaii-pacific-us": 24,
+            "amazon-lowland-sa": 29,
+            "andes": 22,
+            "arctic-europe-russia": 20,
+            "asia": 53,
+            "canada": 35,
+            "caribbean-guianas": 16,
+            "central-america-caribbean": 26,
+            "mx-central-south": 26,
+            "mx-north-us-southwest": 33,
+            "oceania": 46,
+            "us-east-southeast": 44,
+            "us-plains-midwest": 44,
+            "us-west-pacific": 57
+          }
+        }
+      },
+      {
+        "check": "Canonical new fields equal exact reviewed raw packet: confederated-tribes-colville-reservation-us-wa",
+        "passed": true,
+        "details": {
+          "source_path": "data/nations/sources/us-colville-own-history-2026-12-11.raw.json",
+          "facts": 5
+        }
+      },
+      {
+        "check": "Canonical new fields equal exact reviewed raw packet: qagan-tayagungin-tribe-sand-point-us-ak",
+        "passed": true,
+        "details": {
+          "source_path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.raw.json",
+          "facts": 4
+        }
+      },
+      {
+        "check": "All 32 prior context source files and their old clocks are byte preserved; only two new governed layers append",
+        "passed": true,
+        "details": {
+          "changed_old_context_files": [],
+          "new_context_files": [
+            "data/nations/sources/us-colville-own-history-2026-12-11.context.json",
+            "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.context.json"
+          ],
+          "context_count": 34
+        }
+      },
+      {
+        "check": "Exact context allowlist preserves every old row and appends only six fact-bound links for the two governments",
+        "passed": true,
+        "details": {
+          "appended_links": [
+            {
+              "nation": "confederated-tribes-colville-reservation-us-wa",
+              "url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962",
+              "publisher": "Confederated Tribes of the Colville Reservation History/Archaeology Department",
+              "reviewed": "2026-12-11"
+            },
+            {
+              "nation": "confederated-tribes-colville-reservation-us-wa",
+              "url": "https://www.colvilletribes.com/history-archaeology",
+              "publisher": "Confederated Tribes of the Colville Reservation",
+              "reviewed": "2026-12-11"
+            },
+            {
+              "nation": "confederated-tribes-colville-reservation-us-wa",
+              "url": "https://www.colvilletribes.com/get-to-know-your-council",
+              "publisher": "Confederated Tribes of the Colville Reservation",
+              "reviewed": "2026-12-11"
+            },
+            {
+              "nation": "confederated-tribes-colville-reservation-us-wa",
+              "url": "https://www.colvilletribes.com/colville-tribal-language",
+              "publisher": "Confederated Tribes of the Colville Reservation",
+              "reviewed": "2026-12-11"
+            },
+            {
+              "nation": "qagan-tayagungin-tribe-sand-point-us-ak",
+              "url": "https://www.qttribe.org/environmental",
+              "publisher": "Qagan Tayagungin Tribe of Sand Point",
+              "reviewed": "2026-12-11"
+            },
+            {
+              "nation": "qagan-tayagungin-tribe-sand-point-us-ak",
+              "url": "https://www.qttribe.org/culturecamp",
+              "publisher": "Qagan Tayagungin Tribe of Sand Point",
+              "reviewed": "2026-12-11"
+            }
+          ]
+        }
+      },
+      {
+        "check": "Context loader increases only the bounded file cap 32 to 34 and truthful error text; byte/record/URL/hold controls remain intact",
+        "passed": true,
+        "details": {
+          "allowed_new_files": 2,
+          "MAX_BYTES_and_MAX_RECORDS_unchanged": true
+        }
+      },
+      {
+        "check": "Federal snapshot changes only two explicit identity crosswalks; all 577 rows/order and historical 575/577 scope retained",
+        "passed": true,
+        "details": {
+          "changed_directory_ids": [
+            "us-fed-98ff36119baa",
+            "us-fed-fbd176c39f70"
+          ],
+          "stated_count": 575,
+          "enumerated_count": 577
+        }
+      },
+      {
+        "check": "All 125 existing source catalogue rows unchanged; three bounded source entries append for the two governments",
+        "passed": true,
+        "details": {
+          "new_source_ids": [
+            "colville-own-site-2026-12-11",
+            "qagan-tayagungin-own-site-2026-12-11",
+            "colville-own-story-2026-12-11"
+          ]
+        }
+      },
+      {
+        "check": "Only two government handoffs and bounded APIA handoff change; all other prior tasks preserved and three continuations remain pending",
+        "passed": true,
+        "details": {
+          "changed_task_ids": [
+            "profile-us-fed-98ff36119baa",
+            "profile-us-fed-fbd176c39f70",
+            "followup-apia-identity-and-wider-alaska-inventories"
+          ],
+          "new_pending_task_ids": [
+            "followup-colville-primary-history-and-current-public-institutions",
+            "followup-apia-wider-typed-inventories-2026-12-11",
+            "followup-qagan-dated-programs-and-institutional-history"
+          ]
+        }
+      },
+      {
+        "check": "All 248 prior film objects/player IDs/thumbnails/source clocks preserved in order; exactly two new records append",
+        "passed": true,
+        "details": {
+          "changed_old_film_ids": [],
+          "new_ids": [
+            "awake-a-dream-from-standing-rock",
+            "waya-saving-our-red-grandfather"
+          ]
+        }
+      },
+      {
+        "check": "Waya remains a complete short with automatic-caption/preview limits; Awake remains an official page, leaving 35 full films",
+        "passed": true,
+        "details": {
+          "Waya_viewing": "short",
+          "Awake_viewing": "official-page",
+          "full_films": 35
+        }
+      },
+      {
+        "check": "New film object equals independently source-reviewed candidate: waya",
+        "passed": true,
+        "details": {
+          "candidate": "data/theater/research/batches/2026-12-11-waya-candidate.json"
+        }
+      },
+      {
+        "check": "New film object equals independently source-reviewed candidate: awake",
+        "passed": true,
+        "details": {
+          "candidate": "data/theater/research/batches/2026-12-11-awake-candidate.json"
+        }
+      },
+      {
+        "check": "Every prior caption observation and old check clock preserved; only Waya automatic English appends",
+        "passed": true,
+        "details": {
+          "new_record": {
+            "kind": "automatic",
+            "lang": "en"
+          }
+        }
+      },
+      {
+        "check": "Theater old notes preserved except Dakota verified PR66 status, with two candidates and one deferred source lead appended",
+        "passed": true,
+        "details": {
+          "changed_old_notes": [
+            "dakota-38-complete-edition-2026-12-10"
+          ],
+          "new_note_ids": [
+            "awake-standing-rock-official-page-2026-12-11",
+            "waya-complete-short-edition-2026-12-11",
+            "reconnection-ct-public-source-lead-2026-12-11"
+          ],
+          "publication_scope": "Prior root live-release evidence is recorded here; this offline integration review performs no new live check."
+        }
+      },
+      {
+        "check": "All 514 prior game cards/1022 quick facts/source clocks preserved by stable ID and only two cards add",
+        "passed": true,
+        "details": {
+          "changed_old_ids": [],
+          "game_cards": 516,
+          "quick_facts": 1026,
+          "shard_scope": "Content-addressed partition/order may change; whole old objects compared by stable ID."
+        }
+      },
+      {
+        "check": "All 140 old histories preserved and only the two new government histories add",
+        "passed": true,
+        "details": {
+          "changed_old_history_ids": [],
+          "histories": 142
+        }
+      },
+      {
+        "check": "New game exports contain only exact canonical fact text, dates and source fields",
+        "passed": true,
+        "details": {
+          "new_ids": [
+            "confederated-tribes-colville-reservation-us-wa",
+            "qagan-tayagungin-tribe-sand-point-us-ak"
+          ]
+        }
+      },
+      {
+        "check": "Prior holds/overrides/source priorities/Paths/appearance/CSS/private editor/game source bytes unchanged",
+        "passed": true,
+        "details": {
+          "protected_paths": 16,
+          "changed_paths": []
+        }
+      },
+      {
+        "check": "All prior policy routes/directives and host permissions preserved except synchronized hash tokens",
+        "passed": true,
+        "details": {
+          "policy_count": 24,
+          "mismatched_routes": []
+        }
+      },
+      {
+        "check": "Generated counts remain honest: 516 profiles, 1551 raw, 1549 shown, two held and zero human-reviewed facts",
+        "passed": true,
+        "details": {
+          "nations": 516,
+          "raw": 1551,
+          "visible": 1549,
+          "held": 2,
+          "human": 0
+        }
+      },
+      {
+        "check": "All 650 prior generated Nations routes retained and only the two new profile routes add",
+        "passed": true,
+        "details": {
+          "pages": 652,
+          "new_routes": [
+            "nations/confederated-tribes-colville-reservation-us-wa.html",
+            "nations/qagan-tayagungin-tribe-sand-point-us-ak.html"
+          ]
+        }
+      }
+    ],
+    "generated_nations_html_tree_binding": {
+      "file_count": 652,
+      "body_bytes": 21911301,
+      "method": "SHA256 of compact UTF8 JSON sorted path/body_bytes/sha256 list",
+      "sha256": "7948df3b0571e5888868c58e48d28e5bf82f6b57bb57543d17116d11e4cb1c55"
+    }
+  },
+  "actual_chrome_review": {
+    "schema_version": 1,
+    "started_at": "2026-12-11T21:12:51.107156+00:00",
+    "finished_at": "2026-12-11T21:12:58.109593+00:00",
+    "browser": "158.0.8127.108",
+    "method": "Actual generated local bytes in Chrome at zotheos.org URLs with configured Vercel headers, viewport emulation, reduced motion. Every offsite request aborted.",
+    "checks_passed": 156,
+    "checks": [
+      {
+        "check": "Shortcut visible and at least 44 CSS pixels tall",
+        "width": 1440
+      },
+      {
+        "check": "Initial filter state is off",
+        "width": 1440
+      },
+      {
+        "check": "Keyboard toggle keeps focus and selects Full Film",
+        "width": 1440
+      },
+      {
+        "check": "Visible result cards are exclusively full-film records",
+        "width": 1440
+      },
+      {
+        "check": "Result total reflects canonical full-film count",
+        "width": 1440
+      },
+      {
+        "check": "Changing collection filters keeps the selected story and player URL",
+        "width": 1440
+      },
+      {
+        "check": "Theater fits viewport",
+        "width": 1440
+      },
+      {
+        "check": "Short or official-page edition is excluded under Full Films Only: awake-a-dream-from-standing-rock",
+        "width": 1440
+      },
+      {
+        "check": "Short or official-page edition is excluded under Full Films Only: waya-saving-our-red-grandfather",
+        "width": 1440
+      },
+      {
+        "check": "Search and full-film filter combine",
+        "width": 1440
+      },
+      {
+        "check": "Clearing Full Films preserves search",
+        "width": 1440
+      },
+      {
+        "check": "Existing facet chip and shortcut remain synchronized",
+        "width": 1440
+      },
+      {
+        "check": "New film retains exact edition type, provider ID and runtime",
+        "width": 1440
+      },
+      {
+        "check": "Awake offers exact official source without a mounted player",
+        "width": 1440
+      },
+      {
+        "check": "Awake release year is not mislabeled as a premiere",
+        "width": 1440
+      },
+      {
+        "check": "New film retains exact edition type, provider ID and runtime",
+        "width": 1440
+      },
+      {
+        "check": "New film player starts with autoplay off",
+        "width": 1440
+      },
+      {
+        "check": "New film presents Before Watching note",
+        "width": 1440
+      },
+      {
+        "check": "Waya keeps automatic English captions and explicit preview hold",
+        "width": 1440
+      },
+      {
+        "check": "Directory exact-match entry links to the researched government",
+        "width": 1440
+      },
+      {
+        "check": "Directory link is at least 44 CSS pixels tall",
+        "width": 1440
+      },
+      {
+        "check": "Profile heading and source link match own identity",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Profile fits viewport",
+        "width": 1440
+      },
+      {
+        "check": "Profile heading clears the site header",
+        "width": 1440
+      },
+      {
+        "check": "Context anchor clears the sticky header",
+        "width": 1440
+      },
+      {
+        "check": "New public history layer matches the reviewed context packet",
+        "width": 1440
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 1440
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 1440
+      },
+      {
+        "check": "Context resources fit viewport",
+        "width": 1440
+      },
+      {
+        "check": "Directory exact-match entry links to the researched government",
+        "width": 1440
+      },
+      {
+        "check": "Directory link is at least 44 CSS pixels tall",
+        "width": 1440
+      },
+      {
+        "check": "Profile heading and source link match own identity",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 1440
+      },
+      {
+        "check": "Profile fits viewport",
+        "width": 1440
+      },
+      {
+        "check": "Profile heading clears the site header",
+        "width": 1440
+      },
+      {
+        "check": "Context anchor clears the sticky header",
+        "width": 1440
+      },
+      {
+        "check": "New public history layer matches the reviewed context packet",
+        "width": 1440
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 1440
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 1440
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 1440
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 1440
+      },
+      {
+        "check": "Context resources fit viewport",
+        "width": 1440
+      },
+      {
+        "check": "Directory fits viewport",
+        "width": 1440
+      },
+      {
+        "check": "Shortcut visible and at least 44 CSS pixels tall",
+        "width": 390
+      },
+      {
+        "check": "Initial filter state is off",
+        "width": 390
+      },
+      {
+        "check": "Keyboard toggle keeps focus and selects Full Film",
+        "width": 390
+      },
+      {
+        "check": "Visible result cards are exclusively full-film records",
+        "width": 390
+      },
+      {
+        "check": "Result total reflects canonical full-film count",
+        "width": 390
+      },
+      {
+        "check": "Changing collection filters keeps the selected story and player URL",
+        "width": 390
+      },
+      {
+        "check": "Mobile filter panel remains closed",
+        "width": 390
+      },
+      {
+        "check": "Theater fits viewport",
+        "width": 390
+      },
+      {
+        "check": "Short or official-page edition is excluded under Full Films Only: awake-a-dream-from-standing-rock",
+        "width": 390
+      },
+      {
+        "check": "Short or official-page edition is excluded under Full Films Only: waya-saving-our-red-grandfather",
+        "width": 390
+      },
+      {
+        "check": "Search and full-film filter combine",
+        "width": 390
+      },
+      {
+        "check": "Clearing Full Films preserves search",
+        "width": 390
+      },
+      {
+        "check": "Existing facet chip and shortcut remain synchronized",
+        "width": 390
+      },
+      {
+        "check": "New film retains exact edition type, provider ID and runtime",
+        "width": 390
+      },
+      {
+        "check": "Awake offers exact official source without a mounted player",
+        "width": 390
+      },
+      {
+        "check": "Awake release year is not mislabeled as a premiere",
+        "width": 390
+      },
+      {
+        "check": "New film retains exact edition type, provider ID and runtime",
+        "width": 390
+      },
+      {
+        "check": "New film player starts with autoplay off",
+        "width": 390
+      },
+      {
+        "check": "New film presents Before Watching note",
+        "width": 390
+      },
+      {
+        "check": "Waya keeps automatic English captions and explicit preview hold",
+        "width": 390
+      },
+      {
+        "check": "Directory exact-match entry links to the researched government",
+        "width": 390
+      },
+      {
+        "check": "Directory link is at least 44 CSS pixels tall",
+        "width": 390
+      },
+      {
+        "check": "Profile heading and source link match own identity",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Profile fits viewport",
+        "width": 390
+      },
+      {
+        "check": "Profile heading clears the site header",
+        "width": 390
+      },
+      {
+        "check": "Context anchor clears the sticky header",
+        "width": 390
+      },
+      {
+        "check": "New public history layer matches the reviewed context packet",
+        "width": 390
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 390
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 390
+      },
+      {
+        "check": "Context resources fit viewport",
+        "width": 390
+      },
+      {
+        "check": "Directory exact-match entry links to the researched government",
+        "width": 390
+      },
+      {
+        "check": "Directory link is at least 44 CSS pixels tall",
+        "width": 390
+      },
+      {
+        "check": "Profile heading and source link match own identity",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 390
+      },
+      {
+        "check": "Profile fits viewport",
+        "width": 390
+      },
+      {
+        "check": "Profile heading clears the site header",
+        "width": 390
+      },
+      {
+        "check": "Context anchor clears the sticky header",
+        "width": 390
+      },
+      {
+        "check": "New public history layer matches the reviewed context packet",
+        "width": 390
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 390
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 390
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 390
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 390
+      },
+      {
+        "check": "Context resources fit viewport",
+        "width": 390
+      },
+      {
+        "check": "Directory fits viewport",
+        "width": 390
+      },
+      {
+        "check": "Shortcut visible and at least 44 CSS pixels tall",
+        "width": 320
+      },
+      {
+        "check": "Initial filter state is off",
+        "width": 320
+      },
+      {
+        "check": "Keyboard toggle keeps focus and selects Full Film",
+        "width": 320
+      },
+      {
+        "check": "Visible result cards are exclusively full-film records",
+        "width": 320
+      },
+      {
+        "check": "Result total reflects canonical full-film count",
+        "width": 320
+      },
+      {
+        "check": "Changing collection filters keeps the selected story and player URL",
+        "width": 320
+      },
+      {
+        "check": "Mobile filter panel remains closed",
+        "width": 320
+      },
+      {
+        "check": "Theater fits viewport",
+        "width": 320
+      },
+      {
+        "check": "Short or official-page edition is excluded under Full Films Only: awake-a-dream-from-standing-rock",
+        "width": 320
+      },
+      {
+        "check": "Short or official-page edition is excluded under Full Films Only: waya-saving-our-red-grandfather",
+        "width": 320
+      },
+      {
+        "check": "Search and full-film filter combine",
+        "width": 320
+      },
+      {
+        "check": "Clearing Full Films preserves search",
+        "width": 320
+      },
+      {
+        "check": "Existing facet chip and shortcut remain synchronized",
+        "width": 320
+      },
+      {
+        "check": "New film retains exact edition type, provider ID and runtime",
+        "width": 320
+      },
+      {
+        "check": "Awake offers exact official source without a mounted player",
+        "width": 320
+      },
+      {
+        "check": "Awake release year is not mislabeled as a premiere",
+        "width": 320
+      },
+      {
+        "check": "New film retains exact edition type, provider ID and runtime",
+        "width": 320
+      },
+      {
+        "check": "New film player starts with autoplay off",
+        "width": 320
+      },
+      {
+        "check": "New film presents Before Watching note",
+        "width": 320
+      },
+      {
+        "check": "Waya keeps automatic English captions and explicit preview hold",
+        "width": 320
+      },
+      {
+        "check": "Directory exact-match entry links to the researched government",
+        "width": 320
+      },
+      {
+        "check": "Directory link is at least 44 CSS pixels tall",
+        "width": 320
+      },
+      {
+        "check": "Profile heading and source link match own identity",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Profile fits viewport",
+        "width": 320
+      },
+      {
+        "check": "Profile heading clears the site header",
+        "width": 320
+      },
+      {
+        "check": "Context anchor clears the sticky header",
+        "width": 320
+      },
+      {
+        "check": "New public history layer matches the reviewed context packet",
+        "width": 320
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 320
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 320
+      },
+      {
+        "check": "Context resources fit viewport",
+        "width": 320
+      },
+      {
+        "check": "Directory exact-match entry links to the researched government",
+        "width": 320
+      },
+      {
+        "check": "Directory link is at least 44 CSS pixels tall",
+        "width": 320
+      },
+      {
+        "check": "Profile heading and source link match own identity",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Public fact includes the reviewed wording",
+        "width": 320
+      },
+      {
+        "check": "Profile fits viewport",
+        "width": 320
+      },
+      {
+        "check": "Profile heading clears the site header",
+        "width": 320
+      },
+      {
+        "check": "Context anchor clears the sticky header",
+        "width": 320
+      },
+      {
+        "check": "New public history layer matches the reviewed context packet",
+        "width": 320
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 320
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 320
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 320
+      },
+      {
+        "check": "Official context resource remains a safe 44px keyboard-focusable link",
+        "width": 320
+      },
+      {
+        "check": "Context resources fit viewport",
+        "width": 320
+      },
+      {
+        "check": "Directory fits viewport",
+        "width": 320
+      },
+      {
+        "check": "No-script catalogue keeps all official card links and hides the unsupported shortcut",
+        "width": 390
+      }
+    ],
+    "offsite_requests_aborted": {
+      "i.ytimg.com": 225,
+      "www.youtube-nocookie.com": 7,
+      "assets.nfbcdn.ca": 148,
+      "i.vimeocdn.com": 8,
+      "image.pbs.org": 1
+    },
+    "missing_local": [],
+    "script_exceptions": [],
+    "csp_violations": [],
+    "screenshots": [
+      {
+        "name": "full-films-1440.png",
+        "bytes": 118161,
+        "sha256": "2219517aea34c6786ccd77b49a6b15767d475ec392505530b2c645117d84367f"
+      },
+      {
+        "name": "full-films-390.png",
+        "bytes": 58516,
+        "sha256": "302d023e27214c16b99d874cd4ee5dd7dc34c6cf10e0f42b461db54c9c4f2c4e"
+      },
+      {
+        "name": "awake-selection-390.png",
+        "bytes": 80945,
+        "sha256": "f2bad1ce3106cd1f89b5245c89251085fb429b7d486647495095e582a783ec0c"
+      },
+      {
+        "name": "waya-selection-390.png",
+        "bytes": 83291,
+        "sha256": "76e400be8d617eb54d7f68cf2bb60f8e17ed03ed079e35335653b1e01d1e4ab9"
+      },
+      {
+        "name": "qagan-tayagungin-tribe-sand-point-us-ak-390.png",
+        "bytes": 45849,
+        "sha256": "704d5019c83bd5aadf13b3c9440958036fa5cf084a3079f154d5dcc46cc88d98"
+      },
+      {
+        "name": "qagan-tayagungin-tribe-sand-point-us-ak-context-390.png",
+        "bytes": 66874,
+        "sha256": "9779d0087c67f3b027e7f548e6646fef166994a3bc1cf094d5d06a8718118600"
+      },
+      {
+        "name": "confederated-tribes-colville-reservation-us-wa-390.png",
+        "bytes": 45404,
+        "sha256": "b66400f20f6d2d45acee2b9a07dea1edce64158197699684c32951a7f3ad4736"
+      },
+      {
+        "name": "confederated-tribes-colville-reservation-us-wa-context-390.png",
+        "bytes": 70757,
+        "sha256": "8ee80e1028eb41f0ad6c5101ca6a5d3f431d681ede978591a39fdb79606a6c98"
+      },
+      {
+        "name": "full-films-320.png",
+        "bytes": 53330,
+        "sha256": "f8944a5c8ee35c74b4820aff409ffcb7701df5e7f18de6e7a7c6d6a393b6cb7f"
+      }
+    ],
+    "pins": {
+      "theater.html": "b6dc3aa3f287557965dcbb153ac831b481a013b97a299a4a8ebd52720eb22bd4",
+      "vercel.json": "1d0dbcd61373930955f39c7eb671dcfb3a1c6ec9b3199a2489b425a2b5121a3f",
+      "nations/directory.html": "b9bb3790125b378bea7145873a2e5611584acd78a8c72adaea7614a02fa82611",
+      "static/theater/theater.js": "b5b3a56e8fce5cdf46e7375bb35aa50293453251138cc67d84a72bd8e3f10f2b",
+      "static/theater/theater.css": "d940dccd11b54808c57c644e3c9266b61332eb1bc9540bc1ba0520d5dd75e94a",
+      "nations/qagan-tayagungin-tribe-sand-point-us-ak.html": "3b2fef024f2b43d9eaa84c991d5f0f04f0a396b9fed55fe2ab1a13c53a36d943",
+      "nations/confederated-tribes-colville-reservation-us-wa.html": "efbcce1c283ead25c0de1a57da6e0b1330b17dd1c238dfb9939f204ddcd5058a"
+    },
+    "limits": [
+      "No physical hardware, assistive technology user study, third-party playback or provider artwork loaded.",
+      "Pictures and layout examined locally. Independent evidence and publication gates recorded separately."
+    ]
+  },
+  "visual_review": {
+    "reviewer": "Independent AI reviewer muwekma_1209",
+    "inspected_screenshots": [
+      "full-films-1440.png",
+      "full-films-390.png",
+      "awake-selection-390.png",
+      "waya-selection-390.png",
+      "qagan-tayagungin-tribe-sand-point-us-ak-390.png",
+      "qagan-tayagungin-tribe-sand-point-us-ak-context-390.png",
+      "confederated-tribes-colville-reservation-us-wa-390.png",
+      "confederated-tribes-colville-reservation-us-wa-context-390.png",
+      "full-films-320.png"
+    ],
+    "additional_root_ai_visual_review": {
+      "reviewer": "Root AI integrator, not a human or Nation representative",
+      "inspected_screenshots": [
+        "full-films-1440.png",
+        "full-films-320.png",
+        "waya-selection-390.png",
+        "awake-selection-390.png",
+        "qagan-tayagungin-tribe-sand-point-us-ak-context-390.png",
+        "confederated-tribes-colville-reservation-us-wa-context-390.png"
+      ]
+    },
+    "critique": [
+      "The Full Films Only control is clearly pressed and visibly focused at 1440, 390 and 320 CSS pixels. At narrow widths it wraps below the collection heading without horizontal overflow; the existing Filters panel stays closed and the 24-of-35 status remains readable.",
+      "At 320 pixels the existing search placeholder elides. Its persistent visible label remains readable; this is an existing layout characteristic rather than loss of the search control or an unlabeled field.",
+      "The selected Waya card visibly says Short Film and 30m 08s, with automatic-English caption metadata and explicit preview hold verified in the DOM. Awake visibly says Official Page, 89m filmmaker listing and 2017; it links to its official page and mounts no local player. Neither is counted among the 35 Full Films.",
+      "Both new profiles and their context headings, dates, attribution and source-resource links are readable below the sticky header at 390 pixels. The context anchor receives a visible focus outline, resources preserve safe external-link behavior, and measured targets are at least 44 CSS pixels.",
+      "Provider artwork and video requests were intentionally aborted. Broken/fallback thumbnail states in these screenshots are expected in this offline review; provider image quality, cultural imagery, actual playback and captions cannot be certified from them."
+    ],
+    "human_review_claimed": false,
+    "nation_approval_claimed": false
+  },
+  "resolved_product_finding": {
+    "issue": "Awake’s initial generated card said 2017 premiere although its source scope established a release date only.",
+    "discovery_method": "Independent generated-markup versus candidate-scope comparison before the Chrome run.",
+    "correction_owner": "Root integrator",
+    "correction_scope": "New Awake release/edition wording was corrected to avoid the legacy premiere-substring label behavior; no new evidence or prior film object was changed.",
+    "final_observation": "Actual final Chrome checks at all three widths confirm the Awake card no longer labels its release year as a premiere.",
+    "phase_limit": "No initial failing Chrome phase is claimed by this reviewer; the one recorded Chrome run used the final corrected generated pages."
+  },
+  "current_file_pins": [
+    {
+      "path": "data/nations/nations.json",
+      "body_bytes": 1430490,
+      "sha256": "1bb4f310a626886c0d6df22beb63eeb43d9a015a7cb37c32fe6c1090c6236a19"
+    },
+    {
+      "path": "data/nations/nations.min.json",
+      "body_bytes": 1060059,
+      "sha256": "a1cb5e1d2e3c9f6a6d79330f5121f6d574f8a6f52d6c6d7345ac46253be9b6b6"
+    },
+    {
+      "path": "data/nations/context_links.json",
+      "body_bytes": 37786,
+      "sha256": "e09f11befaf46532538fefed643d2b470d852f4d5e78cf64f9e2126725bf5e8e"
+    },
+    {
+      "path": "data/nations/research/us_federal_directory.json",
+      "body_bytes": 422240,
+      "sha256": "6c1df1b8b781ba63f27e49cab6538c215ec27335457f605d05f861de6573c10a"
+    },
+    {
+      "path": "data/nations/research/coverage_queue.json",
+      "body_bytes": 1779094,
+      "sha256": "f311a75c9cafcc6e8acd0dfa1988c00e6570bff6312d83454b1e6089f080d152"
+    },
+    {
+      "path": "data/nations/research/directory_sources.json",
+      "body_bytes": 79956,
+      "sha256": "c626f4e28e96f9c7f8f4f43aa6b18733a78bf8e7df213f12f9472e6f2fec9def"
+    },
+    {
+      "path": "data/theater/films.json",
+      "body_bytes": 703988,
+      "sha256": "22bc1fd5b413202fcfea9d291eee15f710c5d266115885dd91287c336d662795"
+    },
+    {
+      "path": "data/theater/caption_tracks.json",
+      "body_bytes": 10769,
+      "sha256": "d65ad19ec697bcd5b23d6172f024b1aa4bb7d8d4de78755800923294f3c86a61"
+    },
+    {
+      "path": "data/theater/research_queue.json",
+      "body_bytes": 41057,
+      "sha256": "e5d08e01de4c774472c4d5be2e85511f463340f25db126708fff899477a35b5a"
+    },
+    {
+      "path": "game/nations.json",
+      "body_bytes": 180,
+      "sha256": "98992af1a5cd64c3cc287948789ccd0334190d0ddd3c3ad5c89579a76731071b"
+    },
+    {
+      "path": "game/history.json",
+      "body_bytes": 232895,
+      "sha256": "f7dd99a2756c4a5a7d1a7ab0014ba45f600763352f02fb509aa829fcd71d8ec1"
+    },
+    {
+      "path": "static/nations/index.json",
+      "body_bytes": 2147,
+      "sha256": "99b378aa6936d83942b721477119c6a2550b8ef346288811526eb97e8fa27bc0"
+    },
+    {
+      "path": "static/nations/status.json",
+      "body_bytes": 439,
+      "sha256": "0a2676ebd8f6e315b57f712245eb4358207918cbb9fc1a846214e6ee95fdfdc6"
+    },
+    {
+      "path": "static/nations/coverage.json",
+      "body_bytes": 16221,
+      "sha256": "b5a5a947baf934c7d771ea49e632bfcbccc93862733b84facb10bebc067dc521"
+    },
+    {
+      "path": "theater.html",
+      "body_bytes": 1383161,
+      "sha256": "b6dc3aa3f287557965dcbb153ac831b481a013b97a299a4a8ebd52720eb22bd4"
+    },
+    {
+      "path": "nations/directory.html",
+      "body_bytes": 728156,
+      "sha256": "b9bb3790125b378bea7145873a2e5611584acd78a8c72adaea7614a02fa82611"
+    },
+    {
+      "path": "vercel.json",
+      "body_bytes": 15086,
+      "sha256": "1d0dbcd61373930955f39c7eb671dcfb3a1c6ec9b3199a2489b425a2b5121a3f"
+    },
+    {
+      "path": "static/theater/theater.js",
+      "body_bytes": 69195,
+      "sha256": "b5b3a56e8fce5cdf46e7375bb35aa50293453251138cc67d84a72bd8e3f10f2b"
+    },
+    {
+      "path": "static/theater/theater.css",
+      "body_bytes": 137296,
+      "sha256": "d940dccd11b54808c57c644e3c9266b61332eb1bc9540bc1ba0520d5dd75e94a"
+    },
+    {
+      "path": "tools/theater_build.py",
+      "body_bytes": 53412,
+      "sha256": "0d88c570c0143403ed3f382950b7bd78a287bad3aeb145554c6e341ba3492584"
+    },
+    {
+      "path": "tools/nations_context.py",
+      "body_bytes": 13599,
+      "sha256": "a20d7bd2b86ee6c54c1123bec88449eebcbb47c705f9d0966a9a1f44ad578aea"
+    },
+    {
+      "path": "nations/confederated-tribes-colville-reservation-us-wa.html",
+      "body_bytes": 36493,
+      "sha256": "efbcce1c283ead25c0de1a57da6e0b1330b17dd1c238dfb9939f204ddcd5058a"
+    },
+    {
+      "path": "nations/qagan-tayagungin-tribe-sand-point-us-ak.html",
+      "body_bytes": 33459,
+      "sha256": "3b2fef024f2b43d9eaa84c991d5f0f04f0a396b9fed55fe2ab1a13c53a36d943"
+    },
+    {
+      "path": "data/nations/sources/us-colville-own-history-2026-12-11.raw.json",
+      "body_bytes": 3465,
+      "sha256": "7de98c41bf536b4dac69a7db929267eb7a7c76f6dfb39804c01e9e8388c48573"
+    },
+    {
+      "path": "data/nations/sources/us-colville-own-history-2026-12-11.verify.json",
+      "body_bytes": 4213,
+      "sha256": "483f23d94c60742f5da20cf589c24b6620ab3a2cc369ead0d991894d07d634e3"
+    },
+    {
+      "path": "data/nations/sources/us-colville-own-history-2026-12-11.respect.json",
+      "body_bytes": 4178,
+      "sha256": "4e8f1b2be28d55e8c32c89e97421bf7d8e6d92586d4db2e4bdfe2863bda21939"
+    },
+    {
+      "path": "data/nations/sources/us-colville-own-history-2026-12-11.context.json",
+      "body_bytes": 8709,
+      "sha256": "5b07c2b5bb252b00593993853b8eb2f715aa171598c7a00bc69baf752b6586ba"
+    },
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.raw.json",
+      "body_bytes": 2504,
+      "sha256": "0c6b9bbf7e69a1edd8671819edc0755db47957de7b5976daebb7054c4432e8fb"
+    },
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.verify.json",
+      "body_bytes": 3163,
+      "sha256": "fc8eedf05f763ed8fd13b22ad23efa27d0c53ddc0fdaeb9a9bb825e8dd605a39"
+    },
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.respect.json",
+      "body_bytes": 3132,
+      "sha256": "45d64fa293c714cd0f7446461bf776f261c0b52aee54324b30749b9089e81b5f"
+    },
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.context.json",
+      "body_bytes": 3394,
+      "sha256": "a081b2e468923bd8b9b67aeddee0d0fe56bb60705f4eaf460ea34c2a656d64e4"
+    },
+    {
+      "path": "game/data/n-d6aa58bfe91c1b9ab9c4a3e1a60587c4.json",
+      "body_bytes": 283132,
+      "sha256": "d6aa58bfe91c1b9ab9c4a3e1a60587c430640162f8efde1aea530171a64e9aa2"
+    },
+    {
+      "path": "game/data/n-f45b9afb39184b928d293e6bd62b8b37.json",
+      "body_bytes": 283506,
+      "sha256": "f45b9afb39184b928d293e6bd62b8b378a3c1d6334999293fccebe4e68af81b7"
+    },
+    {
+      "path": "data/nations/research/batches/2026-12-11-colville-independent-review.json",
+      "body_bytes": 4085,
+      "sha256": "405771bb78161e1d67c8335307cf31211ef51698138bbc893fd37742f5a24321"
+    },
+    {
+      "path": "data/nations/research/batches/2026-12-11-qagan-and-ui-independent-review.json",
+      "body_bytes": 14853,
+      "sha256": "1120de9b194557b86f6703530ac9306b5edeae8e0759792fc99e1d7592dd59ac"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-11-awake-candidate.json",
+      "body_bytes": 2812,
+      "sha256": "8b5bce541ac00549c77b89cc23157d30ff1c5d3fc2dd9bf826259fa08b9e6e1e"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-11-awake-independent-review.json",
+      "body_bytes": 4151,
+      "sha256": "70b707f7185380e52652644b5b92068cd0b217da695f1610b2775e65b342024b"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-11-waya-candidate.json",
+      "body_bytes": 4926,
+      "sha256": "781e5a1cc9ffa8b24d602e55712d7ba1892eea8f5cd572525509d27bfa7a806f"
+    },
+    {
+      "path": "data/theater/research/batches/2026-12-11-waya-independent-review.json",
+      "body_bytes": 5124,
+      "sha256": "d5476837daad9ffd239e8a9165a7588860a9d9264d6ebf245bb00b36d7fb9564"
+    }
+  ],
+  "temporary_artifacts": {
+    "folder": "steward-local-qa-1211",
+    "screenshots_count": 9,
+    "screenshots": [
+      {
+        "name": "full-films-1440.png",
+        "bytes": 118161,
+        "sha256": "2219517aea34c6786ccd77b49a6b15767d475ec392505530b2c645117d84367f"
+      },
+      {
+        "name": "full-films-390.png",
+        "bytes": 58516,
+        "sha256": "302d023e27214c16b99d874cd4ee5dd7dc34c6cf10e0f42b461db54c9c4f2c4e"
+      },
+      {
+        "name": "awake-selection-390.png",
+        "bytes": 80945,
+        "sha256": "f2bad1ce3106cd1f89b5245c89251085fb429b7d486647495095e582a783ec0c"
+      },
+      {
+        "name": "waya-selection-390.png",
+        "bytes": 83291,
+        "sha256": "76e400be8d617eb54d7f68cf2bb60f8e17ed03ed079e35335653b1e01d1e4ab9"
+      },
+      {
+        "name": "qagan-tayagungin-tribe-sand-point-us-ak-390.png",
+        "bytes": 45849,
+        "sha256": "704d5019c83bd5aadf13b3c9440958036fa5cf084a3079f154d5dcc46cc88d98"
+      },
+      {
+        "name": "qagan-tayagungin-tribe-sand-point-us-ak-context-390.png",
+        "bytes": 66874,
+        "sha256": "9779d0087c67f3b027e7f548e6646fef166994a3bc1cf094d5d06a8718118600"
+      },
+      {
+        "name": "confederated-tribes-colville-reservation-us-wa-390.png",
+        "bytes": 45404,
+        "sha256": "b66400f20f6d2d45acee2b9a07dea1edce64158197699684c32951a7f3ad4736"
+      },
+      {
+        "name": "confederated-tribes-colville-reservation-us-wa-context-390.png",
+        "bytes": 70757,
+        "sha256": "8ee80e1028eb41f0ad6c5101ca6a5d3f431d681ede978591a39fdb79606a6c98"
+      },
+      {
+        "name": "full-films-320.png",
+        "bytes": 53330,
+        "sha256": "f8944a5c8ee35c74b4820aff409ffcb7701df5e7f18de6e7a7c6d6a393b6cb7f"
+      }
+    ],
+    "status": "removed after both AI visual reviews and evidence-metadata retention",
+    "publicly_committed": false,
+    "scope": "Approved exact task folder was removed with native PowerShell after absolute-path, non-reparse and untracked-file checks. Screenshot metadata remains historical evidence; no PNG/helper/input/result file is a current published asset or current file pin.",
+    "removed_at": "2026-12-11T21:18:07.3745144Z",
+    "removed_files": 16,
+    "removed_bytes": 716155,
+    "absolute_scope_verified": true,
+    "reparse_points_found": 0,
+    "tracked_files_found": 0
+  },
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "limits": [
+    "Chrome 158.0.8127.108 viewport emulation at 1440/390/320 with device scale factor 1 and reduced motion; no physical-device or user Windows display-scale equivalence claim.",
+    "Every offsite request was aborted, so no actual third-party playback, caption quality, provider artwork, region/account access or assistive-technology user study is certified.",
+    "No extra source research, network fetch, build, full-suite run, Git operation changing repository state, paid Console run or product edit was performed by this review task. Only assigned local QA artifacts and this review ledger were written. Root’s full-suite run, staging review, pull request and live output verification remain separate gates."
+  ],
+  "pending": [
+    "Root full-suite completion and final staged-byte verification.",
+    "Reviewed pull request and exact live output checks after publication."
+  ],
+  "final_current_pins_reverified_at": "2026-12-11T21:18:23.896657+00:00"
+}

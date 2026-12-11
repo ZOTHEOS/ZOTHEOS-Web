@@ -1,11 +1,11 @@
 {
   "version": "1",
-  "generated": "2026-12-10",
-  "count": 514,
-  "facts": 1542,
+  "generated": "2026-12-11",
+  "count": 516,
+  "facts": 1551,
   "regions": {
     "africa": 41,
-    "alaska-hawaii-pacific-us": 23,
+    "alaska-hawaii-pacific-us": 24,
     "amazon-lowland-sa": 29,
     "andes": 22,
     "arctic-europe-russia": 20,
@@ -18,7 +18,7 @@
     "oceania": 46,
     "us-east-southeast": 44,
     "us-plains-midwest": 44,
-    "us-west-pacific": 56
+    "us-west-pacific": 57
   },
   "nations": [
     {
@@ -4219,6 +4219,88 @@
           "status": "verified",
           "checked": "2026-12-07",
           "last_verified": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "qagan-tayagungin-tribe-sand-point-us-ak",
+      "region": "alaska-hawaii-pacific-us",
+      "name": "Qagan Tayagungin Tribe of Sand Point",
+      "also": [
+        "Qagan Tayagungin Tribe",
+        "QTT"
+      ],
+      "pronounce": null,
+      "lands": "Sand Point on Popof Island in the Shumagin Islands, Alaska, United States",
+      "countries": [
+        "US"
+      ],
+      "official_url": "https://www.qttribe.org/",
+      "name_source_url": "https://www.qttribe.org/",
+      "facts": [
+        {
+          "id": "qagan-tayagungin-tribe-sand-point-us-ak-3429e132",
+          "text": "The Tribe’s government page describes a Tribal Council elected by the Tribe.",
+          "kind": "governance",
+          "as_of": null,
+          "source": {
+            "title": "Government",
+            "publisher": "Qagan Tayagungin Tribe of Sand Point",
+            "url": "https://www.qttribe.org/government",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "Tribal Council elected by the Tribe",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
+        },
+        {
+          "id": "qagan-tayagungin-tribe-sand-point-us-ak-cb091431",
+          "text": "The Tribe dates the creation of its Environmental Department to 2000.",
+          "kind": "history",
+          "as_of": "2000",
+          "source": {
+            "title": "Environmental",
+            "publisher": "Qagan Tayagungin Tribe of Sand Point",
+            "url": "https://www.qttribe.org/environmental",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "Environmental Department was developed in 2000",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
+        },
+        {
+          "id": "qagan-tayagungin-tribe-sand-point-us-ak-90997b51",
+          "text": "The Tribe reports a 2025 scrap-metal backhaul with the Unga Tribe and Pauloff Harbor Tribe.",
+          "kind": "history",
+          "as_of": "2025",
+          "source": {
+            "title": "Environmental",
+            "publisher": "Qagan Tayagungin Tribe of Sand Point",
+            "url": "https://www.qttribe.org/environmental",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "worked together to conduct a scrap metal backhaul",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
+        },
+        {
+          "id": "qagan-tayagungin-tribe-sand-point-us-ak-a39b47af",
+          "text": "Its culture-camp page describes a 2025 camp involving instructors, volunteers, children and adults.",
+          "kind": "culture",
+          "as_of": "2025",
+          "source": {
+            "title": "Culture Camp",
+            "publisher": "Qagan Tayagungin Tribe of Sand Point",
+            "url": "https://www.qttribe.org/culturecamp",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "many great instructors and volunteers",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
         }
       ]
     },
@@ -33898,6 +33980,103 @@
           "status": "verified",
           "checked": "2026-12-10",
           "last_verified": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "confederated-tribes-colville-reservation-us-wa",
+      "region": "us-west-pacific",
+      "name": "Confederated Tribes of the Colville Reservation",
+      "also": [
+        "Colville Confederated Tribes"
+      ],
+      "pronounce": null,
+      "lands": "Colville Reservation, Washington, United States",
+      "countries": [
+        "US"
+      ],
+      "official_url": "https://www.colvilletribes.com/",
+      "name_source_url": "https://www.colvilletribes.com/",
+      "facts": [
+        {
+          "id": "confederated-tribes-colville-reservation-us-wa-e2ca1f53",
+          "text": "The government’s homepage describes twelve Bands as composing the Confederated Tribes of the Colville Reservation.",
+          "kind": "governance",
+          "as_of": null,
+          "source": {
+            "title": "Colville Tribes: Home",
+            "publisher": "Confederated Tribes of the Colville Reservation",
+            "url": "https://www.colvilletribes.com/",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "The Twelve Bands compose the Confederated Tribes",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
+        },
+        {
+          "id": "confederated-tribes-colville-reservation-us-wa-705d642f",
+          "text": "The Department’s history dates the original reservation’s establishment by executive order to April 9, 1872, followed by relocation less than three months later.",
+          "kind": "history",
+          "as_of": "1872",
+          "source": {
+            "title": "A Brief History: Confederated Tribes of the Colville Reservation",
+            "publisher": "Confederated Tribes of the Colville Reservation History/Archaeology Department",
+            "url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "April 9, 1872. Less than three months later",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
+        },
+        {
+          "id": "confederated-tribes-colville-reservation-us-wa-44b32e79",
+          "text": "The Council’s page identifies the Colville Business Council as the governing body of the Confederated Tribes of the Colville Reservation.",
+          "kind": "governance",
+          "as_of": null,
+          "source": {
+            "title": "Get To Know Your Council",
+            "publisher": "Confederated Tribes of the Colville Reservation",
+            "url": "https://www.colvilletribes.com/get-to-know-your-council",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "governing body of the Confederated Tribes",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
+        },
+        {
+          "id": "confederated-tribes-colville-reservation-us-wa-d07f2710",
+          "text": "The History/Archaeology Program describes archival research, preservation work and collections management among its services.",
+          "kind": "culture",
+          "as_of": null,
+          "source": {
+            "title": "History & Archaeology",
+            "publisher": "Confederated Tribes of the Colville Reservation",
+            "url": "https://www.colvilletribes.com/history-archaeology",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "preservation of traditional skills, collections rehabilitation and management",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
+        },
+        {
+          "id": "confederated-tribes-colville-reservation-us-wa-5450f61c",
+          "text": "The Tribal Language page links curricula and other language-learning resources.",
+          "kind": "language",
+          "as_of": null,
+          "source": {
+            "title": "Colville Tribal Language",
+            "publisher": "Confederated Tribes of the Colville Reservation",
+            "url": "https://www.colvilletribes.com/colville-tribal-language",
+            "accessed": "2026-12-11"
+          },
+          "evidence": "nselxcin Curriculum Book PDF",
+          "status": "verified",
+          "checked": "2026-12-11",
+          "last_verified": "2026-12-11"
         }
       ]
     }

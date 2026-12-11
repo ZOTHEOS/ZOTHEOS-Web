@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-11",
+  "reviewed_at": "2026-12-11T21:04:51.370027+00:00",
+  "registry_id": "confederated-tribes-colville-reservation-us-wa",
+  "directory_id": "us-fed-98ff36119baa",
+  "research_task_id": "profile-us-fed-98ff36119baa",
+  "status": "candidate-for-independent-review",
+  "review_kind": "AI-assisted own-source researcher identity, history and respect review; independent review pending",
+  "raw_sha256": "7de98c41bf536b4dac69a7db929267eb7a7c76f6dfb39804c01e9e8388c48573",
+  "packet_paths": {
+    "raw": "data/nations/sources/us-colville-own-history-2026-12-11.raw.json",
+    "verify": "data/nations/sources/us-colville-own-history-2026-12-11.verify.json",
+    "respect": "data/nations/sources/us-colville-own-history-2026-12-11.respect.json",
+    "context": "data/nations/sources/us-colville-own-history-2026-12-11.context.json"
+  },
+  "candidate_fact_ids": [
+    "confederated-tribes-colville-reservation-us-wa-e2ca1f53",
+    "confederated-tribes-colville-reservation-us-wa-705d642f",
+    "confederated-tribes-colville-reservation-us-wa-44b32e79",
+    "confederated-tribes-colville-reservation-us-wa-d07f2710",
+    "confederated-tribes-colville-reservation-us-wa-5450f61c"
+  ],
+  "identity_receipt": "receipts/2026-12-11-colville-identity.json",
+  "receipts": [
+    {
+      "url": "https://www.colvilletribes.com/",
+      "attempt_started_at": "2026-12-11T20:57:59.252399+00:00",
+      "retrieved_at": "2026-12-11T20:57:59.637957+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.colvilletribes.com/",
+      "http_status": 200,
+      "body_bytes": 146450,
+      "sha256": "b70546f41d9948c3fcfec0d9252d8f0069c71cba7e289191f85e8317bdd3649c",
+      "content_type": "text/html;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "default CA verification; no TLS bypass",
+      "pacing": "At least 4 seconds after prior completed request to this exact origin",
+      "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+      "local_capture_at_review": {
+        "filename": "steward-local-colville-1211/home.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://www.colvilletribes.com/get-to-know-your-council",
+      "attempt_started_at": "2026-12-11T20:59:30.417960+00:00",
+      "retrieved_at": "2026-12-11T20:59:30.836721+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.colvilletribes.com/get-to-know-your-council",
+      "http_status": 200,
+      "body_bytes": 198773,
+      "sha256": "a7de0f30f22747ad8642597f1aa9b319069f75d36afeffcc48243e266570947d",
+      "content_type": "text/html;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "default CA verification; no TLS bypass",
+      "pacing": "At least 4 seconds after prior completed request to this exact origin",
+      "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+      "local_capture_at_review": {
+        "filename": "steward-local-colville-1211/council.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://www.colvilletribes.com/colville-tribal-language",
+      "attempt_started_at": "2026-12-11T20:59:25.993902+00:00",
+      "retrieved_at": "2026-12-11T20:59:26.417504+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.colvilletribes.com/colville-tribal-language",
+      "http_status": 200,
+      "body_bytes": 133535,
+      "sha256": "da6456f2ce9e6e3e58923462c1e5a21fe7576e2d1fa3f6b507ecb35b9ca16a71",
+      "content_type": "text/html;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "default CA verification; no TLS bypass",
+      "pacing": "At least 4 seconds after prior completed request to this exact origin",
+      "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+      "local_capture_at_review": {
+        "filename": "steward-local-colville-1211/language.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://www.colvilletribes.com/history-archaeology",
+      "attempt_started_at": "2026-12-11T20:59:34.836966+00:00",
+      "retrieved_at": "2026-12-11T20:59:35.202856+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.colvilletribes.com/history-archaeology",
+      "http_status": 200,
+      "body_bytes": 134849,
+      "sha256": "7ea31e3686282c02f3fe6993ec59e22344722858ace51d1e0793cc21efbff6c5",
+      "content_type": "text/html;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "default CA verification; no TLS bypass",
+      "pacing": "At least 4 seconds after prior completed request to this exact origin",
+      "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+      "local_capture_at_review": {
+        "filename": "steward-local-colville-1211/history-archaeology.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962",
+      "attempt_started_at": "2026-12-11T21:00:40.927350+00:00",
+      "retrieved_at": "2026-12-11T21:00:41.967328+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962",
+      "http_status": 200,
+      "body_bytes": 356537,
+      "sha256": "ad927994a3c821052c6a7aaf3d5c8c95f2aa227325bd985280a0a3f0e4b5a886",
+      "content_type": "text/html; charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "default CA verification; no TLS bypass",
+      "pacing": "At least 4 seconds after prior completed request to this exact origin",
+      "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+      "local_capture_at_review": {
+        "filename": "steward-local-colville-1211/story.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+      "attempt_started_at": "2026-12-11T20:57:53.914074+00:00",
+      "retrieved_at": "2026-12-11T20:57:54.186347+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+      "http_status": 200,
+      "body_bytes": 27547,
+      "sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+      "content_type": "text/html",
+      "local_capture_at_review": {
+        "filename": "steward-local-federal-1211/notice.body.html",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "robots": [
+    {
+      "url": "https://www.colvilletribes.com/robots.txt",
+      "attempt_started_at": "2026-12-11T20:57:51.413192+00:00",
+      "retrieved_at": "2026-12-11T20:57:51.691546+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.colvilletribes.com/robots.txt",
+      "http_status": 200,
+      "body_bytes": 1513,
+      "sha256": "6bd797c67da1f02d83b2aaf0437f514f3f500c1eb42bc9e2a576fefa48600415",
+      "content_type": "text/plain;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "default CA verification; no TLS bypass",
+      "pacing": "At least 4 seconds after prior completed request to this exact origin",
+      "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+      "local_capture_at_review": {
+        "filename": "steward-local-colville-1211/robots.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://storymaps.arcgis.com/robots.txt",
+      "attempt_started_at": "2026-12-11T21:00:29.531678+00:00",
+      "retrieved_at": "2026-12-11T21:00:29.771791+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://storymaps.arcgis.com/robots.txt",
+      "http_status": 200,
+      "body_bytes": 41,
+      "sha256": "123277d3f521efa822e4a65c3ac78622a6459349ec7332fdff5ee8dfdf3a4565",
+      "content_type": "text/plain",
+      "status": "retrieved",
+      "truncated": false,
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "default CA verification; no TLS bypass",
+      "pacing": "At least 4 seconds after prior completed request to this exact origin",
+      "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+      "local_capture_at_review": {
+        "filename": "steward-local-colville-1211/story-robots.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "url": "https://www.govinfo.gov/robots.txt",
+      "attempt_started_at": "2026-12-11T20:57:50.423663+00:00",
+      "retrieved_at": "2026-12-11T20:57:50.712601+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.govinfo.gov/robots.txt",
+      "http_status": 200,
+      "body_bytes": 5092,
+      "sha256": "44c5698f1245cef059b8722b6108a87a128c61dbf4c25fbe11402952b805309c",
+      "content_type": "text/plain",
+      "local_capture_at_review": {
+        "filename": "steward-local-federal-1211/robots.body.txt",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "events": [
+    {
+      "event": "Original reservation executive-order establishment, attributed to own Department account",
+      "event_date": "1872-04-09",
+      "check_date": "2026-12-11",
+      "source_url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962"
+    },
+    {
+      "event": "Later reservation relocation, attributed to same account",
+      "event_date": null,
+      "relative_date": "Less than three months after April 9, 1872; no exact relocation day independently established",
+      "check_date": "2026-12-11",
+      "source_url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962"
+    },
+    {
+      "event": "Department publication byline says revised 2024",
+      "event_year": "2024",
+      "observed_publication_metadata": "2024-12-17T21:19:53.992Z",
+      "check_date": "2026-12-11",
+      "source_url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962"
+    }
+  ],
+  "source_limits": [
+    "The own homepage expressly says twelve Bands compose the named Confederated Tribes. The fact attributes that public institutional description; it does not certify a complete inventory of all broader peoples, historical bands, present citizenship categories or other governments. Population/enrollment/acreage totals and the constituent names/list are not reproduced.",
+    "The exact own-linked public StoryMap credits the History/Archaeology Department and says revised 2024. Its retained HTML embeds the published paragraph recording the original reservation executive-order milestone on April 9, 1872 and relocation less than three months later. The page content is read from that embedded public narrative, not a map/API/media request or a browser playback. The fact attributes the account, does not date the origins of any people, assert an original instrument was independently verified, invent an exact relocation date or determine present title/jurisdiction. The map disclaimer is display-only/nonlegal with mixed data vintages and accuracy.",
+    "The Council page expressly identifies the Business Council as the governing body in its mission description. This reports that own institutional identification, not a new legal-authority finding, complete current structure, citizenship/participation rule, election result, officeholder or term. All individual biographies/names and current member counts are excluded.",
+    "The History/Archaeology page describes archival/historical research, preservation work and collections management as program services. This is an institutional scope description, not evidence of completed preservation, open archives, project availability, professional/legal qualifications, consultation authority or permission to use knowledge. Sacred narratives, protected places, oral histories, named people, recordings, maps, coordinates and detailed cultural techniques are excluded.",
+    "The own Tribal Language page links curricular and learning resources. Only the directory function is summarized. Linked external curricula, recordings, lessons and language-site pages were not fetched or republished; access, reuse permission, current teaching opportunities, curriculum accuracy, language vitality and outcomes remain unverified. The page’s ambiguous sentence conflating government establishment with an executive order is not adopted.",
+    "The exact own homepage full name and the dated January 30, 2026 federal directory label agree. The Council uses Colville Confederated Tribes as a short institutional name. Archived BIA OBJECTID 345 links this exact own HTTPS host. This new record is the confederated government, not a merged profile of every constituent Band, broader Colville people, the Okanagan Nation Alliance or Canadian Okanagan/Sinixt governments. A government-list category is a dated planning reference, not a definition of Indigenous identity; no new recognition event, present title or jurisdiction is inferred.",
+    "Own pages retain an all-rights-reserved footer. No separate terms/privacy/reuse policy link was located in the bounded homepage and three program/Council pages. No open reuse license, cultural permission or actual privacy-practice claim is established. Only short source anchors and original summaries are proposed.",
+    "The own history link reaches the exact public StoryMap accepted by root after retained-source review. Story text was read from its publishedData embedded in the same fetched HTML; no ArcGIS API, resource JSON, map/tile, embed, media, audio, image or sign-in request was made.",
+    "The StoryMap’s visible cover/title and embedded byline identify the Department and revised 2024. Its display-only/nonlegal map disclaimer is retained as a source limitation; no map information, protected locations, territorial acreage or legal determination is reproduced."
+  ],
+  "unresolved_claims": [
+    "Original 1872 executive order and subsequent relocation instruments require primary-document review before legal chronology, present title or jurisdiction conclusions.",
+    "Distinct constituent Bands/peoples and cross-border communities need their own identity/source review rather than treating this confederated government as complete wider coverage.",
+    "Current program access, current authority/eligibility/participation rules and privacy/reuse terms are unverified.",
+    "Linked language curricula/recordings were not read. No redistribution, language vitality, learning availability, caption/voice review or achieved preservation is claimed."
+  ],
+  "crawl_policy": {
+    "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+    "robots": "Own Squarespace robots returns 200 and groups listed AI crawlers with User-agent:* for the same path restrictions; public requested paths are permitted. The exact StoryMap host robots returns 200, Allow:/ and Disallow:/themes. No forbidden parameterized/API path requested. Shared federal robots/body were read from root’s retained compliant captures.",
+    "minimum_measured_own_origin_seconds": 4.000245,
+    "measured_intervals": [
+      {
+        "host": "storymaps.arcgis.com",
+        "previous_url": "https://storymaps.arcgis.com/robots.txt",
+        "next_url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962",
+        "seconds_after_previous_completed": 11.155559
+      },
+      {
+        "host": "www.colvilletribes.com",
+        "previous_url": "https://www.colvilletribes.com/robots.txt",
+        "next_url": "https://www.colvilletribes.com/",
+        "seconds_after_previous_completed": 7.560853
+      },
+      {
+        "host": "www.colvilletribes.com",
+        "previous_url": "https://www.colvilletribes.com/",
+        "next_url": "https://www.colvilletribes.com/colville-tribal-language",
+        "seconds_after_previous_completed": 86.355945
+      },
+      {
+        "host": "www.colvilletribes.com",
+        "previous_url": "https://www.colvilletribes.com/colville-tribal-language",
+        "next_url": "https://www.colvilletribes.com/get-to-know-your-council",
+        "seconds_after_previous_completed": 4.000456
+      },
+      {
+        "host": "www.colvilletribes.com",
+        "previous_url": "https://www.colvilletribes.com/get-to-know-your-council",
+        "next_url": "https://www.colvilletribes.com/history-archaeology",
+        "seconds_after_previous_completed": 4.000245
+      }
+    ],
+    "tls": "Verified default CA HTTPS; no bypass",
+    "redirect_policy": "Only exact-origin HTTPS redirects permitted; no cross-origin redirect followed. The own history hyperlink was separately reviewed and its exact destination authorized before robots-first reading."
+  },
+  "story_publication_review": {
+    "url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962",
+    "own_homepage_link_observed": true,
+    "item_access": "public",
+    "byline": "Posted by the History/Archaeology Department, revised 2024.",
+    "source_body_read_method": "Embedded public publishedData text in exact retained story HTML; no additional request",
+    "selected_paragraph_node": "n-lbl44i",
+    "map_disclaimer_summary": "Display purposes only, not legal/binding, mixed data sources/vintages/accuracy",
+    "api_media_or_map_requests": 0,
+    "root_source_acceptance": "Root independently read retained story author/byline, narrative paragraph, map disclaimer and robots; accepted exact own-authored publication and registered a separate source ID."
+  },
+  "context_links_suggested": [
+    {
+      "nation": "confederated-tribes-colville-reservation-us-wa",
+      "url": "https://storymaps.arcgis.com/stories/bb31cd48d0284fa59d6f454cafabe962",
+      "publisher": "Confederated Tribes of the Colville Reservation History/Archaeology Department",
+      "reviewed": "2026-12-11"
+    },
+    {
+      "nation": "confederated-tribes-colville-reservation-us-wa",
+      "url": "https://www.colvilletribes.com/history-archaeology",
+      "publisher": "Confederated Tribes of the Colville Reservation",
+      "reviewed": "2026-12-11"
+    },
+    {
+      "nation": "confederated-tribes-colville-reservation-us-wa",
+      "url": "https://www.colvilletribes.com/get-to-know-your-council",
+      "publisher": "Confederated Tribes of the Colville Reservation",
+      "reviewed": "2026-12-11"
+    },
+    {
+      "nation": "confederated-tribes-colville-reservation-us-wa",
+      "url": "https://www.colvilletribes.com/colville-tribal-language",
+      "publisher": "Confederated Tribes of the Colville Reservation",
+      "reviewed": "2026-12-11"
+    }
+  ],
+  "context_integration_limit": {
+    "existing_context_files_before_candidate": 32,
+    "existing_MAX_FILES": 32,
+    "decision_owner": "Root integrator",
+    "note": "This new candidate context file requires a narrow cap/integration decision before canonical build. No older context review dates were changed and no shared guard/link catalog was edited."
+  },
+  "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "independent_review_pending": true,
+  "publication_claimed": false
+}

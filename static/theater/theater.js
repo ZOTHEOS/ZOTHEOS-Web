@@ -8,6 +8,7 @@
   var posters = Array.prototype.slice.call(document.querySelectorAll('[data-theater-select]'));
   var search = get('theaterSearch'), topic = get('theaterTopic'), region = get('theaterRegion'), viewing = get('theaterViewing');
   var access = get('theaterAccess'), permalink = get('theaterPermalink');
+  var fullFilms = get('theaterFullFilms');
   var slot = get('theaterPlayer'), more = get('theaterMore'), next = get('theaterNext');
   var section = get('screening'), shell = get('theaterStage'), screenEl = get('theaterScreen');
   var composedSvg = get('theaterFrameComposed'), titleEl = get('theaterTitle');
@@ -785,6 +786,7 @@
     limit = more ? STEP : Infinity;
     showMatches(null, note);
     countFilters();
+    if (fullFilms && viewing) fullFilms.setAttribute('aria-pressed', String(viewing.value === 'full-film'));
     renderActive();
     renderRecovery();
     updateRail();
@@ -870,6 +872,13 @@
     filtersToggle.setAttribute('aria-expanded', String(open));
     if (filterPanel.classList) filterPanel.classList.toggle('is-open', open);
   });
+  if (fullFilms && viewing) {
+    fullFilms.addEventListener('click', function () {
+      viewing.value = viewing.value === 'full-film' ? 'all' : 'full-film';
+      filter();
+    });
+    fullFilms.hidden = false;
+  }
   FACETS.forEach(function (f) { f[0].addEventListener('change', function () { filter(); }); });
   search.addEventListener('input', function () { filter(); });
   if (more) more.addEventListener('click', function () {

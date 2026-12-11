@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11T21:04:28.782915+00:00",
+  "review_kind": "Independent AI review by root integrator of actual publisher and provider responses",
+  "status": "approved-official-page-only",
+  "checked_bodies": 10,
+  "body_bytes": 2775124,
+  "findings": [
+    "Verified ten retained response bodies against measured lengths and hashes, including two robots 404s. Source check dates, upload dates, and release dates have distinct meanings.",
+    "The project and filmmaker pages support the 2017 release listing, stated 89-minute runtime, named directors and producers, and credited Indigenous collaborators. The project describes the Standing Rock protest perspective.",
+    "The official Watch page includes an external player and a Donate Later choice. The filmmaker site supplies the same player identifier. Actual access, edition cut, region and caption quality remain unverified.",
+    "The public 5,335-second YouTube upload has public player metadata. Reviewed own sources did not establish the channel or upload authorization, so it remains a research lead. The approved candidate links the film’s own Watch page.",
+    "The source reviewer narrowed the content note to the supported protest topic. A linked third-party privacy policy was observed and left unread. No new player, media, image, account or payment request was made for this title.",
+    "The generated-page audit found an erroneous 2017 premiere label triggered by the former caveat. The revised release-only copy expresses the same source-supported August 2017 date and excludes the renderer’s unsupported label. This correction changes no dates or receipts."
+  ],
+  "pins": {
+    "data/theater/research/batches/2026-12-11-awake.json": "162e407f0aac2213ada4e26e8f490519156611233089e67ac5b1fa80913979f2",
+    "data/theater/research/batches/2026-12-11-awake-candidate.json": "8b5bce541ac00549c77b89cc23157d30ff1c5d3fc2dd9bf826259fa08b9e6e1e",
+    "data/theater/research/batches/2026-12-11-awake-filmmaker-home.receipt.json": "af0aa9d7eb88534ee979005342fb0f0c215569d80bd9d85ebe5f93bdccf2f17a",
+    "data/theater/research/batches/2026-12-11-awake-filmmaker-linked-trailer-oembed.receipt.json": "a76a56293ab7de17c664ef45ec586b9cc74e5cbcbb01194628e040149e5634d3",
+    "data/theater/research/batches/2026-12-11-awake-filmmaker-robots.receipt.json": "cd6900e386f266a718b541ef26a1d0a6c28062c552732b511ba0d866df0a1114",
+    "data/theater/research/batches/2026-12-11-awake-own-home.receipt.json": "ca1a4c3d3ebb4a115013ad3d022bd672c05651eee3856a76fbb631d4b66ad5a5",
+    "data/theater/research/batches/2026-12-11-awake-own-robots.receipt.json": "fd3ce086b853d8f05d0f17852e97180fbe05016d7a3699f6489d4e34f74afff6",
+    "data/theater/research/batches/2026-12-11-awake-own-watch.receipt.json": "e8ab0450660f01a1830ea207a12686f9f7cf3a769b5dc6d5fb1981be1688d969",
+    "data/theater/research/batches/2026-12-11-awake-youtube-channel.receipt.json": "ff1640777b6d742549510b5bd0618d8373a530fd097ec2953c0f8b82d520f9f2",
+    "data/theater/research/batches/2026-12-11-awake-youtube-oembed.receipt.json": "47173727e73bdd3895f384a9a3d3cc2752c2c25f3ec3301cfed6e3708034fa87",
+    "data/theater/research/batches/2026-12-11-awake-youtube-robots.receipt.json": "2cdaf46ba32bfbf1661d84ece3c287c449dedb52df533fd2a82a273f5097e8a3",
+    "data/theater/research/batches/2026-12-11-awake-youtube-watch.receipt.json": "8d2632bff54ac3ea9b520ecde422cf443638febd0f56606ce9b774d8e5734857"
+  },
+  "human_review_claimed": false,
+  "nation_endorsement_claimed": false,
+  "historical_pre_display_review_sha256": {
+    "data/theater/research/batches/2026-12-11-awake-candidate.json": "aba4c90fbc77c61787a47b149e19205c25aaee60173b35223b29db6c14a43593",
+    "data/theater/research/batches/2026-12-11-awake.json": "bb561e7e3d14fbca5c9ec1185a0e7b58d45289db32d48e044afcb2ee94cda01a"
+  },
+  "receipt_framing_normalization": {
+    "checked_at": "2026-12-11T21:12:47.959997+00:00",
+    "current_receipt_pins_rebound": 10,
+    "scope": "Metadata receipt line endings normalized to LF for Git. Every decoded receipt object, original response hash and measured source clock remains identical."
+  }
+}

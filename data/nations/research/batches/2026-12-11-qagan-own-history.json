@@ -1,0 +1,401 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-11",
+  "prepared_at": "2026-12-11T21:05:12.056855+00:00",
+  "status": "candidate-for-independent-review",
+  "review_kind": "AI-assisted one-government own-source identity, institutional history, public context and respect research",
+  "source_id": "qagan-tayagungin-own-site-2026-12-11",
+  "claimed_tasks": [
+    "profile-us-fed-fbd176c39f70",
+    "followup-apia-identity-and-wider-alaska-inventories"
+  ],
+  "directory_id": "us-fed-fbd176c39f70",
+  "registry_id": "qagan-tayagungin-tribe-sand-point-us-ak",
+  "preferred_name": "Qagan Tayagungin Tribe of Sand Point",
+  "identity_unit": "specific_tribal_government",
+  "candidate_profile_count": 1,
+  "candidate_fact_count": 4,
+  "canonical_duplicate_check": {
+    "existing_registry_profiles": 514,
+    "exact_name_short_alias_qtt_or_host_matches": [],
+    "scope": "Full/short names, QTT and qttribe.org URL use checked across existing canonical records before writing. No shared registry mutation."
+  },
+  "files": {
+    "raw": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.raw.json",
+    "verify": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.verify.json",
+    "respect": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.respect.json",
+    "context": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.context.json"
+  },
+  "identity_receipt": "data/nations/research/receipts/2026-12-11-qagan-identity.json",
+  "raw_sha256": "0c6b9bbf7e69a1edd8671819edc0755db47957de7b5976daebb7054c4432e8fb",
+  "fact_ids": [
+    "qagan-tayagungin-tribe-sand-point-us-ak-3429e132",
+    "qagan-tayagungin-tribe-sand-point-us-ak-cb091431",
+    "qagan-tayagungin-tribe-sand-point-us-ak-90997b51",
+    "qagan-tayagungin-tribe-sand-point-us-ak-a39b47af"
+  ],
+  "fact_limits": {
+    "chars": [
+      76,
+      69,
+      91,
+      99
+    ],
+    "anchor_words": [
+      6,
+      6,
+      8,
+      5
+    ],
+    "cumulative_quoted_anchor_words_per_page": {
+      "https://www.qttribe.org/government": 6,
+      "https://www.qttribe.org/environmental": 14,
+      "https://www.qttribe.org/culturecamp": 5
+    }
+  },
+  "receipts": [
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-own-robots.receipt.json",
+      "url": "https://www.qttribe.org/robots.txt",
+      "attempt_started_at": "2026-12-11T20:58:13.229930+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://www.qttribe.org/robots.txt",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T20:58:14.466058+00:00",
+      "body_bytes": 902,
+      "sha256": "1957878db72be311543380c1e487500066584613e70b45883ad5993d693d556e",
+      "content_type": "text/plain",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/www.qttribe.org-robots.body.txt",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-home.receipt.json",
+      "url": "https://www.qttribe.org/",
+      "attempt_started_at": "2026-12-11T20:59:05.647798+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://www.qttribe.org/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T20:59:06.138715+00:00",
+      "body_bytes": 52133,
+      "sha256": "908d1d3b6217060ef2e1833c4fb422efe1bd8ec4d736b161131cd95e93dd5794",
+      "content_type": "text/html",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/home.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-privacy-robots.receipt.json",
+      "url": "https://catalisgov.com/robots.txt",
+      "attempt_started_at": "2026-12-11T20:59:58.491001+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://catalisgov.com/robots.txt",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T20:59:58.710512+00:00",
+      "body_bytes": 266,
+      "sha256": "81b9bfaea8bd7170768dedefb41f7a33d3dcb839df8e73717de0fc826086642d",
+      "content_type": "text/plain",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/catalisgov.com-robots.body.txt",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-privacy.receipt.json",
+      "url": "https://catalisgov.com/privacy-policy/",
+      "attempt_started_at": "2026-12-11T21:00:22.387517+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://catalisgov.com/privacy-policy/",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T21:00:23.008139+00:00",
+      "body_bytes": 737316,
+      "sha256": "7b15fb78a85d7b2b2bf4cf0470ee95efba70ffacf526fd8224097da4d1f0069e",
+      "content_type": "text/html; charset=UTF-8",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/privacy.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-about.receipt.json",
+      "url": "https://www.qttribe.org/about",
+      "attempt_started_at": "2026-12-11T21:00:45.227032+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://www.qttribe.org/about",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T21:00:45.651784+00:00",
+      "body_bytes": 27193,
+      "sha256": "ba72ac3ea65cd27aa746ee5d0f5ab4532f7f29cf33f1e21ca3af37f0aa8ce774",
+      "content_type": "text/html",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/about.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-government.receipt.json",
+      "url": "https://www.qttribe.org/government",
+      "attempt_started_at": "2026-12-11T21:01:11.651295+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://www.qttribe.org/government",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T21:01:12.107966+00:00",
+      "body_bytes": 24568,
+      "sha256": "fad383bdfd7925c261d6181a994186abfe070d80c551fc4733a2ee73293a2655",
+      "content_type": "text/html",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/government.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-culture-camp.receipt.json",
+      "url": "https://www.qttribe.org/culturecamp",
+      "attempt_started_at": "2026-12-11T21:01:27.971755+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://www.qttribe.org/culturecamp",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T21:01:28.342968+00:00",
+      "body_bytes": 26543,
+      "sha256": "4dc39570ee2ee85dc20fe876ce3126bed4e85d28cb2e279f2a101c25db08c95b",
+      "content_type": "text/html",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/culture-camp.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-qagan-environmental.receipt.json",
+      "url": "https://www.qttribe.org/environmental",
+      "attempt_started_at": "2026-12-11T21:01:43.140914+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+      "final_url": "https://www.qttribe.org/environmental",
+      "http_status": 200,
+      "retrieved_at": "2026-12-11T21:01:43.808558+00:00",
+      "body_bytes": 31302,
+      "sha256": "16366484200feb76020b34f8f146742551e040082716c9e2d6235b449c37efb6",
+      "content_type": "text/html",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1211/environmental.body.html",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "shared_federal_sources": [
+    {
+      "record": "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+      "attempt_started_at": "2026-12-11T20:57:53.914074+00:00",
+      "retrieved_at": "2026-12-11T20:57:54.186347+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+      "http_status": 200,
+      "body_bytes": 27547,
+      "sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+      "content_type": "text/html",
+      "local_capture_at_review": {
+        "filename": "steward-local-federal-1211/notice.body.html",
+        "publicly_retained": false
+      },
+      "capture_retention": "Full response bytes were retained as a temporary local review capture, verified against the measured receipt, then removed. The public record retains the measured metadata and response hash."
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-11-federal-robots.receipt.json",
+      "url": "https://www.govinfo.gov/robots.txt",
+      "attempt_started_at": "2026-12-11T20:57:50.423663+00:00",
+      "retrieved_at": "2026-12-11T20:57:50.712601+00:00",
+      "retrieval_method": "http",
+      "final_url": "https://www.govinfo.gov/robots.txt",
+      "http_status": 200,
+      "body_bytes": 5092,
+      "sha256": "44c5698f1245cef059b8722b6108a87a128c61dbf4c25fbe11402952b805309c",
+      "content_type": "text/plain",
+      "local_capture_at_review": {
+        "filename": "steward-local-federal-1211/robots.body.txt",
+        "publicly_retained": false
+      },
+      "capture_retention": "Full response bytes were retained as a temporary local review capture, verified against the measured receipt, then removed. The public record retains the measured metadata and response hash."
+    }
+  ],
+  "historical_bia_source": {
+    "path": "us-bia-directory.json",
+    "retrieved_at": "2026-10-12T07:36:00.028011+00:00",
+    "body_bytes": 181580,
+    "sha256": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "website": "https://www.qttribe.org/",
+    "tribefullname": "Qagan Tayagungin Tribe of Sand Point",
+    "short_alias_as_supplied": "QTT"
+  },
+  "crawl_policy": {
+    "user_agent": "ZOTHEOSResearch/1.0 (+https://zotheos.org)",
+    "own_robots_read_before_home": true,
+    "requested_paths_permitted_for_research_reader_and_ChatGPT_User": true,
+    "own_crawl_delay_seconds": 10,
+    "own_training_crawler_restrictions": "Named training and high-load/SEO user agents are disallowed. This task is bounded public-source research, not training or bulk reuse. No prohibited route, denial, TLS or access bypass.",
+    "vendor_policy_scope": "Only the homepage-linked catalisgov.com/privacy-policy/ and its robots were read after root host review. The vendor policy expressly scopes itself to catalisgov.com, so it is not Tribal reuse permission or proof of the Tribe’s privacy practices. Its separate terms link was not followed under root’s scope decision.",
+    "vendor_delay_note": "A 10-second Crawl-delay appears before the first user-agent group; it was conservatively honored despite ambiguous grouping.",
+    "actual_completion_to_next_start_checks": [
+      {
+        "host": "www.qttribe.org",
+        "previous_completed_at": "2026-12-11T20:58:14.466058+00:00",
+        "next_attempt_started_at": "2026-12-11T20:59:05.647798+00:00",
+        "seconds_between_completion_and_next_start": 51.18174
+      },
+      {
+        "host": "www.qttribe.org",
+        "previous_completed_at": "2026-12-11T20:59:06.138715+00:00",
+        "next_attempt_started_at": "2026-12-11T21:00:45.227032+00:00",
+        "seconds_between_completion_and_next_start": 99.088317
+      },
+      {
+        "host": "www.qttribe.org",
+        "previous_completed_at": "2026-12-11T21:00:45.651784+00:00",
+        "next_attempt_started_at": "2026-12-11T21:01:11.651295+00:00",
+        "seconds_between_completion_and_next_start": 25.999511
+      },
+      {
+        "host": "www.qttribe.org",
+        "previous_completed_at": "2026-12-11T21:01:12.107966+00:00",
+        "next_attempt_started_at": "2026-12-11T21:01:27.971755+00:00",
+        "seconds_between_completion_and_next_start": 15.863789
+      },
+      {
+        "host": "www.qttribe.org",
+        "previous_completed_at": "2026-12-11T21:01:28.342968+00:00",
+        "next_attempt_started_at": "2026-12-11T21:01:43.140914+00:00",
+        "seconds_between_completion_and_next_start": 14.797946
+      },
+      {
+        "host": "catalisgov.com",
+        "previous_completed_at": "2026-12-11T20:59:58.710512+00:00",
+        "next_attempt_started_at": "2026-12-11T21:00:22.387517+00:00",
+        "seconds_between_completion_and_next_start": 23.677005
+      }
+    ],
+    "minimum_observed_gap_seconds": 14.797946,
+    "transport": "Default verified HTTPS; redirects disabled and only reviewed exact hosts/paths permitted. Actual request-start and completed-body clocks recorded. No failures, denials or redirects occurred in these eight captured responses."
+  },
+  "context_links": [
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.context.json",
+      "nation": "qagan-tayagungin-tribe-sand-point-us-ak",
+      "reading_id": "environmental-work-and-community-learning",
+      "public_note_count": 1,
+      "official_resource_count": 2,
+      "fact_ids": [
+        "qagan-tayagungin-tribe-sand-point-us-ak-cb091431",
+        "qagan-tayagungin-tribe-sand-point-us-ak-90997b51",
+        "qagan-tayagungin-tribe-sand-point-us-ak-a39b47af"
+      ],
+      "source_urls": [
+        "https://www.qttribe.org/environmental",
+        "https://www.qttribe.org/culturecamp"
+      ],
+      "scope": "One original short dated public reading layer and exact referenced resource entries. Root owns any narrow context-file bound/allowlist and shared builder integration."
+    }
+  ],
+  "source_limits": [
+    "Home/About show differing undated citizen/member/population numbers. None is imported or silently reconciled. No present citizenship, eligibility, health, election, funding or service-access claim is approved.",
+    "The About page’s broad jurisdiction statement and coordinates are excluded; original legal instruments and present title/authority remain unreviewed. Place, specific government, broader peoples, regional organizations and corporations are not merged.",
+    "The Environmental page combines dates from 2000 through 2025, future grant plans, technical/health claims and an incomplete-year shellfish warning. Only the 2000 organizational milestone and expressly reported 2025 collaboration are selected. No current health/shellfish-safety advice, hazardous-site location, burial material, metrics or environmental effectiveness is imported.",
+    "Pauloff Harbor Tribe and Unga Tribe remain exact collaborator labels as published by Qagan. This case supplies no independent external identity crosswalk for either and no permission to act on their behalf.",
+    "The Culture Camp page’s 2025 retrospective and hope for 2026 are kept separate. No annual recurrence, future scheduled event, open attendance, instruction, dance, voice, language lesson, image or demonstrated learning/healing outcome is inferred.",
+    "All linked member/council/employee materials, enrollment, applications, forms, contacts, donation, current private/person data, ceremonies, pictures, audio, PDFs, cultural lessons and external development-domain contact destinations remain unopened. No outreach or submission occurred.",
+    "APIA’s older 13 short Tribal labels, 13 place cards and stated 10 communities retain distinct source units and old clocks. This one government case does not complete their crosswalks or wider Alaska inventories. Government lists are planning references, not a definition of Indigenous identity."
+  ],
+  "capture_retention": "Full exact factual and policy response bodies stay temporary local review captures only. Public files retain measured receipt metadata, short anchors, original summaries and this bounded fact-linked context. Root removes exact owned captures after independent review.",
+  "snapshot_pins": [
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.raw.json",
+      "body_bytes": 2504,
+      "sha256": "0c6b9bbf7e69a1edd8671819edc0755db47957de7b5976daebb7054c4432e8fb"
+    },
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.verify.json",
+      "body_bytes": 3163,
+      "sha256": "fc8eedf05f763ed8fd13b22ad23efa27d0c53ddc0fdaeb9a9bb825e8dd605a39"
+    },
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.respect.json",
+      "body_bytes": 3132,
+      "sha256": "45d64fa293c714cd0f7446461bf776f261c0b52aee54324b30749b9089e81b5f"
+    },
+    {
+      "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.context.json",
+      "body_bytes": 3394,
+      "sha256": "a081b2e468923bd8b9b67aeddee0d0fe56bb60705f4eaf460ea34c2a656d64e4"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-identity.json",
+      "body_bytes": 4190,
+      "sha256": "f0c330bf171b450d0620375a4222fe358090b758b3d7e02ed7a03d8cda42b5d7"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-own-robots.receipt.json",
+      "body_bytes": 712,
+      "sha256": "4a49785253ba7dc686f82af97b55c6f014555c7289e1db9b5ac3a5c898b0fe79"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-home.receipt.json",
+      "body_bytes": 676,
+      "sha256": "febae9a65dd99d45a3f448470d425f291b0af8301d5945866cf9776ef9f13a99"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-privacy-robots.receipt.json",
+      "body_bytes": 709,
+      "sha256": "4f76b0408b3e60bcb84f35263e08b6840e0b5e2d38782af3bd157abf96e9f6e8"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-privacy.receipt.json",
+      "body_bytes": 723,
+      "sha256": "3ba30cee0b8c942e478cfb2da6b925471c5dc4064506cb99b8e1d4823d1d700b"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-about.receipt.json",
+      "body_bytes": 687,
+      "sha256": "001f478d867ca275d65b62d0ae25d19b83ddfd6c12ed7ee667b52f198efed7ae"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-government.receipt.json",
+      "body_bytes": 702,
+      "sha256": "60da4234f34b17654deecd1b30f7e80c57a344449d560018b870347acab22845"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-culture-camp.receipt.json",
+      "body_bytes": 706,
+      "sha256": "995eafb56bc3306fb41a60158f62a7fc783611801312e1f0a43f5d4461bb2015"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-qagan-environmental.receipt.json",
+      "body_bytes": 711,
+      "sha256": "0e918ac8040787468893562d7651d201df251354546f05593a6d593f72dc6e67"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json",
+      "body_bytes": 820,
+      "sha256": "af847e5fc0beebc1342f9496eb746b35ce3da06c939823420ebb8a3cf3848259"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-federal-robots.receipt.json",
+      "body_bytes": 749,
+      "sha256": "104de4ee3139a2a8feaecf9c28ee3e2ed71c631f94affd8c0612cd61e0543f2b"
+    }
+  ],
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "pending": [
+    "Independent root semantic identity/source/respect/context review of actual retained bodies and exact proposed bytes.",
+    "Canonical profile/directory/queue/context integration, required checks and reviewed publication remain parent-owned and pending.",
+    "A separate continuation for unreviewed APIA short labels, distinct co-located governments, broader communities and wider Alaska inventories; no complete-coverage claim."
+  ]
+}

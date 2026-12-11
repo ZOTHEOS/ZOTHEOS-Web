@@ -2768,9 +2768,11 @@
       "region": "us-directory-contiguous",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "colville-own-site-2026-12-11",
+        "colville-own-story-2026-12-11"
       ],
       "review": {
         "identity": "pending",
@@ -2786,9 +2788,36 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://www.colvilletribes.com/",
+          "attempt_started_at": "2026-12-11T20:57:59.252399+00:00",
+          "retrieved_at": "2026-12-11T20:57:59.637957+00:00",
+          "retrieval_method": "http",
+          "final_url": "https://www.colvilletribes.com/",
+          "http_status": 200,
+          "body_bytes": 146450,
+          "sha256": "b70546f41d9948c3fcfec0d9252d8f0069c71cba7e289191f85e8317bdd3649c",
+          "content_type": "text/html;charset=utf-8",
+          "status": "retrieved",
+          "truncated": false,
+          "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+          "tls_verification": "default CA verification; no TLS bypass",
+          "pacing": "At least 4 seconds after prior completed request to this exact origin",
+          "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+          "local_capture_at_review": {
+            "filename": "steward-local-colville-1211/home.body",
+            "publicly_retained": false
+          },
+          "source_id": "colville-own-site-2026-12-11",
+          "evidence_receipt": "receipts/2026-12-11-colville-home.receipt.json",
+          "receipt_id": "r-e433f9514bb96aa4"
+        }
+      ],
+      "updated_at": "2026-12-11T21:08:04.431766+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "5 own-source facts plus one dated reading layer passed independent source review. The specific government links to the exact federal name with a separate identity receipt. Broader identity, current legal powers and program availability remain open."
     },
     {
       "task_id": "profile-us-fed-3e13e98325e5",
@@ -19318,9 +19347,10 @@
       "region": "alaska-hawaii-pacific-us",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "qagan-tayagungin-own-site-2026-12-11"
       ],
       "review": {
         "identity": "pending",
@@ -19336,9 +19366,31 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://www.qttribe.org/",
+          "attempt_started_at": "2026-12-11T20:59:05.647798+00:00",
+          "retrieval_method": "http",
+          "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+          "final_url": "https://www.qttribe.org/",
+          "http_status": 200,
+          "retrieved_at": "2026-12-11T20:59:06.138715+00:00",
+          "body_bytes": 52133,
+          "sha256": "908d1d3b6217060ef2e1833c4fb422efe1bd8ec4d736b161131cd95e93dd5794",
+          "content_type": "text/html",
+          "local_capture_at_review": {
+            "filename": "steward-local-apia-1211/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "qagan-tayagungin-own-site-2026-12-11",
+          "evidence_receipt": "receipts/2026-12-11-qagan-home.receipt.json",
+          "receipt_id": "r-60972c75f7803021"
+        }
+      ],
+      "updated_at": "2026-12-11T21:08:04.536493+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "4 own-source facts plus one dated reading layer passed independent source review. The specific government links to the exact federal name with a separate identity receipt. Broader identity, current legal powers and program availability remain open."
     },
     {
       "task_id": "profile-us-fed-669c48fa5534",
@@ -64732,11 +64784,12 @@
       "region": "us-inclusion-special-scopes",
       "priority": 94,
       "priority_reason": "owner_priority_inclusive_us_coverage",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
         "apia-own-institutions-2026-11-30",
         "alaska-afn-own-institutions-2026-11-23b",
-        "us-fr-2026"
+        "us-fr-2026",
+        "qagan-tayagungin-own-site-2026-12-11"
       ],
       "review": {
         "identity": "pending",
@@ -64754,11 +64807,31 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": "2026-11-30T00:37:52.483468+00:00",
+      "receipts": [
+        {
+          "url": "https://www.qttribe.org/",
+          "attempt_started_at": "2026-12-11T20:59:05.647798+00:00",
+          "retrieval_method": "http",
+          "capture_retention": "Full response remains a temporary local review capture only; public receipts retain measured metadata, short evidence and original summaries.",
+          "final_url": "https://www.qttribe.org/",
+          "http_status": 200,
+          "retrieved_at": "2026-12-11T20:59:06.138715+00:00",
+          "body_bytes": 52133,
+          "sha256": "908d1d3b6217060ef2e1833c4fb422efe1bd8ec4d736b161131cd95e93dd5794",
+          "content_type": "text/html",
+          "local_capture_at_review": {
+            "filename": "steward-local-apia-1211/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "qagan-tayagungin-own-site-2026-12-11",
+          "evidence_receipt": "receipts/2026-12-11-qagan-home.receipt.json",
+          "receipt_id": "r-60972c75f7803021"
+        }
+      ],
+      "updated_at": "2026-12-11T21:08:04.633271+00:00",
       "next_attempt_after": null,
       "lease_until": null,
-      "note": "Source batch2026-11-30-apia-institutions preserves13short Tribal labels,13place cards and stated10communities as distinct unreviewed units. Verify each government/community through own sources and typed records before crosswalks. Review language-project milestones separately; wider Alaska regions/communities remain pending."
+      "note": "One bounded Qagan government case is researched and linked. The APIA label and Sand Point place card remain distinct. Other APIA identities and the wider Alaska inventory remain open in a continuation task."
     },
     {
       "task_id": "followup-cloverdale-termination-restoration-records",
@@ -65071,6 +65144,103 @@
       "next_attempt_after": null,
       "lease_until": null,
       "note": "SCHHA/HCDC are only two distinct institutional source descriptions, not an inventory of all NativeHawaiian communities/chosen authorities/diaspora or one universal government. Continue own-source identities/relationships, verify current decision powers/benefits separately; historical advocacy is not present policy."
+    },
+    {
+      "task_id": "followup-colville-primary-history-and-current-public-institutions",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Colville primary legal chronology and current public institution scope",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "us-west-pacific",
+      "priority": 90,
+      "priority_reason": "source_chronology_current_authority_and_coverage_gaps",
+      "status": "pending",
+      "allowed_source_ids": [
+        "colville-own-site-2026-12-11",
+        "colville-own-story-2026-12-11"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-11T21:08:04.172275+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "The Department narrative dates a reservation milestone and later move. Verify original instruments and subsequent chronology before any title, boundary, authority or rights claims. Review the Council and language resource scopes on their own terms."
+    },
+    {
+      "task_id": "followup-apia-wider-typed-inventories-2026-12-11",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "Continue APIA government identity and wider Alaska inventories",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "apia-own-institutions-2026-11-30",
+        "alaska-afn-own-institutions-2026-11-23b",
+        "us-fr-2026",
+        "qagan-tayagungin-own-site-2026-12-11"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-11T21:08:04.172275+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "One Qagan government profile is linked. Distinguish other APIA government labels, place cards, villages, peoples and organizations with permissible own sources. Sand Point, Qagan and neighboring governments remain separate units. Preserve wider Alaska gaps."
+    },
+    {
+      "task_id": "followup-qagan-dated-programs-and-institutional-history",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Qagan Tayagungin deeper institutional history and dated projects",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "alaska-hawaii-pacific-us",
+      "priority": 90,
+      "priority_reason": "source_chronology_current_authority_and_coverage_gaps",
+      "status": "pending",
+      "allowed_source_ids": [
+        "qagan-tayagungin-own-site-2026-12-11"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-11T21:08:04.172275+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Separate the attributed 2000 department milestone, 2025 collaboration and held camp from government origin, present program access, population or jurisdiction. Seek additional own-source history and actual project results with explicit evidence."
     }
   ]
 }

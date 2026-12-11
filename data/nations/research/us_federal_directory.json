@@ -1491,13 +1491,22 @@
       "directory_group": "contiguous",
       "recognition_source": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
       "recognition_as_of": "2026-01-30",
-      "profile_status": "directory_only",
+      "profile_status": "researched_profile",
       "registry_crosswalk": {
-        "status": "unreviewed",
-        "registry_id": null,
-        "candidates": []
+        "status": "confirmed",
+        "registry_id": "confederated-tribes-colville-reservation-us-wa",
+        "candidates": [],
+        "reviewer": "ZOTHEOS",
+        "evidence_receipt": "receipts/2026-12-11-colville-identity.json",
+        "review_kind": "AI-assisted independent review of the exact government name and official site"
       },
-      "official_url": null
+      "official_url": "https://www.colvilletribes.com/",
+      "own_published_name": "Confederated Tribes of the Colville Reservation",
+      "official_url_review": {
+        "status": "verified",
+        "reviewer": "ZOTHEOS",
+        "evidence_receipt": "receipts/2026-12-11-colville-identity.json"
+      }
     },
     {
       "directory_id": "us-fed-3e13e98325e5",
@@ -11447,13 +11456,22 @@
       "directory_group": "alaska",
       "recognition_source": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
       "recognition_as_of": "2026-01-30",
-      "profile_status": "directory_only",
+      "profile_status": "researched_profile",
       "registry_crosswalk": {
-        "status": "unreviewed",
-        "registry_id": null,
-        "candidates": []
+        "status": "confirmed",
+        "registry_id": "qagan-tayagungin-tribe-sand-point-us-ak",
+        "candidates": [],
+        "reviewer": "ZOTHEOS",
+        "evidence_receipt": "receipts/2026-12-11-qagan-identity.json",
+        "review_kind": "AI-assisted independent review of the exact government name and official site"
       },
-      "official_url": null
+      "official_url": "https://www.qttribe.org/",
+      "own_published_name": "Qagan Tayagungin Tribe of Sand Point",
+      "official_url_review": {
+        "status": "verified",
+        "reviewer": "ZOTHEOS",
+        "evidence_receipt": "receipts/2026-12-11-qagan-identity.json"
+      }
     },
     {
       "directory_id": "us-fed-669c48fa5534",

@@ -1528,6 +1528,8 @@ html[data-js] .th-upnext { min-block-size: 214px; }
 .th-cinema .th-catalogue { margin-block-start: clamp(64px, 7vw, 104px); }
 .th-section-heading { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 12px 24px; padding-block-start: 22px; border-block-start: 1px solid var(--line); }
 .th-section-heading .th-section-title:focus { outline: none; }
+.th-full-films[aria-pressed="true"] { background: var(--ink); color: var(--page-bg); border-color: var(--ink); }
+.th-full-films:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .th-tools { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) auto; gap: 14px; align-items: end; margin-block: 26px 0; }
 .th-field-search { grid-column: 1 / -1; }
 .th-filter-toggle { display: none; }

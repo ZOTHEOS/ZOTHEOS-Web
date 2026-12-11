@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scope": "Worldwide growing collection with Indigenous voices first. Inclusive geography, current availability and deeper source context remain ongoing; no complete-coverage claim.",
   "items": [
     {
@@ -626,7 +626,7 @@
     {
       "id": "dakota-38-complete-edition-2026-12-10",
       "title": "Dakota 38",
-      "status": "source-reviewed-candidate-awaiting-publication",
+      "status": "published-verified",
       "checked": "2026-12-10",
       "source_urls": [
         "https://www.smoothfeather.com/dakota38",
@@ -637,7 +637,60 @@
       "batch": "research/batches/2026-12-10-dakota-38.json",
       "independent_review": "research/batches/2026-12-10-dakota-38-independent-review.json",
       "reason": "Own producer gift-distribution statement and linked official account/channel identity match the complete4690second officialYouTube edition; provider embedding metadata separately permitted. Originalyear remains unknown. No rehosting, proxy or aggregated movie source.",
-      "next": "Canonical build, fullsuite, independent mobile/desktop/player-consent and reviewedPR/liveverification before release. Actual audiovisual playback/region/account/device access and complete caption/editorial review remain unverified."
+      "next": "Further audiovisual playback, regional and device access, and caption quality remain separate review tasks.",
+      "publication": {
+        "pull_request": "https://github.com/ZOTHEOS/ZOTHEOS-Web/pull/66",
+        "merge_commit": "f1b7f44c1c22a6bb60e3c5e9813d04a81ae581e1",
+        "verified_at": "2026-12-10T21:30:37.411434+00:00",
+        "scope": "The merged release passed exact live checks of 28 resources and 13 HTML security policies, including the Theater. Film playback and caption quality remain unverified."
+      }
+    },
+    {
+      "id": "awake-standing-rock-official-page-2026-12-11",
+      "title": "Awake, A Dream From Standing Rock",
+      "status": "source-reviewed-official-page-candidate",
+      "checked": "2026-12-11",
+      "source_urls": [
+        "https://www.awakethefilm.org/",
+        "https://joshfoxfilm.com/",
+        "https://www.awakethefilm.org/watch.php"
+      ],
+      "batch": "research/batches/2026-12-11-awake.json",
+      "independent_review": "research/batches/2026-12-11-awake-independent-review.json",
+      "reason": "Own Watch page and filmmaker listing support an official destination and the 2017, 89-minute feature listing. External viewing cut and current playback remain unresolved.",
+      "next": "Keep the uncorroborated YouTube upload and unresolved Vimeo automated-use scope on hold. Seek verified rights-holder edition access before a full-film upgrade."
+    },
+    {
+      "id": "waya-complete-short-edition-2026-12-11",
+      "title": "ᏩᏯ Waya, Saving Our Red Grandfather",
+      "status": "source-reviewed-complete-short-candidate",
+      "checked": "2026-12-11",
+      "source_urls": [
+        "https://cherokee.film/our-story/news/press-releases/cherokee-nation-us-fish-wildlife-service-premiere-red-wolf-documentary/",
+        "https://cherokee.film/productions/documentaries/",
+        "https://www.cherokee.gov/",
+        "https://www.youtube.com/user/CherokeeTV",
+        "https://www.youtube.com/watch?v=L428B3lW3Vc",
+        "https://www.youtube.com/oembed?url=https%3A%2F%2Fwww.youtube.com%2Fwatch%3Fv%3DL428B3lW3Vc&format=json"
+      ],
+      "batch": "research/batches/2026-12-11-waya.json",
+      "independent_review": "research/batches/2026-12-11-waya-independent-review.json",
+      "reason": "Complete official 1,808-second Cherokee Nation upload. Producer’s short category retained, with Play-first and sourced automatic English caption metadata.",
+      "next": "Verify generated and live page. Actual playback, captions quality/timing and access remain separate review tasks."
+    },
+    {
+      "id": "reconnection-ct-public-source-lead-2026-12-11",
+      "title": "Reconnection: How New England Tribes Found Family in Bermuda",
+      "status": "bounded-source-lead-deferred",
+      "checked": "2026-12-11",
+      "source_urls": [
+        "https://www.ctpublic.org/robots.txt",
+        "https://www.pbs.org/video/reconnection-how-new-england-tribes-found-family-in-bermuda-lmha1b/",
+        "https://www.pbs.org/robots.txt"
+      ],
+      "batch": "research/batches/2026-12-11-reconnection-deferred.json",
+      "reason": "Three source/robots responses were already fetched when root selected the directly Nation-owned Waya lane. No further publisher context, terms, player, captions, thumbnail or rights review was completed; no new viewing claim or full-film count is proposed.",
+      "next": "When resumed, review current publisher format and exact access conditions using permissible own sources. No film record yet."
     }
   ]
 }

@@ -1,0 +1,273 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11T21:07:52.529210+00:00",
+  "reviewer": "Independent AI-assisted source and engineering reviewer /root/cskt_1209",
+  "status": "supported-with-stated-limits-awaiting-root-integration-and-final-browser-gates",
+  "qagan_evidence_review": {
+    "registry_id": "qagan-tayagungin-tribe-sand-point-us-ak",
+    "directory_id": "us-fed-fbd176c39f70",
+    "candidate_raw_sha256": "0c6b9bbf7e69a1edd8671819edc0755db47957de7b5976daebb7054c4432e8fb",
+    "candidate_fact_ids": [
+      "qagan-tayagungin-tribe-sand-point-us-ak-3429e132",
+      "qagan-tayagungin-tribe-sand-point-us-ak-cb091431",
+      "qagan-tayagungin-tribe-sand-point-us-ak-90997b51",
+      "qagan-tayagungin-tribe-sand-point-us-ak-a39b47af"
+    ],
+    "disposition": "All four proposed facts, distinct-government identity and the bounded reading/resource layer are supported by the retained public evidence. No substantive correction requested.",
+    "actual_capture_verification": {
+      "count": 10,
+      "individual_nested_receipt_metadata_equal": true,
+      "every_retained_body_length_and_sha256_match": true,
+      "candidate_snapshot_pins_checked": 15,
+      "all_snapshot_pins_match": true,
+      "shared_federal_capture_reused_without_new_fetch": true,
+      "new_source_requests_by_reviewer": 0
+    },
+    "facts": [
+      {
+        "fact": 0,
+        "supported": true,
+        "assessment": "The actual Government body explicitly describes an elected Tribal Council. The proposal reports that institutional description and does not adopt the member count, election eligibility, individual officeholders or present legal powers."
+      },
+      {
+        "fact": 1,
+        "supported": true,
+        "assessment": "The actual Environmental body expressly dates department development to 2000. A program milestone remains separate from people origins, recognition, current funding and effectiveness."
+      },
+      {
+        "fact": 2,
+        "supported": true,
+        "assessment": "The same body uses past-tense 2025 reporting for the collaborative scrap-metal backhaul. Unga Tribe and Pauloff Harbor Tribe are preserved as the publisher’s collaborator labels; no independent identity crosswalk for either, material quantity, disposal/health finding, current service or benefit is inferred."
+      },
+      {
+        "fact": 3,
+        "supported": true,
+        "assessment": "The actual Culture Camp body retrospectively describes 2025 with instructors, volunteers, children and adults, while expressing only a hope for 2026. The proposed fact excludes success claims, recurrence, future scheduling, open access, participant identities, instruction, photographs and cultural-reuse permission."
+      }
+    ],
+    "identity": {
+      "supported": true,
+      "own_full_and_both_short_names_present": true,
+      "exact_federal_name_present": true,
+      "federal_directory_edition": "2026-01-30",
+      "federal_body_checked_at": "2026-12-11T20:57:54.186347+00:00",
+      "historical_bia_object_id": 186,
+      "historical_bia_clock_retained": "2026-10-12T07:36:00.028011+00:00",
+      "scope": "One specific Tribal government, distinct from Sand Point municipality/place, broader Unangax peoples, APIA, corporations and other regional governments. Government-list status is a dated planning category and does not define Indigenous identity or establish a new recognition event."
+    },
+    "robot_and_policy_review": {
+      "actual_robots_read": true,
+      "own_research_user_agent_allowed_under_wildcard_group": true,
+      "own_declared_crawl_delay_seconds": 10,
+      "named_training_crawler_opt_out_preserved": "Named GPTBot/ClaudeBot and other training crawlers are disallowed; this packet records bounded public-source research under its stated research user agent, without bulk or training-use claims.",
+      "minimum_measured_completion_to_next_start_seconds": {
+        "www.qttribe.org": 14.797946,
+        "catalisgov.com": 23.677005,
+        "www.govinfo.gov": 3.201473
+      },
+      "actual_vendor_privacy_body_read": true,
+      "vendor_scope_limit": "The linked Catalis privacy policy expressly applies to catalisgov.com. It is not the Tribe’s cultural-reuse permission or proof of the Tribe’s actual privacy practice. A separate terms link was not followed under the root’s recorded scope decision.",
+      "no_access_or_tls_bypass_observed": true
+    },
+    "context_and_resources": {
+      "public_notes": 1,
+      "official_resources": 2,
+      "fact_dependencies_exact": true,
+      "source_urls_exact": true,
+      "as_of_years_and_check_date_separate": true,
+      "assessment": "The short original reading connects the dated 2000 institutional start, 2025 collaboration and 2025 camp; it explicitly leaves current funding, schedules, access and measured outcomes for separate checks. Both official resources bind to the corresponding candidate fact IDs and exact URLs."
+    },
+    "exclusions_confirmed": [
+      "Conflicting undated member/citizen/population numbers are not imported or silently resolved.",
+      "The About body’s broad jurisdiction and coordinates are not republished or treated as title/boundary findings.",
+      "Environmental technical/health claims, burial/site information and an incomplete-year shellfish notice are not current advice or an urgent verified development.",
+      "Cultural technique, participant names, photographs, lessons, voices, dance material, private records and reuse permission are not copied.",
+      "This one government case does not complete the APIA short-label/place-card crosswalk or wider Alaska coverage."
+    ],
+    "quoted_anchor_limits": {
+      "facts": 4,
+      "per_fact_words": [
+        6,
+        6,
+        8,
+        5
+      ],
+      "cumulative_page_max_words": 14,
+      "all_anchors_literal_in_retained_bodies": true,
+      "all_public_fact_texts_under_200_characters": true
+    },
+    "snapshot_pins": [
+      {
+        "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.raw.json",
+        "body_bytes": 2504,
+        "sha256": "0c6b9bbf7e69a1edd8671819edc0755db47957de7b5976daebb7054c4432e8fb"
+      },
+      {
+        "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.verify.json",
+        "body_bytes": 3163,
+        "sha256": "fc8eedf05f763ed8fd13b22ad23efa27d0c53ddc0fdaeb9a9bb825e8dd605a39"
+      },
+      {
+        "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.respect.json",
+        "body_bytes": 3132,
+        "sha256": "45d64fa293c714cd0f7446461bf776f261c0b52aee54324b30749b9089e81b5f"
+      },
+      {
+        "path": "data/nations/sources/us-qagan-tayagungin-own-history-2026-12-11.context.json",
+        "body_bytes": 3394,
+        "sha256": "a081b2e468923bd8b9b67aeddee0d0fe56bb60705f4eaf460ea34c2a656d64e4"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-identity.json",
+        "body_bytes": 4190,
+        "sha256": "f0c330bf171b450d0620375a4222fe358090b758b3d7e02ed7a03d8cda42b5d7"
+      },
+      {
+        "path": "data/nations/research/batches/2026-12-11-qagan-own-history.json",
+        "body_bytes": 20969,
+        "sha256": "411303710a1c5f1d113beab83988030579b28638952fc4926a26ea3ed7958d2a"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-own-robots.receipt.json",
+        "body_bytes": 712,
+        "sha256": "4a49785253ba7dc686f82af97b55c6f014555c7289e1db9b5ac3a5c898b0fe79"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-home.receipt.json",
+        "body_bytes": 676,
+        "sha256": "febae9a65dd99d45a3f448470d425f291b0af8301d5945866cf9776ef9f13a99"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-privacy-robots.receipt.json",
+        "body_bytes": 709,
+        "sha256": "4f76b0408b3e60bcb84f35263e08b6840e0b5e2d38782af3bd157abf96e9f6e8"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-privacy.receipt.json",
+        "body_bytes": 723,
+        "sha256": "3ba30cee0b8c942e478cfb2da6b925471c5dc4064506cb99b8e1d4823d1d700b"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-about.receipt.json",
+        "body_bytes": 687,
+        "sha256": "001f478d867ca275d65b62d0ae25d19b83ddfd6c12ed7ee667b52f198efed7ae"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-government.receipt.json",
+        "body_bytes": 702,
+        "sha256": "60da4234f34b17654deecd1b30f7e80c57a344449d560018b870347acab22845"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-culture-camp.receipt.json",
+        "body_bytes": 706,
+        "sha256": "995eafb56bc3306fb41a60158f62a7fc783611801312e1f0a43f5d4461bb2015"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-qagan-environmental.receipt.json",
+        "body_bytes": 711,
+        "sha256": "0e918ac8040787468893562d7651d201df251354546f05593a6d593f72dc6e67"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json",
+        "body_bytes": 820,
+        "sha256": "af847e5fc0beebc1342f9496eb746b35ce3da06c939823420ebb8a3cf3848259"
+      },
+      {
+        "path": "data/nations/research/receipts/2026-12-11-federal-robots.receipt.json",
+        "body_bytes": 749,
+        "sha256": "104de4ee3139a2a8feaecf9c28ee3e2ed71c631f94affd8c0612cd61e0543f2b"
+      }
+    ]
+  },
+  "full_films_shortcut_code_review": {
+    "disposition": "No actionable security, player, no-JavaScript or keyboard regression found in the inspected narrow change. Final browser geometry, native-keyboard, generated CSP and no-JavaScript presentation remain root release gates.",
+    "files_reviewed": [
+      "static/theater/theater.js",
+      "static/theater/theater.css",
+      "tools/theater_build.py",
+      "tools/tests/test_theater_filter_recovery.py",
+      "tools/tests/theater-filter-recovery-acceptance.cjs",
+      "tools/tests/theater-story-access-fixture.cjs"
+    ],
+    "findings": [
+      "The builder emits the native type=button shortcut only when a full-film record exists. It starts hidden, with aria-pressed=false and aria-controls pointing to the actual film grid; no-JavaScript readers retain all static cards. Existing hidden rules keep the control hidden when its script does not run.",
+      "The click toggles the existing viewing select between full-film and all and uses the existing filter path. Search and other facets remain intact; it does not parse new user text, construct HTML, add external requests, write history/storage or bypass player access/preview holds.",
+      "The pressed state is synchronized inside the shared filter function, including native select changes, individual filter-chip removal and reset/recovery actions. The status remains the existing single collection announcement.",
+      "The shortcut remains outside the folded mobile filter panel. Its native button semantics support Enter/Space without an additional keyboard handler; CSS inherits the existing button target and supplies visible focus plus token-based pressed contrast. Real rendered widths/contrast are pending the final browser gate.",
+      "Filtering rebuilds the existing next-story rail and count but does not replace or restart the selected provider iframe. The existing no-JavaScript collection and source links remain available."
+    ],
+    "executed_check": {
+      "command": "node tools/tests/theater-filter-recovery-acceptance.cjs static/theater/theater.js",
+      "result": {
+        "passed": 14,
+        "total": 14,
+        "failed": 0
+      },
+      "method": "Actual current script evaluated against the existing fictional DOM fixture. It checks shortcut/native-facet synchronization, folded-panel state, filter removal/reset, retained search/other facets/focus and identical selected player frame/source/provider request count.",
+      "limits": "Not a real browser, physical device, assistive-technology or audiovisual-playback certification."
+    },
+    "test_source_review": "The Python renderer test adds button-only-if-full-film and hidden/no-JavaScript grid semantics; its existing static-card invariants remain. No reviewer build or Python fixture build was run."
+  },
+  "context_capacity_review": {
+    "change": "MAX_FILES 32 to 34; diagnostic message now uses the actual bound.",
+    "disposition": "Narrow bounded expansion for the two new government context files. Existing per-file 128 KiB, total 256 records, per-Nation item limits, exact allowlists, escaping, fact-bound visibility and hold behavior are unchanged.",
+    "observed_candidate_context_inventory": {
+      "files": 34,
+      "records": 228,
+      "largest_file_bytes": 15633
+    },
+    "limits": {
+      "max_files": 34,
+      "max_bytes_per_file": 131072,
+      "max_records": 256
+    },
+    "no_other_guard_change_found": true,
+    "old_context_review_clocks_restamped_by_change": false
+  },
+  "engineering_snapshot_pins": [
+    {
+      "path": "static/theater/theater.js",
+      "body_bytes": 69195,
+      "sha256": "b5b3a56e8fce5cdf46e7375bb35aa50293453251138cc67d84a72bd8e3f10f2b"
+    },
+    {
+      "path": "static/theater/theater.css",
+      "body_bytes": 137296,
+      "sha256": "d940dccd11b54808c57c644e3c9266b61332eb1bc9540bc1ba0520d5dd75e94a"
+    },
+    {
+      "path": "tools/theater_build.py",
+      "body_bytes": 53412,
+      "sha256": "0d88c570c0143403ed3f382950b7bd78a287bad3aeb145554c6e341ba3492584"
+    },
+    {
+      "path": "tools/tests/test_theater_filter_recovery.py",
+      "body_bytes": 4156,
+      "sha256": "18d32097de083473f6fc6d20c64e516ec27ce4129a56840159688796a3f8ce6f"
+    },
+    {
+      "path": "tools/tests/theater-filter-recovery-acceptance.cjs",
+      "body_bytes": 12470,
+      "sha256": "2839fda8531e47ad0f01e8d17a988b617c4527a55070c4fbe4c10d3035a0a460"
+    },
+    {
+      "path": "tools/tests/theater-story-access-fixture.cjs",
+      "body_bytes": 15203,
+      "sha256": "3ed275043474c93b1c9342175f5fa6c4ce8282a3ecb65b7cabe0863520a566d0"
+    },
+    {
+      "path": "tools/nations_context.py",
+      "body_bytes": 13599,
+      "sha256": "a20d7bd2b86ee6c54c1123bec88449eebcbb47c705f9d0966a9a1f44ad578aea"
+    }
+  ],
+  "review_limits": [
+    "No new source fetch, contact, submission, purchase, paid agent run or new agent was used.",
+    "No shared source/data edit, canonical build, own-Colville re-review or browser certification is claimed by this review.",
+    "Root retains integration, final build/full suite/browser/visual review and reviewed publication responsibility.",
+    "All body capture retention/deletion remains with the source owner/root; this review publishes metadata and original assessments only."
+  ],
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "publication_claimed": false
+}

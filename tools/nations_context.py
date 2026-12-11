@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 import nations_lib as L
 
 MAX_BYTES = 128 * 1024
-MAX_FILES = 32
+MAX_FILES = 34
 MAX_RECORDS = 256
 ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 URL = re.compile(r'^https://[^\s"<>]+$')
@@ -70,7 +70,7 @@ class Context:
         source_folder = folder / "sources"
         files = sorted(source_folder.glob("*.context.json")) if source_folder.exists() else []
         if len(files) > MAX_FILES:
-            raise ValueError("context: more than 32 context files")
+            raise ValueError(f"context: more than {MAX_FILES} context files")
         if not files:
             return
         allow = read_json(folder / "context_links.json")
