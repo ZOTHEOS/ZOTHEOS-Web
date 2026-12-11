@@ -19,6 +19,8 @@ function setup(options = {}) {
   f.kind.options = [{value:'all', textContent:'Films, Shorts And More'}, {value:'full-film', textContent:'Full Films'}, {value:'official-page', textContent:'Official Pages'}];
   f.toggle = make('button', 'theaterFiltersToggle', {type:'button', 'aria-expanded':'false'}, 'Filters');
   f.count = make('span', 'theaterFilterCount'); f.count.hidden = true;
+  f.fullFilms = make('button', 'theaterFullFilms', {type:'button', 'aria-pressed':'false'}, 'Full Films Only');
+  f.fullFilms.hidden = true;
   f.activeBox = make('div', 'theaterActive'); f.activeBox.hidden = true;
   f.activeList = make('ul', 'theaterActiveList');
   f.emptyText = make('p', 'theaterEmptyText');
@@ -55,6 +57,27 @@ test('No choices: the selected-filter row and every recovery control start hidde
   assert.equal(f.activeBox.hidden, true); assert.equal(chips(f).length, 0);
   for (const b of [f.clearSearch, f.clearFacets, f.reset]) assert.equal(b.hidden, true);
 });
+test('Full Films Only shares the native facet, keeps other choices and never touches the player', f => {
+  assert.equal(f.fullFilms.hidden, false);
+  type(f, 'river'); choose(f, f.region, 'north-america');
+  const before = player(f);
+  f.fullFilms.focus(); f.fullFilms.event('click');
+  assert.equal(f.kind.value, 'full-film');
+  assert.equal(f.fullFilms.getAttribute('aria-pressed'), 'true');
+  assert.equal(f.search.value, 'river'); assert.equal(f.region.value, 'north-america');
+  assert.deepEqual(visible(f), ['fixture-river']);
+  assert.equal(f.document.activeElement, f.fullFilms);
+  assert.equal(f.toggle.getAttribute('aria-expanded'), 'false');
+  f.fullFilms.event('click');
+  assert.equal(f.kind.value, 'all'); assert.equal(f.fullFilms.getAttribute('aria-pressed'), 'false');
+  choose(f, f.kind, 'full-film');
+  assert.equal(f.fullFilms.getAttribute('aria-pressed'), 'true');
+  chips(f).find(c => c.getAttribute('data-facet') === 'theaterViewing').event('click');
+  assert.equal(f.fullFilms.getAttribute('aria-pressed'), 'false');
+  choose(f, f.kind, 'full-film'); f.clear.event('click');
+  assert.equal(f.fullFilms.getAttribute('aria-pressed'), 'false');
+  samePlayer(f, before);
+}, {collapsed: true});
 test('Combined choices are named in order with readable labels and the badge still counts them', f => {
   choose(f, f.topic, 'land'); choose(f, f.region, 'oceania'); choose(f, f.kind, 'full-film'); choose(f, f.access, 'watch-here');
   assert.equal(f.activeBox.hidden, false);

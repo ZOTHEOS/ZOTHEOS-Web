@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11T21:06:21.664850+00:00",
+  "review_kind": "Independent AI-assisted review of exact own-site facts, context, historical dates and identity by root integrator",
+  "result": "approved-with-stated-source-limits",
+  "checked_bodies": 9,
+  "body_bytes": 1004337,
+  "findings": [
+    "Independently read the seven own-site and exact StoryMap responses plus the two shared federal responses. Each retained body length and hash agrees with its measured receipt.",
+    "The own homepage’s full name matches the January 30 listing and historical BIA 345. The Council’s mission uses the short alias Colville Confederated Tribes in the same institutional description. The broader Okanagan Nation Alliance remains a separate identity unit.",
+    "All five evidence anchors appear in the retained responses. The own homepage identifies the twelve Bands. Public Council, archive and language pages support their attributed roles.",
+    "The homepage links the exact StoryMap. Its credited Department byline and original narrative support the attributed April 9, 1872 reservation milestone and later move. The story’s 2024 publication metadata is independent of the event and actual review clocks. Its map disclaimer limits legal interpretation.",
+    "Original narrative context uses the date and public archives role. It makes no legal boundary, title, recognition, cultural access or outcome finding. The source and resource links point to the actual read pages; map geometry, images, ceremonial detail and personal information were excluded.",
+    "Observed same-origin request-start gaps after prior completed responses were at least 4.000245 seconds for the home site and 11.155559 seconds for the exact story host. Both robots bodies allow the reviewed paths."
+  ],
+  "pins": {
+    "data/nations/research/batches/2026-12-11-colville-own-history.json": "d94723132201aeca4b06e2d21d1ebfffc807a77f55757d6a925863b6ecc05603",
+    "data/nations/sources/us-colville-own-history-2026-12-11.raw.json": "7de98c41bf536b4dac69a7db929267eb7a7c76f6dfb39804c01e9e8388c48573",
+    "data/nations/sources/us-colville-own-history-2026-12-11.verify.json": "483f23d94c60742f5da20cf589c24b6620ab3a2cc369ead0d991894d07d634e3",
+    "data/nations/sources/us-colville-own-history-2026-12-11.respect.json": "4e8f1b2be28d55e8c32c89e97421bf7d8e6d92586d4db2e4bdfe2863bda21939",
+    "data/nations/sources/us-colville-own-history-2026-12-11.context.json": "5b07c2b5bb252b00593993853b8eb2f715aa171598c7a00bc69baf752b6586ba",
+    "data/nations/research/receipts/2026-12-11-colville-council.receipt.json": "65e56691803f86fa6821bbb13c83c74779421961388c47af4a0fae4e7106837e",
+    "data/nations/research/receipts/2026-12-11-colville-history-archaeology.receipt.json": "8f60398dbfc1e419e60daa630a89e4e586962121c40b8660c930b0cca2bc68ec",
+    "data/nations/research/receipts/2026-12-11-colville-home.receipt.json": "2dcf9869fcc7569a7fb46c66be8e86c8da60c8820652fc2a84b0e269613e6c76",
+    "data/nations/research/receipts/2026-12-11-colville-identity.json": "f7cea1720d2dd1c09729452c274992b047304d65c6052686110c00fee24bd52b",
+    "data/nations/research/receipts/2026-12-11-colville-language.receipt.json": "47f3af77c107964c1967b0fcfa8ad1089dfb17e22c204242d5bedbc534f4d8c3",
+    "data/nations/research/receipts/2026-12-11-colville-robots.receipt.json": "a7b91739c970e03b4ba8cff05b578d326e9f6bc8469b5a4c7b93faccb71e861b",
+    "data/nations/research/receipts/2026-12-11-colville-story-robots.receipt.json": "cc10d327b614b697de0c0c5bdbce073bde7b0abf717a13ec8df13aadb83619d4",
+    "data/nations/research/receipts/2026-12-11-colville-story.receipt.json": "22fed96326113536344c46d18328abad97c752e169a44fae6fa025f1bdb798bf",
+    "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json": "af847e5fc0beebc1342f9496eb746b35ce3da06c939823420ebb8a3cf3848259",
+    "data/nations/research/receipts/2026-12-11-federal-robots.receipt.json": "104de4ee3139a2a8feaecf9c28ee3e2ed71c631f94affd8c0612cd61e0543f2b"
+  },
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

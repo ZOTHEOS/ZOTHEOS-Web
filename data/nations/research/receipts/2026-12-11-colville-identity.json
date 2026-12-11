@@ -1,0 +1,75 @@
+{
+  "reviewer": "ZOTHEOS",
+  "reviewed_at": "2026-12-11T21:04:51.370027+00:00",
+  "review_kind": "AI-assisted explicit distinct-government identity research; independent review pending",
+  "directory_id": "us-fed-98ff36119baa",
+  "registry_id": "confederated-tribes-colville-reservation-us-wa",
+  "own_published_name": "Confederated Tribes of the Colville Reservation",
+  "own_full_name": "Confederated Tribes of the Colville Reservation",
+  "also": [
+    "Colville Confederated Tribes"
+  ],
+  "official_url": "https://www.colvilletribes.com/",
+  "own_name_source": {
+    "url": "https://www.colvilletribes.com/",
+    "attempt_started_at": "2026-12-11T20:57:59.252399+00:00",
+    "retrieved_at": "2026-12-11T20:57:59.637957+00:00",
+    "retrieval_method": "http",
+    "final_url": "https://www.colvilletribes.com/",
+    "http_status": 200,
+    "body_bytes": 146450,
+    "sha256": "b70546f41d9948c3fcfec0d9252d8f0069c71cba7e289191f85e8317bdd3649c",
+    "content_type": "text/html;charset=utf-8",
+    "status": "retrieved",
+    "truncated": false,
+    "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+    "tls_verification": "default CA verification; no TLS bypass",
+    "pacing": "At least 4 seconds after prior completed request to this exact origin",
+    "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+    "local_capture_at_review": {
+      "filename": "steward-local-colville-1211/home.body",
+      "publicly_retained": false
+    }
+  },
+  "federal_directory_source": {
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+    "attempt_started_at": "2026-12-11T20:57:53.914074+00:00",
+    "retrieved_at": "2026-12-11T20:57:54.186347+00:00",
+    "retrieval_method": "http",
+    "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+    "http_status": 200,
+    "body_bytes": 27547,
+    "sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+    "content_type": "text/html",
+    "local_capture_at_review": {
+      "filename": "steward-local-federal-1211/notice.body.html",
+      "publicly_retained": false
+    }
+  },
+  "federal_directory_edition": "2026-01-30",
+  "saved_bia_object_id": 345,
+  "saved_bia_archive": {
+    "path": "us-bia-directory.json",
+    "retrieved_at": "2026-10-12T07:36:00.028011+00:00",
+    "body_bytes": 181580,
+    "sha256": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "website": "https://www.colvilletribes.com/",
+    "tribefullname": "Confederated Tribes of the Colville Reservation"
+  },
+  "scope_note": "The exact own homepage full name and the dated January 30, 2026 federal directory label agree. The Council uses Colville Confederated Tribes as a short institutional name. Archived BIA OBJECTID 345 links this exact own HTTPS host. This new record is the confederated government, not a merged profile of every constituent Band, broader Colville people, the Okanagan Nation Alliance or Canadian Okanagan/Sinixt governments. A government-list category is a dated planning reference, not a definition of Indigenous identity; no new recognition event, present title or jurisdiction is inferred.",
+  "duplicate_check": {
+    "all_registry_names_aliases_and_own_url_checked": true,
+    "matching_canonical_ids": [],
+    "related_distinct_context": "Existing Okanagan Nation Alliance history mentions Colville; that broader institutional record is not a profile of this confederated government."
+  },
+  "location_evidence": {
+    "source_url": "https://www.colvilletribes.com/",
+    "additional_discovery_source": "Archived BIA OBJECTID 345 state field Washington",
+    "scope": "Broad browsing description only. No precise location, map coordinates, boundary, acreage, present title or exclusive jurisdiction is inferred."
+  },
+  "historical_directory_limit": "The BIA archive retains its October 12, 2026 retrieval clock; the federal notice is the January 30, 2026 edition checked December 11. These are separate from dated reservation history and do not create a new recognition event.",
+  "batch": "batches/2026-12-11-colville-own-history.json",
+  "capture_retention": "Full measured response bytes remain temporary local review captures under steward-local-colville-1211 (shared federal bodies under steward-local-federal-1211). Public files retain metadata, short evidence anchors and original summaries only; no full page, map, coordinate, media or cultural material is published.",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

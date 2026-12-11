@@ -1,0 +1,114 @@
+{
+  "schema_version": 1,
+  "reviewed_at": "2026-12-11T21:23:14.579737+00:00",
+  "reviewer": "Independent AI-assisted metadata reviewer /root/cskt_1209",
+  "result": "pass",
+  "correction_record": "data/nations/research/batches/2026-12-11-receipt-metadata-correction.json",
+  "correction_record_sha256": "e0b6d481e67c353fe7b18546344565b875cae9ff449fa5d3280a8d6af5768dd8",
+  "scope": "Exactly two descriptive capture_retention fields and four dependent JSON record bindings. No source measurement, source access clock, fact, code, CSP policy or rendered page is changed by this correction.",
+  "method": "Read current JSON and reconstruct each declared pre-correction file entirely in memory by removing only the new retention fields and reversing dependent file byte-count/SHA256 pins. All six reconstructed files match the separately recorded pre-correction hashes exactly; all current files match recorded after hashes. No test edit, source refetch, filesystem fixture or rebuild was used.",
+  "receipt_semantics": {
+    "field_added": "capture_retention",
+    "local_label_present": true,
+    "assessment": "The note accurately distinguishes temporary local full-response captures already measured/reviewed and removed from the public metadata/response-hash record. It claims no newly fetched body or new source date.",
+    "notice": {
+      "source_body_bytes": 27547,
+      "source_body_sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+      "attempt_started_at": "2026-12-11T20:57:53.914074+00:00",
+      "retrieved_at": "2026-12-11T20:57:54.186347+00:00"
+    },
+    "robots": {
+      "source_body_bytes": 5092,
+      "source_body_sha256": "44c5698f1245cef059b8722b6108a87a128c61dbf4c25fbe11402952b805309c",
+      "attempt_started_at": "2026-12-11T20:57:50.423663+00:00",
+      "retrieved_at": "2026-12-11T20:57:50.712601+00:00"
+    },
+    "all_measurement_and_clock_fields_unchanged": true,
+    "earlier_body_verification": "These actual retained federal bodies were independently length/SHA256 checked during the earlier Qagan source review. The removed bodies were not recreated or refetched for this metadata review."
+  },
+  "changed_record_checks": [
+    {
+      "path": "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json",
+      "before_sha256": "4eac2477022afdd451ca24d11b88f3eab6bd52d740eab4d63bb038ca3429f4d3",
+      "after_sha256": "af847e5fc0beebc1342f9496eb746b35ce3da06c939823420ebb8a3cf3848259",
+      "current_after_hash_verified": true,
+      "before_hash_reconstructed_in_memory_by_reversing_only_declared_fields": true,
+      "current_file_bytes": 820
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-federal-robots.receipt.json",
+      "before_sha256": "6a63b079cb43f7b5c62fdade8e5c2b41ac30572a35db372a615628d73a65be33",
+      "after_sha256": "104de4ee3139a2a8feaecf9c28ee3e2ed71c631f94affd8c0612cd61e0543f2b",
+      "current_after_hash_verified": true,
+      "before_hash_reconstructed_in_memory_by_reversing_only_declared_fields": true,
+      "current_file_bytes": 749
+    },
+    {
+      "path": "data/nations/research/batches/2026-12-11-qagan-own-history.json",
+      "before_sha256": "848e0a1f28da75e0862681c9227d404d9c9bedba1332603ae0bbaa9b16665fd5",
+      "after_sha256": "411303710a1c5f1d113beab83988030579b28638952fc4926a26ea3ed7958d2a",
+      "current_after_hash_verified": true,
+      "before_hash_reconstructed_in_memory_by_reversing_only_declared_fields": true,
+      "current_file_bytes": 20969
+    },
+    {
+      "path": "data/nations/research/batches/2026-12-11-colville-independent-review.json",
+      "before_sha256": "04587842644ba32ec71c931fcfaba5161f25f4aa81cf8babbe52feffb3ead0a3",
+      "after_sha256": "405771bb78161e1d67c8335307cf31211ef51698138bbc893fd37742f5a24321",
+      "current_after_hash_verified": true,
+      "before_hash_reconstructed_in_memory_by_reversing_only_declared_fields": true,
+      "current_file_bytes": 4085
+    },
+    {
+      "path": "data/nations/research/batches/2026-12-11-qagan-and-ui-independent-review.json",
+      "before_sha256": "1b890892f3888a390bed8cdb857acc04822e1a0b4330329ad8635a50ba614efe",
+      "after_sha256": "1120de9b194557b86f6703530ac9306b5edeae8e0759792fc99e1d7592dd59ac",
+      "current_after_hash_verified": true,
+      "before_hash_reconstructed_in_memory_by_reversing_only_declared_fields": true,
+      "current_file_bytes": 14853
+    },
+    {
+      "path": "data/nations/research/batches/2026-12-11-integration-browser-review.json",
+      "before_sha256": "16d3e6f57ae7ee154a14390425d8ad8b589f99f5a8e143ab277fc729eb66ad4e",
+      "after_sha256": "f8e856066b2d9fff5f48e1ae7d10b9cbd27831b8dd534f99c4463a384b05df25",
+      "current_after_hash_verified": true,
+      "before_hash_reconstructed_in_memory_by_reversing_only_declared_fields": true,
+      "current_file_bytes": 46928
+    }
+  ],
+  "integration_pins": {
+    "record": "data/nations/research/batches/2026-12-11-integration-browser-review.json",
+    "record_sha256": "f8e856066b2d9fff5f48e1ae7d10b9cbd27831b8dd534f99c4463a384b05df25",
+    "current_pins_checked": 39,
+    "all_match": true,
+    "code_and_generated_output_pins_unchanged": true,
+    "scope": "All 39 current integration pins match, including existing code/rendered profiles, directory and Theater outputs. Reversing only declared metadata/pin changes reconstructs the original integration ledger byte-for-byte."
+  },
+  "verification": {
+    "original_full_suite_record": {
+      "path": "data/nations/research/batches/2026-12-11-full-suite.json",
+      "sha256": "4523ba6810bad2348df432d4f7043c444b81f25dbc8a70555ff86c1dd9411f12",
+      "tests": 1104,
+      "failures": 1,
+      "errors": 0,
+      "skipped": 0,
+      "status": "Historical pre-correction result retained; not relabeled as passing."
+    },
+    "independently_executed_read_only_assertion": {
+      "function": "tools/tests/test_nations_directory.py::test_public_source_captures_preserve_measured_bytes_and_hashes",
+      "result": "pass",
+      "method": "Called the unchanged assertion function directly with bytecode disabled; no pytest cache/build/temporary output."
+    },
+    "root_scoped_rerun_report": {
+      "tests_passed": 77,
+      "tests_failed": 0,
+      "source": "Root reports the completed impacted receipt/queue/directory rerun. This independent reviewer did not repeat those 77 tests or claim a new complete-suite run."
+    }
+  },
+  "review_limits": [
+    "This review changes no receipt, source packet, test, code or generated output; only this small independent ledger is written.",
+    "No new full-suite run, publication, live Vercel verification, human review or Nation endorsement is claimed."
+  ],
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

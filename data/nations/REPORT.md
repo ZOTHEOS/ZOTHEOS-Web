@@ -305,3 +305,13 @@ failure has null response status, final URL, body length and body hash; its empt
 is separately identified. No publisher outage, compromise, legal ruling or emergency is inferred.
 No human review, permission or Nation endorsement is claimed. Existing mobile/desktop reading
 navigation, Living Gallery, Paths To Action and Theater output are preserved.
+
+## December 11, 2026: Colville and Qagan Tayagungin
+
+The registry adds the Confederated Tribes of the Colville Reservation and the Qagan Tayagungin Tribe of Sand Point. Their own publications support nine facts, two dated reading layers and six links to public resources. Colville’s History/Archaeology Department dates the original reservation milestone to April 9, 1872, and describes the later move. Its government and language pages describe institutional work. Qagan Tayagungin dates its Environmental Department to 2000 and describes a 2025 collaboration with Unga and Pauloff Harbor Tribes and its 2025 culture camp. These are attributed historical and institutional accounts. Current legal boundaries, program access and outcomes remain open research questions.
+
+The December 11 build contains 516 profiles, 1,551 raw facts and 1,549 visible facts across 652 pages. Two publication holds remain. The educational exports contain 516 cards and 142 histories. Two new exact identity reviews bring the January federal directory to 59 explicit links. That notice still states 575 entities and contains 577 enumerated names. These counts describe source records and reviewed links. Worldwide coverage remains incomplete.
+
+The queue has 1,838 tasks. Three bounded handoffs await review and three new continuations retain work on Colville’s primary history, Qagan’s institutional history and wider Alaska identities. Sand Point is a place, Qagan Tayagungin is the specific Tribal government and APIA is a regional organization. Their source labels keep their own scope. The separate Ute governments and Chiricahua research lanes retain their documented scopes.
+
+The Theater now has 250 records and 35 full films. The Full Films Only control uses the existing viewing filter. The complete Cherokee Nation edition of Waya runs 30 minutes and 8 seconds and appears as a Short Film, consistent with the producer’s classification. Awake links to the filmmakers’ official Watch page while the external viewing edition remains unresolved. The batch records distinguish actual provider metadata, source permissions and pending playback and caption quality.

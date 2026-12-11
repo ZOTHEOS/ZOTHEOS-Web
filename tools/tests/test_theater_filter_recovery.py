@@ -64,6 +64,14 @@ def test_catalogue_keeps_its_single_status_announcement(tmp_path, fictional_cata
 
 def test_static_catalogue_is_unchanged_without_javascript(tmp_path, fictional_catalog):
     d = rendered(tmp_path, fictional_catalog)
+    assert not d.by_id('theaterFullFilms'), 'An excerpt-only collection has no full-film shortcut'
+    fictional_catalog['films'][0]['viewing'] = 'full-film'
+    fictional_catalog['films'][0]['availability'] = 'Complete fictional edition.'
+    d = rendered(tmp_path, fictional_catalog)
+    button, = d.by_id('theaterFullFilms')
+    assert button.tag == 'button' and button.attrs['type'] == 'button'
+    assert 'hidden' in button.attrs and button.attrs['aria-pressed'] == 'false'
+    assert button.attrs['aria-controls'] == 'theaterFilmGrid' and d.by_id('theaterFilmGrid')
     cards = [el for el in d.elements if 'data-theater-film' in el.attrs]
     assert len(cards) == len(fictional_catalog['films']) and not any('hidden' in c.attrs for c in cards)
 

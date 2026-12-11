@@ -1,0 +1,22 @@
+{
+  "exit": 0,
+  "counts": {
+    "tests": 77,
+    "errors": 0,
+    "failures": 0,
+    "skipped": 0
+  },
+  "started_at": "2026-12-11T21:21:50.078193+00:00",
+  "finished_at": "2026-12-11T21:22:04.800433+00:00",
+  "wall_seconds": 14.722239800001262,
+  "xml_sha256": "04f0e2cf0e0b964a0ba532fd5caf2e5e90c2ba6a1fad895bde5aef657b998f14",
+  "method": "All directory, research queue, inventory and steward source acceptance tests, including the exact single earlier failed receipt guard, rerun after the metadata-only correction.",
+  "test_files": [
+    "tools/tests/test_nations_directory.py",
+    "tools/tests/test_nations_research.py",
+    "tools/tests/test_nations_inventories.py",
+    "tools/tests/test_steward_source_acceptance.py"
+  ],
+  "previous_full_suite": "2026-12-11-full-suite.json",
+  "correction": "Two retention notes and related evidence bindings. No runtime code, canonical data, generated output, existing receipt measurements or test logic changed."
+}

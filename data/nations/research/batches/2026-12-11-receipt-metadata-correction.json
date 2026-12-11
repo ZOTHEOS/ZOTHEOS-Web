@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-11T21:21:35.332072+00:00",
+  "scope": "Metadata-only receipt correction after the full suite found the missing local retention note. Two measured public federal receipts gain the same required field. The research snapshot and reviewer bindings are updated to the new file bytes. No code, rendered output, measured source response, source access date, or fact changed.",
+  "failure": "tools/tests/test_nations_directory.py::test_public_source_captures_preserve_measured_bytes_and_hashes",
+  "full_suite_before_metadata_correction": "2026-12-11-full-suite.json",
+  "changes": {
+    "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json": {
+      "before_sha256": "4eac2477022afdd451ca24d11b88f3eab6bd52d740eab4d63bb038ca3429f4d3",
+      "after_sha256": "af847e5fc0beebc1342f9496eb746b35ce3da06c939823420ebb8a3cf3848259",
+      "body_bytes_before_and_after": 27547,
+      "measured_source_body_sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+      "attempt_started_at": "2026-12-11T20:57:53.914074+00:00",
+      "retrieved_at": "2026-12-11T20:57:54.186347+00:00"
+    },
+    "data/nations/research/receipts/2026-12-11-federal-robots.receipt.json": {
+      "before_sha256": "6a63b079cb43f7b5c62fdade8e5c2b41ac30572a35db372a615628d73a65be33",
+      "after_sha256": "104de4ee3139a2a8feaecf9c28ee3e2ed71c631f94affd8c0612cd61e0543f2b",
+      "body_bytes_before_and_after": 5092,
+      "measured_source_body_sha256": "44c5698f1245cef059b8722b6108a87a128c61dbf4c25fbe11402952b805309c",
+      "attempt_started_at": "2026-12-11T20:57:50.423663+00:00",
+      "retrieved_at": "2026-12-11T20:57:50.712601+00:00"
+    },
+    "data/nations/research/batches/2026-12-11-qagan-own-history.json": {
+      "before_sha256": "848e0a1f28da75e0862681c9227d404d9c9bedba1332603ae0bbaa9b16665fd5",
+      "after_sha256": "411303710a1c5f1d113beab83988030579b28638952fc4926a26ea3ed7958d2a"
+    },
+    "data/nations/research/batches/2026-12-11-colville-independent-review.json": {
+      "before_sha256": "04587842644ba32ec71c931fcfaba5161f25f4aa81cf8babbe52feffb3ead0a3",
+      "after_sha256": "405771bb78161e1d67c8335307cf31211ef51698138bbc893fd37742f5a24321"
+    },
+    "data/nations/research/batches/2026-12-11-qagan-and-ui-independent-review.json": {
+      "before_sha256": "1b890892f3888a390bed8cdb857acc04822e1a0b4330329ad8635a50ba614efe",
+      "after_sha256": "1120de9b194557b86f6703530ac9306b5edeae8e0759792fc99e1d7592dd59ac"
+    },
+    "data/nations/research/batches/2026-12-11-integration-browser-review.json": {
+      "before_sha256": "16d3e6f57ae7ee154a14390425d8ad8b589f99f5a8e143ab277fc729eb66ad4e",
+      "after_sha256": "f8e856066b2d9fff5f48e1ae7d10b9cbd27831b8dd534f99c4463a384b05df25"
+    }
+  },
+  "human_review_claimed": false
+}

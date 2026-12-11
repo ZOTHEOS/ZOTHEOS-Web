@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "completed_at": "2026-12-11T21:10:17.990992+00:00",
+  "verified_and_removed": {
+    "measured_source_bodies": 42,
+    "owned_helpers": 6,
+    "duplicate_receipts": 26,
+    "focused_test_artifacts": 8
+  },
+  "retained_source_body_bytes": 10082355,
+  "removed_local_links": 4,
+  "removed_directories": 17,
+  "method": "Each exact owned untracked temporary source body was verified against its individual receipt before deletion. Every resolved file stayed within an explicit repository scratch directory. No capture contents were committed. Sanitized public receipts preserve response clocks and hashes."
+}
