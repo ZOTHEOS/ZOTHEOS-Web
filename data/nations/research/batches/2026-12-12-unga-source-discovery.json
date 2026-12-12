@@ -1,0 +1,69 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-12T20:20:15.775798+00:00",
+  "checked": "2026-12-12",
+  "status": "bounded-discovery-unresolved; no Unga profile proposed",
+  "government_name_as_federal_snapshot": "Native Village of Unga",
+  "directory_id": "us-fed-f1800e91ea55",
+  "source_inventory_task": "followup-apia-wider-typed-inventories-2026-12-11",
+  "historical_bia_object_id": 154,
+  "historical_bia_website": null,
+  "search_discovery": {
+    "method": "Web search result metadata only; source bodies/date not established from snippets",
+    "queries": [
+      "\"Native Village of Unga\" official website tribe",
+      "\"Unga Tribe\" official website"
+    ],
+    "queried_on": "2026-12-12",
+    "precise_query_time_not_retained": true,
+    "leads": [
+      {
+        "url": "https://dec.alaska.gov/media/6328/awa-acp.pdf",
+        "publisher_as_indexed": "Alaska Department of Environmental Conservation",
+        "website_lead_as_indexed": "www.ungatribe.org",
+        "source_document_date": null,
+        "scope": "Search index showed a named directory row, but actual document date/contents were not fetched after robots denial. Not an approved own-site identity finding."
+      },
+      {
+        "url": "https://www.narf.org/nill/tribes/native_unga.html",
+        "publisher_as_indexed": "Native American Rights Fund / National Indian Law Library",
+        "scope": "Search result points to APIA’s Unga page. No new own-government site or preferred alias verified; listing body was not fetched."
+      }
+    ]
+  },
+  "attempts": [
+    {
+      "record": "data/nations/research/receipts/2026-12-12-unga-discovery-dec-robots.receipt.json",
+      "url": "https://dec.alaska.gov/robots.txt",
+      "attempt_started_at": "2026-12-12T20:12:17.573633+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+      "final_url": "https://dec.alaska.gov/robots.txt",
+      "http_status": 403,
+      "content_type": "text/html;charset=utf-8",
+      "retrieved_at": "2026-12-12T20:12:17.886536+00:00",
+      "body_bytes": 770,
+      "sha256": "f641e5306e63ce7d10387f9d0a106e5460149e7f71d4b4c06841c1524e5e2511",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1212/dec.alaska.gov-robots.body.txt",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-12-unga-discovery-own-robots.failure.json",
+      "url": "https://www.ungatribe.org/robots.txt",
+      "attempt_started_at": "2026-12-12T20:12:36.781214+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+      "recorded_at": "2026-12-12T20:12:36.988498+00:00",
+      "error_type": "URLError",
+      "error": "<urlopen error [Errno 11001] getaddrinfo failed>",
+      "scope": "Actual transport/capture failure; unknown response status, body length and hash are not invented."
+    }
+  ],
+  "restraint": "DEC robots returned a 403 automated challenge; no PDF, challenge scripts, alternative reader or bypass was attempted. The exact www.ungatribe.org robots request failed DNS before an HTTP response. Apex host was not attempted; no conclusion about domain registration, all possible sites, government existence or Indigenous identity is made.",
+  "disposition": "Preserve the missing Unga own-source identity/history gap. Pivot to the BIA-linked Agdaagux own site for this one substantive government draft.",
+  "capture_retention": "The denied DEC response remains temporary local review bytes only and may contain anonymous challenge state; none of that state/body is exported. DNS failure has no invented response hash/status/body.",
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

@@ -314,9 +314,8 @@ def render(data):
         return (film.get('year_scope') or '').strip()
 
     def year_text(film):
-        if not film.get('year'):
-            return ''
-        return str(film['year']) + (' premiere' if 'premiere' in year_scope(film).lower() else '')
+        # The notes can describe several editions, or explain that a premiere date is unknown.
+        return str(film['year']) if film.get('year') else ''
 
     def shown_title(film):
         return langs[film['id']]['original'] if film['id'] in langs else film['title']

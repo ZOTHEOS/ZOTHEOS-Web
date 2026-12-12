@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-12",
+  "prepared_at": "2026-12-12T20:20:15.775798+00:00",
+  "status": "candidate-for-independent-review",
+  "review_kind": "AI-assisted one-government own-source identity, undated public programs and respect/context proposal",
+  "source_id": "agdaagux-own-site-2026-12-12",
+  "claimed_tasks": [
+    "profile-us-fed-71dbc160501a",
+    "followup-apia-wider-typed-inventories-2026-12-11"
+  ],
+  "directory_id": "us-fed-71dbc160501a",
+  "registry_id": "agdaagux-tribe-king-cove-us-ak",
+  "preferred_name": "Agdaagux Tribe of King Cove",
+  "identity_unit": "specific_tribal_government",
+  "candidate_profile_count": 1,
+  "candidate_fact_count": 4,
+  "files": {
+    "raw": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.raw.json",
+    "verify": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.verify.json",
+    "respect": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.respect.json",
+    "context": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.context.json"
+  },
+  "identity_receipt": "data/nations/research/receipts/2026-12-12-agdaagux-identity.json",
+  "raw_sha256": "c6df4bc8a429e8561cef70b60a030c049e1ca0290e01ef514ef5611852716a61",
+  "fact_ids": [
+    "agdaagux-tribe-king-cove-us-ak-6d931d59",
+    "agdaagux-tribe-king-cove-us-ak-89a98553",
+    "agdaagux-tribe-king-cove-us-ak-65949a2e",
+    "agdaagux-tribe-king-cove-us-ak-b4fa9bf3"
+  ],
+  "fact_limits": {
+    "chars": [
+      129,
+      105,
+      99,
+      107
+    ],
+    "anchor_words": [
+      6,
+      7,
+      9,
+      8
+    ],
+    "cumulative_quoted_anchor_words_per_page": {
+      "https://agdaagux.com/igap": 22,
+      "https://agdaagux.com/scholarship-opportunities": 8
+    }
+  },
+  "receipts": [
+    {
+      "record": "data/nations/research/receipts/2026-12-12-agdaagux-own-robots.receipt.json",
+      "url": "https://agdaagux.com/robots.txt",
+      "attempt_started_at": "2026-12-12T20:13:32.349193+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+      "final_url": "https://agdaagux.com/robots.txt",
+      "http_status": 200,
+      "content_type": "text/plain; charset=utf-8",
+      "retrieved_at": "2026-12-12T20:13:32.661441+00:00",
+      "body_bytes": 55,
+      "sha256": "0891d1e5b49f9bbfca11cc1955234183ff4f134f11ce64542080f03aad2722bf",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1212/agdaagux.com-robots.body.txt",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-12-agdaagux-home.receipt.json",
+      "url": "https://agdaagux.com/",
+      "attempt_started_at": "2026-12-12T20:13:50.371422+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+      "final_url": "https://agdaagux.com/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "retrieved_at": "2026-12-12T20:13:50.732940+00:00",
+      "body_bytes": 169020,
+      "sha256": "df64931246673602da855d6907c9fabbfabf54de369b40904e88455fb5bff4fa",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1212/home.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-12-agdaagux-igap.receipt.json",
+      "url": "https://agdaagux.com/igap",
+      "attempt_started_at": "2026-12-12T20:14:28.552018+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+      "final_url": "https://agdaagux.com/igap",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "retrieved_at": "2026-12-12T20:14:28.989609+00:00",
+      "body_bytes": 147190,
+      "sha256": "1abaa4505068ed745c41641116493b72e21194b68e21b91e4ba2424d7398786c",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1212/igap.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-12-agdaagux-scholarships.receipt.json",
+      "url": "https://agdaagux.com/scholarship-opportunities",
+      "attempt_started_at": "2026-12-12T20:15:15.786472+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+      "final_url": "https://agdaagux.com/scholarship-opportunities",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "retrieved_at": "2026-12-12T20:15:16.187314+00:00",
+      "body_bytes": 141630,
+      "sha256": "e736a0846b740f14b9304a317db53f67e792d7fd9b9eef0a2a252eae77f7106b",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1212/scholarships.body.html",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-12-agdaagux-child-care.receipt.json",
+      "url": "https://agdaagux.com/child-care",
+      "attempt_started_at": "2026-12-12T20:15:42.931142+00:00",
+      "retrieval_method": "http",
+      "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+      "final_url": "https://agdaagux.com/child-care",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "retrieved_at": "2026-12-12T20:15:43.412611+00:00",
+      "body_bytes": 139796,
+      "sha256": "cc9fac7188fc8dfe562ffde19c60d9608dee5994d42efc64a5f53a111ac2166d",
+      "local_capture_at_review": {
+        "filename": "steward-local-apia-1212/child-care.body.html",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "historical_federal_receipt": {
+    "record": "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+    "attempt_started_at": "2026-12-11T20:57:53.914074+00:00",
+    "retrieved_at": "2026-12-11T20:57:54.186347+00:00",
+    "retrieval_method": "http",
+    "final_url": "https://www.govinfo.gov/content/pkg/FR-2026-01-30/html/2026-01899.htm",
+    "http_status": 200,
+    "body_bytes": 27547,
+    "sha256": "bc6974ce2bc56c49f9930f382411c87a2f049e9a923a2164d972467e0a97e274",
+    "content_type": "text/html",
+    "local_capture_at_review": {
+      "filename": "steward-local-federal-1211/notice.body.html",
+      "publicly_retained": false
+    },
+    "capture_retention": "Full response bytes were retained as a temporary local review capture, verified against the measured receipt, then removed. The public record retains the measured metadata and response hash."
+  },
+  "historical_federal_scope": "December 11 actual read clock remains unchanged. No December 12 federal body read, fresh recognition determination or invented legal event.",
+  "historical_bia_source": {
+    "path": "us-bia-directory.json",
+    "retrieved_at": "2026-10-12T07:36:00.028011+00:00",
+    "body_bytes": 181580,
+    "sha256": "153b61f401d8e441dabb314941b0dd9bbb08fadfeb8d013ab32da4e7b599280f",
+    "tribefullname": "Agdaagux Tribe of King Cove",
+    "website": "https://agdaagux.com/",
+    "tribealternatename_as_recorded": "King Cove",
+    "alternate_name_imported_as_alias": false
+  },
+  "canonical_duplicate_and_hold_check": {
+    "existing_profiles": 516,
+    "canonical_or_raw_identity_matches": [],
+    "profile_hold_matches": [],
+    "scope": "Name/ID/host checked in canonical and raw sources, both override files and publication holds before this proposal. No held profile restoration."
+  },
+  "crawl_policy": {
+    "user_agent": "ZOTHEOSResearch/1.0 (+https://zotheos.org)",
+    "robots_read_first": true,
+    "requested_own_paths_permitted_for_research_agent_and_ChatGPT_User": true,
+    "applicable_longer_delay": null,
+    "minimum_configured_completion_to_next_start_seconds": 3.5,
+    "actual_completion_to_next_start_checks": [
+      {
+        "previous_completed_at": "2026-12-12T20:13:32.661441+00:00",
+        "next_attempt_started_at": "2026-12-12T20:13:50.371422+00:00",
+        "seconds": 17.709981
+      },
+      {
+        "previous_completed_at": "2026-12-12T20:13:50.732940+00:00",
+        "next_attempt_started_at": "2026-12-12T20:14:28.552018+00:00",
+        "seconds": 37.819078
+      },
+      {
+        "previous_completed_at": "2026-12-12T20:14:28.989609+00:00",
+        "next_attempt_started_at": "2026-12-12T20:15:15.786472+00:00",
+        "seconds": 46.796863
+      },
+      {
+        "previous_completed_at": "2026-12-12T20:15:16.187314+00:00",
+        "next_attempt_started_at": "2026-12-12T20:15:42.931142+00:00",
+        "seconds": 26.743828
+      }
+    ],
+    "minimum_observed_seconds": 17.709981,
+    "transport": "Default verified HTTPS, redirects disabled, only reviewed hosts permitted; no retries, denials or cross-origin redirects in the five Agdaagux captures.",
+    "policy_scope": "Homepage copyright is all rights reserved. No separate publisher reuse policy link was found. Google privacy/terms links explicitly relate to the unused reCAPTCHA contact form; no Google destination or script was requested and no service policy is treated as Tribal permission."
+  },
+  "context_links": [
+    {
+      "path": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.context.json",
+      "nation": "agdaagux-tribe-king-cove-us-ak",
+      "reading_id": "environmental-work-and-youth-learning",
+      "fact_ids": [
+        "agdaagux-tribe-king-cove-us-ak-6d931d59",
+        "agdaagux-tribe-king-cove-us-ak-89a98553",
+        "agdaagux-tribe-king-cove-us-ak-65949a2e"
+      ],
+      "source_urls": [
+        "https://agdaagux.com/igap",
+        "https://agdaagux.com/scholarship-opportunities"
+      ],
+      "public_note_count": 1,
+      "official_resource_count": 2,
+      "scope": "One explicitly undated program-reading layer, no fabricated dated history. Root owns any narrow context cap and exact allowlist append."
+    }
+  ],
+  "source_limits": [
+    "The own program pages do not establish dependable publication dates or institutional origins. Every as_of is null. Copyright year, council seat labels and application-cycle filenames are not origin/recognition/event dates. Deeper own-source history remains a followup.",
+    "Environmental, youth-learning and clean-up descriptions are attributed institutional topics, not proof of current funding, present monitoring results, safe shellfish, educational effectiveness, completed cleanups, current events or open volunteer/job opportunities.",
+    "The education page’s deadlines, residency conditions and 2026/2027 application labels are not imported as eligibility advice, available funding, current application validity or award outcomes. No scholarship application or PDF was fetched.",
+    "The Child Care page was read but is chiefly application/timesheet/payout-schedule labels; it is excluded from facts and context rather than padded into a claim. No form or attachment was opened.",
+    "Current council names, seat/term details, all contact/address/office-hour data, household/personal records and financial assistance details are excluded. No forms submitted, people contacted, media downloaded, lessons/voices copied or protected cultural material used.",
+    "APIA, its Agdaagux Tribal label, the King Cove place card/municipality, the specific government, corporations and broader peoples remain distinct. This one case does not complete the regional or wider Alaska inventory.",
+    "Unga source discovery remains unresolved after actual DEC robots denial and exact www-host DNS failure; its gap is retained in a separate discovery ledger, not silently skipped or treated as evidence against government/Indigenous identity."
+  ],
+  "unga_discovery_ledger": "data/nations/research/batches/2026-12-12-unga-source-discovery.json",
+  "capture_retention": "Full new own-site and denied discovery responses remain temporary local review files only. Public artifacts retain exact metadata, short anchors, original summaries and one fact-linked reading layer; historical federal body remains removed with its original measured receipt.",
+  "snapshot_pins": [
+    {
+      "path": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.raw.json",
+      "body_bytes": 2479,
+      "sha256": "c6df4bc8a429e8561cef70b60a030c049e1ca0290e01ef514ef5611852716a61"
+    },
+    {
+      "path": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.verify.json",
+      "body_bytes": 3012,
+      "sha256": "83aa15973f8e9776dea3881e6d0973f2a45343110f38c7db88bda6db4a390730"
+    },
+    {
+      "path": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.respect.json",
+      "body_bytes": 2981,
+      "sha256": "c41a95e5c4c6f5a2fa7252e9da446336f4b0863d2d197ed60c3b179a779ba2a6"
+    },
+    {
+      "path": "data/nations/sources/us-agdaagux-own-programs-2026-12-12.context.json",
+      "body_bytes": 3243,
+      "sha256": "d472e4b72d5cf71183d69771b387a27748e77d80190f4e858e11d0473c7cd5ee"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-agdaagux-identity.json",
+      "body_bytes": 4477,
+      "sha256": "9a4fece02a8f682a1578ee32321d94205263d865fafdec20bd6403d9d90893f5"
+    },
+    {
+      "path": "data/nations/research/batches/2026-12-12-unga-source-discovery.json",
+      "body_bytes": 3994,
+      "sha256": "38ec4b70448cc7088e73199b92c25c6a980a20d33203cd989592b98e25dc10b9"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-agdaagux-own-robots.receipt.json",
+      "body_bytes": 727,
+      "sha256": "15ad0e8910c1ddcc4c820030ecb3868bddc68f07d6a06e3caaa79615a64ae33c"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-agdaagux-home.receipt.json",
+      "body_bytes": 695,
+      "sha256": "8363d33c4942d92e0d506965c24c5e1688297ccad1f7f0a04ac943fbb211ba5d"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-agdaagux-igap.receipt.json",
+      "body_bytes": 703,
+      "sha256": "56a5b418e1628b7fb6181181ec40bab6dbc108a6f0f8df16ee2bb007672b118d"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-agdaagux-scholarships.receipt.json",
+      "body_bytes": 753,
+      "sha256": "162405cebef6a23d1ddc52e3cd770d7a69d97bdce9109c1dbba1654bd0d6049e"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-agdaagux-child-care.receipt.json",
+      "body_bytes": 721,
+      "sha256": "73277b9a196654e02fd029c098cad081e74e8b75f76576d5e7fabed42a5a9c70"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-unga-discovery-dec-robots.receipt.json",
+      "body_bytes": 732,
+      "sha256": "25f6b6d42b8746fc17836c9b09f2d10773a22a0d4cbc22190feb344aeae200f5"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-unga-discovery-own-robots.failure.json",
+      "body_bytes": 576,
+      "sha256": "1dd3fcbe88c29914addc074f7a5dc94e7e8718e23117f592eca6a0d9f6eafc19"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-11-federal-notice.receipt.json",
+      "body_bytes": 820,
+      "sha256": "af847e5fc0beebc1342f9496eb746b35ce3da06c939823420ebb8a3cf3848259"
+    }
+  ],
+  "human_review_claimed": false,
+  "nation_approval_claimed": false,
+  "pending": [
+    "Independent identity/source/respect/context review of actual new retained bodies and exact proposed bytes.",
+    "Root-owned canonical, directory, queue, context and publication gates.",
+    "Separate deeper historical sourcing, current program/access checks and remaining APIA/Unga/wider Alaska identities; no complete-coverage claim."
+  ]
+}

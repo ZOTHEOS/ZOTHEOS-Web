@@ -16,7 +16,8 @@ def edition_catalog(fictional_catalog):
     first = fictional_catalog['films'][0]
     first.update(title='Fictional Broadcast', year=2016, youtube_id=None,
                  viewing='official-page',
-                 year_scope='Original broadcast February 16, 2016; selected upload March 12, 2023.')
+                 year_scope='Original broadcast February 16, 2016. A premiere date is unverified. '
+                            'Selected upload March 12, 2023.')
     unknown = copy.deepcopy(first)
     unknown.update(id='fixture-unknown', title='Fictional Unresolved Year', year=None,
                    year_scope='Original year unresolved; selected upload in 2024. '
@@ -48,6 +49,7 @@ def test_release_notes_are_literal_and_missing_notes_have_no_card_label(tmp_path
     assert 'hidden' not in row.attrs
     for film in edition_catalog['films']:
         card, = dom.by_id('film-' + film['id'])
+        assert card.attrs.get('data-year') == (str(film['year']) if film['year'] else None)
         notes = [el for el in card.descendants()
                  if 'th-film-year-scope' in el.attrs.get('class', '').split()]
         if film.get('year_scope', '') and film['year_scope'].strip():
@@ -129,6 +131,8 @@ def test_selected_notes_follow_story_and_clear_on_absence(tmp_path, edition_cata
             if film['year'] is None:
                 assert page.locator('#theaterYearRow').is_hidden()
                 assert row.is_visible(), 'An unresolved year still has meaningful edition context'
+            else:
+                assert page.locator('#theaterYear').text_content() == str(film['year'])
             assert page.evaluate('document.documentElement.scrollWidth <= innerWidth')
         assert page.evaluate('window.editionInjected === undefined')
         assert not page.evaluate('window.editionCspViolation || null')

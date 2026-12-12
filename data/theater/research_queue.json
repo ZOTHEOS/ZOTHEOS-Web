@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "scope": "Worldwide growing collection with Indigenous voices first. Inclusive geography, current availability and deeper source context remain ongoing; no complete-coverage claim.",
   "items": [
     {
@@ -648,7 +648,7 @@
     {
       "id": "awake-standing-rock-official-page-2026-12-11",
       "title": "Awake, A Dream From Standing Rock",
-      "status": "source-reviewed-official-page-candidate",
+      "status": "published-verified",
       "checked": "2026-12-11",
       "source_urls": [
         "https://www.awakethefilm.org/",
@@ -658,12 +658,18 @@
       "batch": "research/batches/2026-12-11-awake.json",
       "independent_review": "research/batches/2026-12-11-awake-independent-review.json",
       "reason": "Own Watch page and filmmaker listing support an official destination and the 2017, 89-minute feature listing. External viewing cut and current playback remain unresolved.",
-      "next": "Keep the uncorroborated YouTube upload and unresolved Vimeo automated-use scope on hold. Seek verified rights-holder edition access before a full-film upgrade."
+      "next": "Keep the uncorroborated YouTube upload and unresolved Vimeo automated-use scope on hold. Seek verified rights-holder edition access before a full-film upgrade.",
+      "publication": {
+        "pull_request": "https://github.com/ZOTHEOS/ZOTHEOS-Web/pull/67",
+        "merge_commit": "8b55a271a6b138ebd3a300cb13085acc07bb76ef",
+        "verified_at": "2026-12-11T21:24:57.003490+00:00",
+        "scope": "Verified the live Theater and published website bytes/headers in 25 production resources. External player playback, access and caption quality remain separately unverified."
+      }
     },
     {
       "id": "waya-complete-short-edition-2026-12-11",
       "title": "ᏩᏯ Waya, Saving Our Red Grandfather",
-      "status": "source-reviewed-complete-short-candidate",
+      "status": "published-verified",
       "checked": "2026-12-11",
       "source_urls": [
         "https://cherokee.film/our-story/news/press-releases/cherokee-nation-us-fish-wildlife-service-premiere-red-wolf-documentary/",
@@ -676,7 +682,13 @@
       "batch": "research/batches/2026-12-11-waya.json",
       "independent_review": "research/batches/2026-12-11-waya-independent-review.json",
       "reason": "Complete official 1,808-second Cherokee Nation upload. Producer’s short category retained, with Play-first and sourced automatic English caption metadata.",
-      "next": "Verify generated and live page. Actual playback, captions quality/timing and access remain separate review tasks."
+      "next": "Actual playback, caption quality and per-viewer access remain separate review tasks.",
+      "publication": {
+        "pull_request": "https://github.com/ZOTHEOS/ZOTHEOS-Web/pull/67",
+        "merge_commit": "8b55a271a6b138ebd3a300cb13085acc07bb76ef",
+        "verified_at": "2026-12-11T21:24:57.003490+00:00",
+        "scope": "Verified the live Theater and published website bytes/headers in 25 production resources. External player playback, access and caption quality remain separately unverified."
+      }
     },
     {
       "id": "reconnection-ct-public-source-lead-2026-12-11",
@@ -691,6 +703,40 @@
       "batch": "research/batches/2026-12-11-reconnection-deferred.json",
       "reason": "Three source/robots responses were already fetched when root selected the directly Nation-owned Waya lane. No further publisher context, terms, player, captions, thumbnail or rights review was completed; no new viewing claim or full-film count is proposed.",
       "next": "When resumed, review current publisher format and exact access conditions using permissible own sources. No film record yet."
+    },
+    {
+      "id": "tribal-waters-source-use-hold-2026-12-12",
+      "title": "Tribal Waters",
+      "status": "needs-source-policy-review-no-catalogue-candidate",
+      "checked": "2026-12-12",
+      "source_urls": [
+        "https://www.patagonia.com/terms-of-use.html",
+        "https://www.tetongravity.com/terms-of-use/"
+      ],
+      "batch": "research/batches/2026-12-12-tribal-waters-policy-hold.json",
+      "reason": "Source terms halted collection on one producer origin and require scope reconciliation on the other. Independently observed provider metadata identifies an upload, with whole edition, rights, availability and caption quality unresolved.",
+      "next": "Use a separately permissible rights-holder source or resolve source-use scope before collecting more. Verify the exact complete edition and playback conditions independently. No public film record yet."
+    },
+    {
+      "id": "sacred-land-full-film-discovery-2026-12-12",
+      "title": "Sacred Land Film Project full-documentary leads",
+      "status": "bounded-source-lead-deferred",
+      "checked": "2026-12-12",
+      "source_urls": [
+        "https://sacredland.org/robots.txt"
+      ],
+      "batch": "research/batches/2026-12-12-tribal-waters-policy-hold.json",
+      "reason": "One robots response was checked. No exact title page, complete viewing edition, reuse conditions, caption state or provider access was reviewed.",
+      "next": "Select a distinct complete documentary from an authorized publisher and verify permitted access. Preserve the existing Vimeo scope hold."
+    },
+    {
+      "id": "published-edition-note-visibility-2026-12-12",
+      "title": "Edition-specific runtimes in Theater release notes",
+      "status": "existing-metadata-visibility-follow-up",
+      "checked": "2026-12-12",
+      "source_urls": [],
+      "reason": "Independent renderer review found legacy release_note text in two catalogued records, Yanuni and Dawnland. Their visible year_scope labels and edition runtimes remain intact. This is an internal presentation question.",
+      "next": "Review the previously recorded exact edition evidence and decide whether each longer note belongs in the visible Release And Edition Notes. Preserve trailer versus full-film runtimes and their verification clocks."
     }
   ]
 }

@@ -13006,9 +13006,10 @@
       "region": "alaska-hawaii-pacific-us",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
-        "us-fr-2026"
+        "us-fr-2026",
+        "agdaagux-own-site-2026-12-12"
       ],
       "review": {
         "identity": "pending",
@@ -13024,9 +13025,31 @@
         ],
         "signals": []
       },
-      "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "receipts": [
+        {
+          "url": "https://agdaagux.com/",
+          "attempt_started_at": "2026-12-12T20:13:50.371422+00:00",
+          "retrieval_method": "http",
+          "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+          "final_url": "https://agdaagux.com/",
+          "http_status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "retrieved_at": "2026-12-12T20:13:50.732940+00:00",
+          "body_bytes": 169020,
+          "sha256": "df64931246673602da855d6907c9fabbfabf54de369b40904e88455fb5bff4fa",
+          "local_capture_at_review": {
+            "filename": "steward-local-apia-1212/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "agdaagux-own-site-2026-12-12",
+          "evidence_receipt": "receipts/2026-12-12-agdaagux-home.receipt.json",
+          "receipt_id": "r-21230c41d4d70b8d"
+        }
+      ],
+      "updated_at": "2026-12-12T20:20:47.434214+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Four undated programs facts, one reading layer and two source links from the Tribe’s own site. Separate identity review supports one exact federal crosswalk. Dated history, present availability and legal authority remain unresolved."
     },
     {
       "task_id": "profile-us-fed-188403e4646e",
@@ -18259,7 +18282,7 @@
       "region": "alaska-hawaii-pacific-us",
       "priority": 30,
       "priority_reason": "systematic_directory_expansion",
-      "status": "pending",
+      "status": "blocked",
       "allowed_source_ids": [
         "us-fr-2026"
       ],
@@ -18278,8 +18301,10 @@
         "signals": []
       },
       "receipts": [],
-      "updated_at": null,
-      "next_attempt_after": null
+      "updated_at": "2026-12-12T20:15:46.430323+00:00",
+      "next_attempt_after": "2026-12-13T20:15:46.430323+00:00",
+      "lease_until": null,
+      "note": "December 12 exact discovery stopped at an Alaska DEC robots HTTP 403 and a separate DNS failure for the historical Unga website lead. No directory PDF or own page was read, and no outage or identity finding was inferred. See 2026-12-12-unga-discovery-dec-robots.receipt.json and 2026-12-12-unga-discovery-own-robots.failure.json. Seek a different permissible public Unga-authored account or explicit official link before treating either lead as current."
     },
     {
       "task_id": "profile-us-fed-8769b9790cd2",
@@ -65063,10 +65088,11 @@
       "region": "us-inclusion-special-scopes",
       "priority": 94,
       "priority_reason": "owner_priority_inclusive_us_coverage",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
         "tataviam-own-site-2026-11-24",
-        "muwekma-own-site-2026-12-09"
+        "muwekma-own-site-2026-12-09",
+        "ohlone-land-conservancy-discovery-2026-12-12"
       ],
       "review": {
         "identity": "pending",
@@ -65077,11 +65103,22 @@
         "status": "unassessed",
         "signals": []
       },
-      "receipts": [],
-      "updated_at": "2026-12-09T19:50:58.226215+00:00",
+      "receipts": [
+        {
+          "url": "https://www.ohloneland.org/about",
+          "retrieved_at": "2026-12-12T20:11:53.503993+00:00",
+          "retrieval_method": "http",
+          "http_status": 200,
+          "sha256": "7b72ca418a57a632564e7793757768fbc05f8eb179180ede96db472a547ac729",
+          "source_id": "ohlone-land-conservancy-discovery-2026-12-12",
+          "evidence_receipt": "receipts/2026-12-12-ohlone-org-about.receipt.json",
+          "receipt_id": "r-a2878253b95ada82"
+        }
+      ],
+      "updated_at": "2026-12-12T20:15:46.233609+00:00",
       "next_attempt_after": null,
       "lease_until": null,
-      "note": "Tataviam and Muwekma are bounded own-source cases, not a complete inventory. Continue distinct Tribes/communities/organizations with their own names and sources, including other Ohlone communities/partners; do not infer identity from government lists, similar names, shared language or institutional affiliation. Muwekma institutional2002/2004events and virtualtour collaboration do not establish legal status, currentprogramaccess or outcomes; fullerhistory needs separate permissibleprimary review."
+      "note": "The mak-warép Ohlone Land Conservancy’s site describes its own mandate and attributes Ohlone Indian Tribe roles. The direct Tribe publisher, relationship and representative mandate remain unresolved. No profile, official URL or recognition finding was assigned. One separate direct-source task and a wider continuation remain pending. See batches/2026-12-12-ohlone-identity-source-gap.json."
     },
     {
       "task_id": "followup-chehalis-primary-history-current-institutions",
@@ -65189,12 +65226,13 @@
       "region": "us-inclusion-special-scopes",
       "priority": 94,
       "priority_reason": "owner_priority_inclusive_us_coverage",
-      "status": "pending",
+      "status": "needs_review",
       "allowed_source_ids": [
         "apia-own-institutions-2026-11-30",
         "alaska-afn-own-institutions-2026-11-23b",
         "us-fr-2026",
-        "qagan-tayagungin-own-site-2026-12-11"
+        "qagan-tayagungin-own-site-2026-12-11",
+        "agdaagux-own-site-2026-12-12"
       ],
       "review": {
         "identity": "pending",
@@ -65205,11 +65243,31 @@
         "status": "unassessed",
         "signals": []
       },
-      "receipts": [],
-      "updated_at": "2026-12-11T21:08:04.172275+00:00",
+      "receipts": [
+        {
+          "url": "https://agdaagux.com/",
+          "attempt_started_at": "2026-12-12T20:13:50.371422+00:00",
+          "retrieval_method": "http",
+          "capture_retention": "Exact response bodies remain temporary local review captures only; publication retains measured metadata and bounded discovery notes, not full sources.",
+          "final_url": "https://agdaagux.com/",
+          "http_status": 200,
+          "content_type": "text/html;charset=utf-8",
+          "retrieved_at": "2026-12-12T20:13:50.732940+00:00",
+          "body_bytes": 169020,
+          "sha256": "df64931246673602da855d6907c9fabbfabf54de369b40904e88455fb5bff4fa",
+          "local_capture_at_review": {
+            "filename": "steward-local-apia-1212/home.body.html",
+            "publicly_retained": false
+          },
+          "source_id": "agdaagux-own-site-2026-12-12",
+          "evidence_receipt": "receipts/2026-12-12-agdaagux-home.receipt.json",
+          "receipt_id": "r-21230c41d4d70b8d"
+        }
+      ],
+      "updated_at": "2026-12-12T20:20:47.531571+00:00",
       "next_attempt_after": null,
       "lease_until": null,
-      "note": "One Qagan government profile is linked. Distinguish other APIA government labels, place cards, villages, peoples and organizations with permissible own sources. Sand Point, Qagan and neighboring governments remain separate units. Preserve wider Alaska gaps."
+      "note": "The Agdaagux page supports one exact government case. The Unga own-source lead remains unresolved after separate transport/policy discovery failures. Wider Alaska coverage remains pending under a dated continuation."
     },
     {
       "task_id": "followup-qagan-dated-programs-and-institutional-history",
@@ -65241,6 +65299,136 @@
       "next_attempt_after": null,
       "lease_until": null,
       "note": "Separate the attributed 2000 department milestone, 2025 collaboration and held camp from government origin, present program access, population or jurisdiction. Seek additional own-source history and actual project results with explicit evidence."
+    },
+    {
+      "task_id": "followup-ohlone-indian-tribe-direct-source-2026-12-12",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "Find a direct public source for the Ohlone Indian Tribe",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "tataviam-own-site-2026-11-24",
+        "muwekma-own-site-2026-12-09",
+        "ohlone-land-conservancy-discovery-2026-12-12"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": null,
+      "next_attempt_after": null,
+      "note": "The conservancy credits roles in the Tribe and publishes its own institutional account. Locate clearly Tribe-authored governance or history or explicit designation of a publication. Keep the Ohlone Indian Tribe, the conservancy, Muwekma and other Ohlone communities distinct. Verify any similarly named organization independently. No recognition status or official website inferred."
+    },
+    {
+      "task_id": "followup-us-outside-recognition-typed-sources-2026-12-12",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "Continue own-source communities beyond recognition inventories",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "tataviam-own-site-2026-11-24",
+        "muwekma-own-site-2026-12-09",
+        "ohlone-land-conservancy-discovery-2026-12-12"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": null,
+      "next_attempt_after": null,
+      "note": "Tataviam and Muwekma are bounded own-source cases. Continue distinct communities, Tribes and organizations from public publications in their own names. The Ohlone Indian Tribe direct-source task is separately tracked. Shared place, language, project or publisher does not establish common government or representation."
+    },
+    {
+      "task_id": "followup-agdaagux-dated-institutional-history-2026-12-12",
+      "task_type": "historical_context",
+      "entity_id": null,
+      "subject": "Agdaagux Tribe of King Cove dated institutional history and projects",
+      "entity_type": "research_subject",
+      "countries": [
+        "US"
+      ],
+      "region": "alaska-hawaii-pacific-us",
+      "priority": 90,
+      "priority_reason": "source_chronology_current_authority_and_coverage_gaps",
+      "status": "pending",
+      "allowed_source_ids": [
+        "agdaagux-own-site-2026-12-12"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-12T20:20:47.318597+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Locate a Tribe-authored dated history or project report. Keep the Tribe, the municipality, local corporations and other Tribal governments distinct. Review milestone dates, current availability and any reported results separately."
+    },
+    {
+      "task_id": "followup-apia-wider-typed-inventories-2026-12-12",
+      "task_type": "source_inventory",
+      "entity_id": null,
+      "subject": "Continue distinct APIA governments and wider Alaska coverage",
+      "entity_type": "source_discovery",
+      "countries": [
+        "US"
+      ],
+      "region": "us-inclusion-special-scopes",
+      "priority": 94,
+      "priority_reason": "owner_priority_inclusive_us_coverage",
+      "status": "pending",
+      "allowed_source_ids": [
+        "apia-own-institutions-2026-11-30",
+        "alaska-afn-own-institutions-2026-11-23b",
+        "us-fr-2026",
+        "qagan-tayagungin-own-site-2026-12-11",
+        "agdaagux-own-site-2026-12-12"
+      ],
+      "review": {
+        "identity": "pending",
+        "sources": "pending",
+        "respect": "pending"
+      },
+      "risk": {
+        "status": "unassessed",
+        "signals": []
+      },
+      "receipts": [],
+      "updated_at": "2026-12-12T20:20:47.318597+00:00",
+      "next_attempt_after": null,
+      "lease_until": null,
+      "note": "Agdaagux and Qagan Tayagungin are two specific governments. Keep Native Village of Unga’s distinct source gap, other Tribal governments, municipalities, place cards, corporations and regional organizations in their respective scopes. Existing source lists support discovery and do not define Indigenous peoples."
     }
   ]
 }
