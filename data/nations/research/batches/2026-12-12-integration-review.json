@@ -1,0 +1,347 @@
+{
+  "version": 1,
+  "kind": "independent-read-only-integration-review",
+  "started_at": "2026-12-12T20:24:27.766330+00:00",
+  "completed_at": "2026-12-12T20:27:36.225756+00:00",
+  "base_commit": "8b55a271a6b138ebd3a300cb13085acc07bb76ef",
+  "branch": "codex/nations-theater-2026-12-12",
+  "status": "passed",
+  "checks_passed": 36,
+  "checks_failed": 0,
+  "checks": [
+    {
+      "name": "Exactly one new profile; 516 old profile objects and all old facts/source clocks unchanged",
+      "passed": true,
+      "detail": {
+        "old_profiles": 516,
+        "new_profiles": 517
+      }
+    },
+    {
+      "name": "Registry/minified objects equal with 517 profiles and four new facts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "New profile contains only four attributed undated service descriptions",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Every old researched profile HTML differs only in the compiled-day footer",
+      "passed": true,
+      "detail": {
+        "profile_pages": 516,
+        "unexpected": []
+      }
+    },
+    {
+      "name": "Historical game shard declared count matches actual rows: n-d6aa58bfe91c1b9ab9c4a3e1a60587c4.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Historical game shard declared count matches actual rows: n-f45b9afb39184b928d293e6bd62b8b37.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Current game shard declared count matches actual rows: n-5fce3dd044d2d87511866fedd9247d9b.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Current game shard declared count matches actual rows: n-68d7a4e2f6ed7bcd182a9216c21cabdd.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 516 old education cards/quick facts unchanged; exactly one new card",
+      "passed": true,
+      "detail": {
+        "old_cards": 516,
+        "current_cards": 517,
+        "new_card_quick_facts": 2
+      }
+    },
+    {
+      "name": "New educational card preserves attributed undated facts and sources",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 142 old game histories and context facts unchanged; no invented new history",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Quick-fact total increases only by the two new card facts",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact baseline bytes preserved: data/theater/films.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact baseline bytes preserved: data/theater/preview_policy.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact baseline bytes preserved: data/theater/caption_tracks.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact baseline bytes preserved: data/nations/research/publication_holds.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 250 films remain exact objects with 35 full films and no new media IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Only one existing federal crosswalk row changes; enumeration/recognition dates unchanged",
+      "passed": true,
+      "detail": {
+        "changed_directory_ids": [
+          "us-fed-71dbc160501a"
+        ],
+        "stated_count": 575,
+        "enumerated_count": 577
+      }
+    },
+    {
+      "name": "Reviewed federal crosswalk targets only the specific new government",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All existing direct-resource links unchanged; only two exact new government resources added",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Ohlone source-gap preserves distinct conservancy/Tribe/partner identities and no recognition/profile claim",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Existing persistent queue tasks retained, with no active research lease after handoff",
+      "passed": true,
+      "detail": {
+        "added_tasks": [
+          "followup-agdaagux-dated-institutional-history-2026-12-12",
+          "followup-apia-wider-typed-inventories-2026-12-12",
+          "followup-ohlone-indian-tribe-direct-source-2026-12-12",
+          "followup-us-outside-recognition-typed-sources-2026-12-12"
+        ],
+        "changed_old_tasks": [
+          "followup-apia-wider-typed-inventories-2026-12-11",
+          "followup-us-outside-recognition-typed-sources-2026-12-09",
+          "profile-us-fed-71dbc160501a",
+          "profile-us-fed-f1800e91ea55"
+        ],
+        "status_counts": {
+          "needs_review": 196,
+          "blocked": 12,
+          "pending": 1634
+        }
+      }
+    },
+    {
+      "name": "Ohlone/inclusion work remains pending or needs_review, never invented as complete",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All header route matchers preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All CSP permissions and other headers unchanged; only expected hub script hashes update",
+      "passed": true,
+      "detail": {
+        "changed_header_routes": [
+          "/nations",
+          "/nations.html"
+        ],
+        "permission_or_header_changes": []
+      }
+    },
+    {
+      "name": "Exact current generated CSP script/style/hash groups pass read-only consistency check",
+      "passed": true,
+      "detail": {
+        "exit": 0,
+        "stdout": "index.html: 9 pinned script(s)\ndownload.html: 3 pinned script(s)\ntheater: 6 pinned script(s)\ngame: 4 pinned script(s)\nnations hub: 5 pinned script(s)\nnations pages: 3 pinned script(s) in each of 651 pages\naction brief: 5 pinned script(s)\ncsp_sync --check: ok\n",
+        "stderr": ""
+      }
+    },
+    {
+      "name": "All Theater card year attributes show only recorded numeric year, never inferred premiere suffix",
+      "passed": true,
+      "detail": {
+        "checked_cards": 250,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "Other existing Nations HTML is footer-only except nine expected counts/directory/source/region outputs",
+      "passed": true,
+      "detail": {
+        "support_country_region_pages_checked": 135,
+        "footer_only_pages": 126,
+        "additional_expected_changed_pages": [
+          "nations/about.html",
+          "nations/coverage.html",
+          "nations/credits.html",
+          "nations/directory.html",
+          "nations/in/us.html",
+          "nations/region/alaska-hawaii-pacific-us.html",
+          "nations/resources.html",
+          "nations/sources.html",
+          "nations/verification.html"
+        ],
+        "meaning_review": "Independently compared rendered-text edits: only new Agdaagux name/attributed fact/source links, researched-profile status, provider/source/country/regional counts and compiled-day dates. No other profile facts or claims changed."
+      }
+    },
+    {
+      "name": "No new or changed public media/image asset introduced",
+      "passed": true,
+      "detail": {
+        "public_media_paths": [],
+        "exclusions": "Declared temporary steward-local-* source captures and root concurrent steward-test-* pytest copies are not publication assets. No source/media GET was made by this integration audit."
+      }
+    },
+    {
+      "name": "Exact old canonical holds/verification ledger bytes preserved: data/nations/overrides.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact old canonical holds/verification ledger bytes preserved: data/nations/verify/human.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Exact old canonical holds/verification ledger bytes preserved: data/nations/verify/history.json",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Actual generated public status preserves two review facts and reports four added verified/shown facts",
+      "passed": true,
+      "detail": {
+        "nations": 517,
+        "facts_verified": 1555,
+        "facts_shown": 1553,
+        "facts_review": 2,
+        "facts_human": 0
+      }
+    },
+    {
+      "name": "Landing page changes stay inside the generated world-door showcase counters",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "All 250 literal release/edition note texts and Theater inline scripts remain unchanged",
+      "passed": true,
+      "detail": {
+        "edition_note_mismatches": [],
+        "only_year_label_presentation_changes": true
+      }
+    },
+    {
+      "name": "All prior Theater research/source holds remain exact; only two documented prior-publication updates and three honest follow-up entries added",
+      "passed": true,
+      "detail": {
+        "changed_existing_ids": [
+          "awake-standing-rock-official-page-2026-12-11",
+          "waya-complete-short-edition-2026-12-11"
+        ],
+        "added_ids": [
+          "published-edition-note-visibility-2026-12-12",
+          "sacred-land-full-film-discovery-2026-12-12",
+          "tribal-waters-source-use-hold-2026-12-12"
+        ],
+        "removed_ids": [],
+        "meaning": "Unchanged existing NFB, Reciprocity, VMM, Gumroad, Vimeo, Mankiller, Keep Talking, Inhabitants and other source/access holds retain their clocks and meanings. The Tribal Waters and Sacred Land entries assert no viewing/rights addition; the legacy edition-note follow-up is explicitly an internal presentation question."
+      }
+    }
+  ],
+  "current_source_and_generated_sha256": {
+    "data/nations/nations.json": "2ac58f368b4d301b1144ea424f07c2f05873b6093ba9aaaf3af4474302c07bc8",
+    "data/nations/nations.min.json": "5d4c5b91298912af0196e762f7577d67e586530060a7a8fd4e64798cbfcb1ef5",
+    "data/nations/context_links.json": "5550f71bede445ae94cc8fa28c02dffdd176e6900f6aac6c1fe88ec6d89889c8",
+    "data/nations/research/coverage_queue.json": "b95987718522f3889028febb3e691427e4d056d93f46aa4613037371cadec448",
+    "data/nations/research/directory_sources.json": "a548043700f7c47695ecd27a1118b400459a3883ca4faf1518cebbbf53cad328",
+    "data/nations/research/us_federal_directory.json": "13bda6c5d341d33f0a1cebca072bc8ae1fb7a0b2561d50ef0d9e5c173e257fd6",
+    "data/nations/research/publication_holds.json": "3d4b858e40a7f7bf83e45a7c025309f4a160e763fd311243b942e8cad8778263",
+    "data/nations/research/batches/2026-12-12-ohlone-identity-source-gap.json": "92b15414c009e9c38a180d84cf92eff83e22e6acb7dc363eba955bf92ae7d218",
+    "data/nations/research/receipts/2026-12-12-ohlone-identity-gap.json": "989db7836449e43efaae9a4e907c50b0aead51b109a91982ffefd81d43e88203",
+    "data/theater/films.json": "22bc1fd5b413202fcfea9d291eee15f710c5d266115885dd91287c336d662795",
+    "data/theater/preview_policy.json": "d1f098a8f69e125c4176c71ee18610b11d648c7d559f0625459a38d0eb2f3592",
+    "data/theater/caption_tracks.json": "d65ad19ec697bcd5b23d6172f024b1aa4bb7d8d4de78755800923294f3c86a61",
+    "data/theater/research_queue.json": "e60b45bac68c16edb975b74f044031fae7bd46146434add374fa45ff2c7e253c",
+    "game/nations.json": "c14f0bae091ce019b69d0b55dad83d894a0cc42fb1396e566e83c6ed4a70a9af",
+    "game/history.json": "8d4062ba8df02ab815788cb41fc7b006717af2ed7dc71916ebda2c6962ca50e5",
+    "nations/agdaagux-tribe-king-cove-us-ak.html": "1e82b68172b654458844c9a3bd02b45812275104b1c422a588797c7c22ed2104",
+    "nations.html": "65de33ccaca280c03de4e4d73d68b6d5a7d8ae6b5b4328367b1ef3b78d22b61a",
+    "theater.html": "32a018b14a5e851c4022509e8145fcee46abaa0487738cd9ff012b3537b43411",
+    "index.html": "501172b22cf4eb39b727bd4433c43a713d7c185aa2629f7255ea48e9c0e8d363",
+    "vercel.json": "29da438ea59d457e6733e1b5e4098051183aa37fb56f1440638bd4331dcdb854",
+    "tools/nations_context.py": "72a5c77c3d10225a42610fadf3907417135e5ffcbc3137d400d324aab09987bc",
+    "tools/theater_build.py": "a297ef0926cfd22339f7a608ea4fb6827403f7a749e820ba71552b4c4baa2938",
+    "tools/tests/test_theater_release_edition.py": "e446bca21f41a20c71526b0ddbc029c75bd851cdf99a0889f1feb5e90e13d873",
+    "sitemap.xml": "24303fee014387789ada165c75b1f545a17a0182e3338ac08e9db223efdd38fc",
+    "game/data/n-5fce3dd044d2d87511866fedd9247d9b.json": "5fce3dd044d2d87511866fedd9247d9ba4d64a68e896509479eef2ccefc4c163",
+    "game/data/n-68d7a4e2f6ed7bcd182a9216c21cabdd.json": "68d7a4e2f6ed7bcd182a9216c21cabdde35fc80ce8f72bc33fb7cff7cfed9661",
+    "data/nations/overrides.json": "62bed3716b5184e12ee8ee54579b7777fe73df7d39e0c26de82347ab88d71444",
+    "data/nations/verify/human.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+    "data/nations/verify/history.json": "73a25dff43dc63d978d69a0455344e75be64e0fd4661c4008e6d9a1bf24cb193",
+    "static/nations/status.json": "ec2efc924b6dcf65918926ab1d55dc65a78f27e13da8273a20dd41fe7bfcc609",
+    "static/nations/alaska-hawaii-pacific-us.bf0f68b0.json": "bf0f68b0d145cb6783efcfeea65d478586ce8063b14d0cc1b1f33535edbc0f3b",
+    "static/nations/index.json": "93e543013b52646b622b2433969a922b768a8f46f8b4a7db3c124fd04004c090",
+    "static/nations/search.json": "30866106d6a04f17fefd42ee4f2b66a17523637ad7ef35532b0eca6bee6f6a3e",
+    "static/nations/coverage.json": "065905d13e5a51e8b51dcc5afa15e09b5fbf3af16cf4e660f35fac6fa3dd3923"
+  },
+  "nations_html_manifest": {
+    "files": 652,
+    "sha256": "33ea25424eda394f160a18ebe8eec1c9a819f05a537bb328facc16907acdde53",
+    "algorithm": "SHA256 of UTF-8 JSON object {relative_posix_path:sha256(file_bytes)} sorted by key with separators comma/colon and no whitespace."
+  },
+  "old_profile_object_manifest_sha256": "913f60f758b538165381e7205bb2fba2f1a84bcf643100cf017af9df2e6f186c",
+  "old_education_card_object_manifest_sha256": "e1625f6730915dc3d7c359ab47ef32862f99560f5553712d1d0a981ecd0fba15",
+  "new_profile_id": "agdaagux-tribe-king-cove-us-ak",
+  "profile_counts": {
+    "old": 516,
+    "current": 517,
+    "raw_facts": 1555,
+    "visible_facts": 1553,
+    "held_facts": 2
+  },
+  "theater_counts": {
+    "records": 250,
+    "full_films": 35,
+    "new_films": 0
+  },
+  "source_review_scope": "Independently read and hash-checked all three Ohlone local bodies, nested receipts and four packet pins earlier this turn. Confirmed exact conservancy/Tribe distinction, pending identity/official-source status, no recognition/profile claim and historical Muwekma source clock. Agdaagux source meaning has a separate independent-source-review packet; this audit verifies canonical integration and old-object preservation.",
+  "limitations": [
+    "No source fetch, build, global/full suite, audiovisual playback, physical device, human or Nation approval claim.",
+    "Read-only CSP --check was run independently; root owns full-suite, browser visual/player checks, staged blob review, pull request and production verification.",
+    "Only this durable JSON record was written by the integration audit. Temporary captures remain under their original lane ownership pending root cleanup."
+  ],
+  "human_review": false,
+  "nation_or_community_approval": false,
+  "harness_corrections": [
+    "Initial route allowlist omitted existing /nations/in country pages; each was independently compared and all but the expected US listing were compiled-day-only.",
+    "Initial media scan included concurrent root pytest copies of existing assets; final public-asset scan excludes only the declared temporary steward-local-* and steward-test-* folders. No product defect was asserted from either harness mismatch."
+  ]
+}

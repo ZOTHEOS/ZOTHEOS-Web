@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "checked": "2026-12-12",
+  "prepared_at": "2026-12-12T20:14:12.819479+00:00",
+  "status": "evidenced-bounded-gap-for-independent-review",
+  "research_task_id": "followup-us-outside-recognition-typed-sources-2026-12-09",
+  "source_id": "ohlone-land-conservancy-discovery-2026-12-12",
+  "source_hosts": [
+    "www.ohloneland.org"
+  ],
+  "source_classification": "First-party related Indigenous-led organization publication; not verified as a Tribe’s own official website.",
+  "requested_subject": "Ohlone Indian Tribe",
+  "candidate_profile_count": 0,
+  "candidate_fact_count": 0,
+  "identity_receipt": "receipts/2026-12-12-ohlone-identity-gap.json",
+  "discovery": {
+    "method": "Public web search, then robots-first exact-host HTTP reading",
+    "queries": [
+      "\"Ohlone Indian Tribe\" official website",
+      "\"Ohlone Indian Tribe\" \"ohloneindiantribe\""
+    ],
+    "chosen_lead": "https://www.ohloneland.org/about",
+    "other_unfetched_search_lead": "https://www.ohloneland.com/founders",
+    "search_results_not_used_as_fact_evidence": true,
+    "dot_com_not_read": "The exact .org About page already supplies the publisher/role distinction. No second-origin read or identity equivalence was needed or inferred."
+  },
+  "receipts": [
+    {
+      "record": "data/nations/research/receipts/2026-12-12-ohlone-org-robots.receipt.json",
+      "url": "https://www.ohloneland.org/robots.txt",
+      "attempt_started_at": "2026-12-12T20:11:38.273388+00:00",
+      "retrieval_method": "http",
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "Default verified HTTPS; no bypass",
+      "redirect_policy": "Redirects not followed; any destination requires a separate exact-origin review",
+      "capture_retention": "Full response bytes are temporary local review captures under steward-local-ohlone-1212 only. Public receipts retain measured metadata and hashes, not full source content.",
+      "final_url": "https://www.ohloneland.org/robots.txt",
+      "http_status": 200,
+      "content_type": "text/plain;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "retrieved_at": "2026-12-12T20:11:38.676826+00:00",
+      "body_bytes": 1509,
+      "sha256": "093e3a3405888217452d8ff4aa01b38fe7bf94316698fd0e938433bb5b557bcc",
+      "minimum_delay_seconds": 4,
+      "local_capture_at_review": {
+        "filename": "steward-local-ohlone-1212/org-robots.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-12-ohlone-org-about.receipt.json",
+      "url": "https://www.ohloneland.org/about",
+      "attempt_started_at": "2026-12-12T20:11:52.315371+00:00",
+      "retrieval_method": "http",
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "Default verified HTTPS; no bypass",
+      "redirect_policy": "Redirects not followed; any destination requires a separate exact-origin review",
+      "capture_retention": "Full response bytes are temporary local review captures under steward-local-ohlone-1212 only. Public receipts retain measured metadata and hashes, not full source content.",
+      "final_url": "https://www.ohloneland.org/about",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "retrieved_at": "2026-12-12T20:11:53.503993+00:00",
+      "body_bytes": 465685,
+      "sha256": "7b72ca418a57a632564e7793757768fbc05f8eb179180ede96db472a547ac729",
+      "minimum_delay_seconds": 4,
+      "local_capture_at_review": {
+        "filename": "steward-local-ohlone-1212/org-about.body",
+        "publicly_retained": false
+      }
+    },
+    {
+      "record": "data/nations/research/receipts/2026-12-12-ohlone-org-home.receipt.json",
+      "url": "https://www.ohloneland.org/",
+      "attempt_started_at": "2026-12-12T20:11:57.504367+00:00",
+      "retrieval_method": "http",
+      "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+      "tls_verification": "Default verified HTTPS; no bypass",
+      "redirect_policy": "Redirects not followed; any destination requires a separate exact-origin review",
+      "capture_retention": "Full response bytes are temporary local review captures under steward-local-ohlone-1212 only. Public receipts retain measured metadata and hashes, not full source content.",
+      "final_url": "https://www.ohloneland.org/",
+      "http_status": 200,
+      "content_type": "text/html;charset=utf-8",
+      "status": "retrieved",
+      "truncated": false,
+      "retrieved_at": "2026-12-12T20:12:01.000399+00:00",
+      "body_bytes": 544906,
+      "sha256": "75d3696efd169044078cb5350cd5b4a2e40c23a7e1e3351e4c5af59433fd7c67",
+      "minimum_delay_seconds": 4,
+      "local_capture_at_review": {
+        "filename": "steward-local-ohlone-1212/org-home.body",
+        "publicly_retained": false
+      }
+    }
+  ],
+  "observations": [
+    {
+      "source_url": "https://www.ohloneland.org/about",
+      "summary": "The About page explicitly names the land conservancy as the organization carrying out its stated reacquisition, restoration and stewardship strategy.",
+      "evidence": "mak-warép Ohlone Land Conservancy works to reacquire",
+      "limit": "This establishes the named publisher’s self-description, not Tribe identity equivalence or current land title/benefit."
+    },
+    {
+      "source_url": "https://www.ohloneland.org/about",
+      "summary": "Founder descriptions attribute an Ohlone Indian Tribe role while the site remains branded and copyrighted by the separately named conservancy.",
+      "evidence": "President of the Ohlone Indian Tribe",
+      "limit": "No current officeholder fact, representative mandate, governance structure or direct Tribe website is certified."
+    },
+    {
+      "source_url": "https://www.ohloneland.org/about",
+      "summary": "The conservancy describes its work as Ohlone-led.",
+      "evidence": "Our work is led by Ohlone people",
+      "limit": "An organizational statement of leadership and purpose does not establish endorsement by every Ohlone community or achieved outcomes."
+    }
+  ],
+  "quoted_anchor_limits": {
+    "words_per_observation": [
+      7,
+      6,
+      7
+    ],
+    "cumulative_about_page_anchor_words": 20,
+    "full_bodies_publicly_retained": false
+  },
+  "source_limits": [
+    "The first-party publisher is a separately named land conservancy. Its strategy, mission, projects and stated Ohlone-led vision cannot silently become actions, legal powers or representative mandate of a Tribe.",
+    "Founder biographies attribute Ohlone Indian Tribe role titles. This is not a verified current officer roster, governance instrument, community boundary, direct Tribe website designation or proof that every similarly named organization is the same entity. No biography, family, contact or person-level fact is proposed for the public Nations registry.",
+    "The existing Muwekma source calls Ohlone Indian Tribe a distinct collaborator. Its December 9 check is a historical repository reference, not a fresh December 12 read or a new identity/mandate determination.",
+    "This research lane extends coverage beyond government inventories. It does not assign a legal recognition status or define who is Indigenous. No federal/state crosswalk or present recognition finding is proposed.",
+    "Source pages contain protected/sacred-site context, ancestry narratives, cultural techniques, promotional outcomes, superlatives, metrics, financial requests and personal biographies. None is republished, independently verified or converted to current rights, title, outcomes, open access or cultural-reuse permission.",
+    "The bounded pages retain an all-rights-reserved footer. No distinct substantive terms/privacy/reuse policy was located in those inspected pages; the privacy statement beside the newsletter is not proof of actual practices or reuse permission. No form, donation control, sign-up, media, API or external site was opened."
+  ],
+  "rejected_inferences": [
+    "Do not set ohloneland.org as the official URL of the Ohlone Indian Tribe from a founder role title alone.",
+    "Do not merge the Ohlone Indian Tribe, mak-warép Ohlone Land Conservancy, Muwekma or other Ohlone communities/organizations.",
+    "Do not import the conservancy’s land work, cultural milestones, claimed results or mission as Tribe actions or governing authority.",
+    "Do not infer recognition, title, jurisdiction, all-Ohlone representation, consent or an absence/extinction claim from a missing source or inventory label."
+  ],
+  "queue_handoff": {
+    "recommendation": "Retain the wider inclusion lane and a distinct direct-Tribe-source/identity follow-up as pending; this packet closes only one bounded discovery attempt.",
+    "complete_coverage_claimed": false,
+    "source_catalog_suggestion": {
+      "source_id": "ohlone-land-conservancy-discovery-2026-12-12",
+      "url": "https://www.ohloneland.org/",
+      "publisher": "mak-warép Ohlone Land Conservancy",
+      "entity_unit": "related_organization_publication",
+      "allowed_hosts": [
+        "www.ohloneland.org"
+      ],
+      "scope": "Reviewed public own publisher discovery and role-attribution evidence only; not an approved Tribe identity/mandate/recognition or history finding."
+    },
+    "next_step": "Locate an explicit Tribe-authored public history/governance source or a clear publication authorization before creating the distinct Tribe profile. Current roles/recognition and similarly named entities require separate evidence. No contact or form submission is part of this follow-up."
+  },
+  "crawl_policy": {
+    "user_agent": "ZOTHEOS-nations-verifier/1 (+https://zotheos.org)",
+    "robots_status": 200,
+    "robots_policy": "Squarespace groups listed AI and wildcard agents under the same restricted-path rules; the exact three requested public paths are permitted. No query-formatted JSON, API, static, account, media or prohibited path was requested.",
+    "minimum_observed_completion_to_next_start_seconds": 4.000374,
+    "intervals_seconds": [
+      13.638545,
+      4.000374
+    ],
+    "tls": "Default verified HTTPS; no bypass",
+    "redirects_followed": 0,
+    "failures_or_denials": 0,
+    "requests": 3
+  },
+  "local_capture_lifecycle": {
+    "folder": "steward-local-ohlone-1212",
+    "retain_until": "Independent source/meaning review and root cleanup instruction",
+    "no_public_source_bodies": true
+  },
+  "capture_retention": "Exact response bodies are temporary local review captures under steward-local-ohlone-1212 only. Public repository material retains measured metadata, hashes, short evidence anchors and original assessments.",
+  "snapshot_pins": [
+    {
+      "path": "data/nations/research/receipts/2026-12-12-ohlone-identity-gap.json",
+      "body_bytes": 3153,
+      "sha256": "989db7836449e43efaae9a4e907c50b0aead51b109a91982ffefd81d43e88203"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-ohlone-org-robots.receipt.json",
+      "body_bytes": 1058,
+      "sha256": "bee95422f872c1ce387c2101c87b08abf7ca9505e6a4f3f86c64b7c7683387ca"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-ohlone-org-about.receipt.json",
+      "body_bytes": 1048,
+      "sha256": "699c2ab9b64816475d5ae5ba020d74a2f400b45be0776382ddcbf805e0d2b4e1"
+    },
+    {
+      "path": "data/nations/research/receipts/2026-12-12-ohlone-org-home.receipt.json",
+      "body_bytes": 1037,
+      "sha256": "973d45353760161c02f5210aeb7369ad675cd5dfa6b4000a0d935ead73278c10"
+    }
+  ],
+  "new_profile_or_generated_output_written": false,
+  "new_recognition_finding": false,
+  "independent_review_pending": true,
+  "human_review_claimed": false,
+  "nation_approval_claimed": false
+}

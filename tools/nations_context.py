@@ -9,7 +9,7 @@ from urllib.parse import urlsplit
 import nations_lib as L
 
 MAX_BYTES = 128 * 1024
-MAX_FILES = 34
+MAX_FILES = 35
 MAX_RECORDS = 256
 ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
 URL = re.compile(r'^https://[^\s"<>]+$')
