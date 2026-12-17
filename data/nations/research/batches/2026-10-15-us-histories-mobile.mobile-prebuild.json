@@ -5,13 +5,13 @@
   "human_review_claimed": false,
   "started_at": "2026-10-15T16:42:55.576576+00:00",
   "completed_at": "2026-10-15T16:42:57.352062+00:00",
-  "test_file": "C:\\Users\\garci\\.codex\\visualizations\\2026\\10\\01\\01a0f569-836b-7be1-994e-ca1127820bbf\\us-histories-mobile-2026-10-15\\test_mobile_directory_compactness.py",
+  "test_file": "<review-workspace>/test_mobile_directory_compactness.py",
   "test_sha256": "8e8a6faeb235e18742f574f692140b43d2c968eab2002d8b090d018e4635eb12",
   "command": [
-    "C:\\Users\\garci\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "<python-3.10>/python.exe",
     "-m",
     "pytest",
-    "C:\\Users\\garci\\.codex\\visualizations\\2026\\10\\01\\01a0f569-836b-7be1-994e-ca1127820bbf\\us-histories-mobile-2026-10-15\\test_mobile_directory_compactness.py",
+    "<review-workspace>/test_mobile_directory_compactness.py",
     "-q",
     "-p",
     "no:cacheprovider"

@@ -3,7 +3,7 @@
   "station": {
     "seat": "Independent mobile HTML and pending-source integration reviewer",
     "model": "Inherited model; exact backend not independently verified",
-    "machine": "MELLO-MOOSE as assigned, no hardware audit",
+    "machine": "workstation as assigned, no hardware audit",
     "cycle": "us-histories-mobile-2026-10-15"
   },
   "reviewed_at": "2026-10-15T16:48:56.797167+00:00",
@@ -14,7 +14,7 @@
   "outcome": "Reviewed mobile DOM change and Nanticoke pending-source integration pass. Actual viewport/theme/interaction verification and full publication gates remain root responsibilities.",
   "acceptance_tests": {
     "command": [
-      "C:\\Users\\garci\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "<python-3.10>/python.exe",
       "-m",
       "pytest",
       "C:\\ZOTHEOS-Web\\tools\\tests\\test_mobile_directory_compactness.py",

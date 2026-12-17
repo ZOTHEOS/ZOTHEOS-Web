@@ -881,3 +881,7 @@ of usable service remain distinct. See
 `batches/2026-11-21-pathways-project-dependencies.json`.
 
 The candidate registry contains 498 profiles and 1,464 raw facts.
+
+## Privacy of published review records
+
+The December 2026 privacy edit replaced workstation names and identifying local paths in selected October and December review files with generic labels. Checksums for the published copies reflect those edits. Original local artifact digests and historical snapshots remain as recorded. This was a metadata edit only. It did not add a review, change a finding or grant approval for publication.

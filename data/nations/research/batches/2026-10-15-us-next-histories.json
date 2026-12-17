@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recorded_at": "2026-10-15T17:38:50.464888+00:00",
-  "station": "Codex integration on MELLO-MOOSE; exact backend model not independently asserted",
+  "station": "Codex integration on workstation; exact backend model not independently asserted",
   "branch": "codex/us-next-histories-2026-10-15",
   "baseline_main": "e7d94b60c7a6237abdeeb9d3f32155c180c1c69e",
   "publication_state_at_recording": "Checked and independently reviewed for pull request publication; merge, production deployment and actual live verification are subsequent gates.",
@@ -80,7 +80,7 @@
   "reviews": [
     {
       "file": "2026-10-15-us-next-histories.ute-mountain-review.json",
-      "sha256": "9dcbdacd92ef474c151bb688225c7fbdb99a76c983bebbdf6592cca57c81d054",
+      "sha256": "c0bd4fc9b819a8838d7f73594744d615d5805ad49b098c4e72e54e610d544945",
       "hash_kind": "LF-normalized committed review-record bytes",
       "original_local_artifact_sha256": "af5969f88b91bbf4c60be0655a070d81317ee0389aba7bb93cecbaa4ac220c32"
     },
@@ -110,7 +110,7 @@
     },
     {
       "file": "2026-10-15-us-next-histories.integration-review.json",
-      "sha256": "8d8bb8c3b678f874a9949bd7df27e7ffd37cf890f20b5a43166ff5d157d24ee0",
+      "sha256": "e51ac457da556f912110cbb5e47509a05e80af127b5de0f55dd6b681493b39a5",
       "hash_kind": "LF-normalized committed review-record bytes",
       "original_local_artifact_sha256": "a37381dab0a4df0fc284db588edad65c3cb0884bd6842456678e6633aa5ecc15"
     },

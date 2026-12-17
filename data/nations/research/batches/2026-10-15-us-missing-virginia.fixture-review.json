@@ -22,7 +22,7 @@
     "Existing Profiles Ready acceptance separately covers confirmed visible links and confirmed-profile holds."
   ],
   "actual_targeted_execution": {
-    "interpreter": "C:\\Users\\garci\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "interpreter": "<python-3.10>/python.exe",
     "arguments": ["-m", "pytest", "test_us_state_directory_acceptance.py", "test_us_scoped_notes_acceptance.py", "-q", "-p", "no:cacheprovider"],
     "source": "The two proposed artifact files, state module collected first; environment ZOTHEOS_TEST_REPO points to the real read-only website. Temporary fixture copies live in the owned artifact folder.",
     "return_code": 0,

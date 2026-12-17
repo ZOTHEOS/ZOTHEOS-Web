@@ -4,7 +4,7 @@
   "station": {
     "seat": "Independent source meaning, naming/respect and publication-scope reviewer",
     "agent": "history_acceptance_20261015",
-    "machine": "MELLO-MOOSE as assigned; no hardware audit",
+    "machine": "workstation as assigned; no hardware audit",
     "cycle": "us-missing-virginia-2026-10-15"
   },
   "review_kind": "AI-assisted independent review of another agent proposal and captured evidence; no source network requests or Web writes",
@@ -16,7 +16,7 @@
   "outcome": "PASS. No unresolved P1/P2 source meaning, identity, date, respect or publication-scope findings in the proposed Cheroenhaka package or Mattaponi deferral.",
   "findings": [],
   "proposal": {
-    "path": "C:\\Users\\garci\\.codex\\visualizations\\2026\\10\\01\\01a0f569-836b-7be1-994e-ca1127820bbf\\us-missing-virginia-2026-10-15\\cheroenhaka\\profile-handoff.json",
+    "path": "<review-workspace>/profile-handoff.json",
     "sha256": "195751c381c8d96afa599eda40b5e4af952d1ac6a9efe0514ac515bbd0fcc493",
     "raw_candidate_sha256": "709c26a4cca73635761fba3ca7c52affa71f79f2e97f8c8b30d346f6d0622dc0"
   },
@@ -165,7 +165,7 @@
     "raw-contract-check.log": "446bb095d139c030cc9c5af506311ce3d3fa69409204ea6ccffab3541ede63ce"
   },
   "mattaponi_scope_review": {
-    "proposal_path": "C:\\Users\\garci\\.codex\\visualizations\\2026\\10\\01\\01a0f569-836b-7be1-994e-ca1127820bbf\\us-missing-virginia-2026-10-15\\mattaponi\\publication-scope-handoff.json",
+    "proposal_path": "<review-workspace>/publication-scope-handoff.json",
     "proposal_sha256": "03f71cf79d19b2bfe712a73d8327cbb0173ca2ab6dbee221f8b5b426e3ada0ed",
     "verdict": "supported deferral with continued directory visibility",
     "actual_access": "Robots and homepage HTTP 200. Homepage allowed under robots. No access denial, robot failure, server failure, new host or denial bypass.",

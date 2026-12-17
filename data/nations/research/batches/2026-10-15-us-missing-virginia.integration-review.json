@@ -4,7 +4,7 @@
   "station": {
     "seat": "Independent final source, compiler and publication-control reviewer",
     "agent": "history_acceptance_20261015",
-    "machine": "MELLO-MOOSE as assigned; no hardware audit",
+    "machine": "workstation as assigned; no hardware audit",
     "cycle": "us-missing-virginia-2026-10-15"
   },
   "review_kind": "AI-assisted artifact and source integration review; root owns GUI, full release checks and publication",
@@ -58,9 +58,9 @@
   "actual_commands": [
     {
       "command": [
-        "C:\\Users\\garci\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "<python-3.10>/python.exe",
         "C:\\ZOTHEOS-Web\\data\\nations\\tools\\rawcheck.py",
-        "C:\\Users\\garci\\.codex\\visualizations\\2026\\10\\01\\01a0f569-836b-7be1-994e-ca1127820bbf\\us-missing-virginia-2026-10-15\\independent-compile-scratch\\expansion-us-east-southeast-2026-10-15.raw.json"
+        "<review-workspace>/expansion-us-east-southeast-2026-10-15.raw.json"
       ],
       "exit_code": 0,
       "stdout": "facts: 7 nations: 2\n",
@@ -68,10 +68,10 @@
     },
     {
       "command": [
-        "C:\\Users\\garci\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "<python-3.10>/python.exe",
         "C:\\ZOTHEOS-Web\\data\\nations\\tools\\merge.py",
         "--dir",
-        "C:\\Users\\garci\\.codex\\visualizations\\2026\\10\\01\\01a0f569-836b-7be1-994e-ca1127820bbf\\us-missing-virginia-2026-10-15\\independent-compile-scratch"
+        "<review-workspace>/independent-compile-scratch"
       ],
       "exit_code": 0,
       "stdout": "OK: 2 nations, 7 facts, 1 regions; dropped 0 nations and 0 facts; merged 0 duplicate(s).\n",

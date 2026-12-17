@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recorded_at": "2026-10-15T23:53:09.075078+00:00",
-  "station": "Codex website integration on MELLO-MOOSE; exact backend not independently asserted",
+  "station": "Codex website integration on workstation; exact backend not independently asserted",
   "branch": "codex/us-missing-virginia-2026-10-15",
   "baseline_main": "1b96dfa7f8581b46fe598614711493aa28293524",
   "publication_state_at_recording": "Independently reviewed and checked for pull request publication. Merge, successful production deployment and actual live verification remain subsequent gates.",
@@ -225,19 +225,19 @@
   "reviews": [
     {
       "file": "2026-10-15-us-missing-virginia.cheroenhaka-review.json",
-      "sha256": "91a3bbb034514f2b8ab46893e279c031ab5dc8bba9541b5914465655b51dc677",
+      "sha256": "615d5ad395045725d3c0567b53b404d3aee62b5f4d0d406e44677b1c085ecb71",
       "hash_kind": "LF-normalized committed record bytes",
       "original_local_artifact_sha256": "b17eb03edb10fd5d17b5213acf78af95c2b9fbc5e25dd417abf94e933a3c4636"
     },
     {
       "file": "2026-10-15-us-missing-virginia.nottoway-review.json",
-      "sha256": "b60c801f0ffee5aba24497d5a70f4679f9f36de6f4fcca7e49ee0f970159c4c2",
+      "sha256": "a1ad56911ffe03996ad2a2fdff2a8891dcbc3a32ea0e882062b5d50750e096a2",
       "hash_kind": "LF-normalized committed record bytes",
       "original_local_artifact_sha256": "06dcd1b5d806c269424ee35b5f5b85f89edd31074de36f5dbf47c9112a2b1c9f"
     },
     {
       "file": "2026-10-15-us-missing-virginia.integration-review.json",
-      "sha256": "9314abc69a913f05f9b795fc8b6d79aba9660be328138579f96ef431356346fd",
+      "sha256": "018bfb71ee121e1becf57f90d9135304d2f3a18f0125b246a8cd3512e76a6912",
       "hash_kind": "LF-normalized committed record bytes",
       "original_local_artifact_sha256": "821602efa2a44bb63fd9a9f5275f12834e03fbfd99394cf5e209b23d7312158f"
     },
@@ -255,7 +255,7 @@
     },
     {
       "file": "2026-10-15-us-missing-virginia.fixture-review.json",
-      "sha256": "bfb0dec2dc8801f36bd3f77aa7a2e9d35a8e1571eff19204ad10e4aaab12ecc6",
+      "sha256": "d9d33bf6c4d578e756b8be7a129cbcfd2dfc30f829570cf0c021446be20342b8",
       "hash_kind": "LF-normalized committed record bytes",
       "original_local_artifact_sha256": "bfb0dec2dc8801f36bd3f77aa7a2e9d35a8e1571eff19204ad10e4aaab12ecc6"
     },
